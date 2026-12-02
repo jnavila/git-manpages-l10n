@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: jn.avila@free.fr\n"
 "POT-Creation-Date: 2026-09-13 13:15+0200\n"
-"PO-Revision-Date: 2026-11-10 15:51+0000\n"
+"PO-Revision-Date: 2026-12-03 14:52+0000\n"
 "Last-Translator: Salvador Peña <sal@users.noreply.hosted.weblate.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: es\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.2.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #. type: Title =
 #: en/git-var.adoc:2
@@ -9599,13 +9599,13 @@ msgstr "Fíjate que esto creará una nueva rama, pero no cambiará el árbol de 
 #: en/git-branch.adoc:77
 #, placeholders:'branch.autoSetupMerge':'`--track`':'`--no-track`':'--set-upstream-to`', priority:260
 msgid "When a local branch is started off a remote-tracking branch, Git sets up the branch (specifically the `branch.<name>.remote` and `branch.<name>.merge` configuration entries) so that `git pull` will appropriately merge from the remote-tracking branch. This behavior may be changed via the global `branch.autoSetupMerge` configuration flag. That setting can be overridden by using the `--track` and `--no-track` options, and changed later using `git branch --set-upstream-to`."
-msgstr ""
+msgstr "Cuando una rama local parte de una rama de seguimiento remoto, Git configura la rama (específicamente las entradas de configuración `branch.<nombre>.remote` y `branch.<nombre>.merge`) para que `git pull` fusione apropiadamente desde la rama de seguimiento remoto. Este comportamiento puede modificarse con la bandera de configuración global `branch.autoSetupMerge`. Esa configuración puede ser anulada usando las opciones `--track` y `--no-track`, y puede se modificada posteriormente usando `git branch --set-upstream-to`."
 
 #. type: Plain text
 #: en/git-branch.adoc:83
 #, placeholders:'`-m`':'`-M`':'`-M`', priority:260
 msgid "With a `-m` or `-M` option, _<old-branch>_ will be renamed to _<new-branch>_. If _<old-branch>_ had a corresponding reflog, it is renamed to match _<new-branch>_, and a reflog entry is created to remember the branch renaming. If _<new-branch>_ exists, `-M` must be used to force the rename to happen."
-msgstr ""
+msgstr "Con una opción `-m` o `-M`, _<rama-anterior>_ será renombrada a _<rama-nueva>_, si _<rama-anterior>_ tuvo una correspondiente bitácora de referencias, es renombrada para coincidir con _<rama-nueva>_, y se crea una entrada en la bitácora de referencias para recordar el renombrado de rama. Si _<rama-nueva>_ existe, se debe usar `-M` para forzar a que ocurra el cambio de nombre."
 
 #. type: Plain text
 #: en/git-branch.adoc:87
@@ -9623,7 +9623,7 @@ msgstr "Con la opción `-d` o `-D`, _<rama>_ será borrada. Puedes especificar m
 #: en/git-branch.adoc:97
 #, placeholders:'`-r`':'`-d`':'linkgit:git-remote[1]', priority:260
 msgid "Use `-r` together with `-d` to delete remote-tracking branches. Note, that it only makes sense to delete remote-tracking branches if they no longer exist in the remote repository or if `git fetch` was configured not to fetch them again. See also the `prune` subcommand of linkgit:git-remote[1] for a way to clean up all obsolete remote-tracking branches."
-msgstr ""
+msgstr "Usa `-r` junto con `-d` para eliminar ramas de seguimiento remoto. Nótese que solo tiene sentido eliminar ramas de seguimiento remoto si ya no existen en el repositorio remoto, o si `git fetch` has sido configurado para no traerlas de nuevo. Ver también el sub-comando `prune` de linkgit:git-remote[1] para una forma de limpiar todas las ramas de seguimiento remoto obsoletas."
 
 #. type: Plain text
 #: en/git-branch.adoc:106
@@ -9653,19 +9653,19 @@ msgstr "`--create-reflog`"
 #: en/git-branch.adoc:119
 #, placeholders:'{yesterday}`':'core.logAllRefUpdates':'`--no-create-reflog`':'`--create-reflog`':'core.logAllRefUpdates', priority:260
 msgid "Create the branch's reflog. This activates recording of all changes made to the branch ref, enabling use of date based sha1 expressions such as `<branch-name>@{yesterday}`. Note that in non-bare repositories, reflogs are usually enabled by default by the `core.logAllRefUpdates` config option. The negated form `--no-create-reflog` only overrides an earlier `--create-reflog`, but currently does not negate the setting of `core.logAllRefUpdates`."
-msgstr ""
+msgstr "Crea la bitácora de referencias de la rama. Esto activa el registro de todos los cambios hechos a la referencia de rama, habilitando el uso de expresiones sha1 basadas en fecha como `<nombre-de-rama>@{yesterday}`. Nótese que en repositorios no-básicos, las bitácoras de referencias están normalmente habilitadas de forma predeterminada por la opción de configuración `core.logAllRefUpdates`. La forma negada `--no-create-reflog` solo anula una `--create-reflog` previa, pero actualmente no niega la configuración de `core.logAllRefUpdates`."
 
 #. type: Plain text
 #: en/git-branch.adoc:129
 #, placeholders:'`-f`':'`-d`':'`--delete`':'`-m`':'`--move`':'`-c`':'`--copy`', priority:260
 msgid "Reset _<branch-name>_ to _<start-point>_, even if _<branch-name>_ exists already. Without `-f`, `git branch` refuses to change an existing branch. In combination with `-d` (or `--delete`), allow deleting the branch irrespective of its merged status, or whether it even points to a valid commit. In combination with `-m` (or `--move`), allow renaming the branch even if the new branch name already exists, the same applies for `-c` (or `--copy`)."
-msgstr ""
+msgstr "Restablece _<nombre-de-rama>_ al _<punto-inicial>_, incluso si _<nombre-de-rama>_ ya existe. Sin `-f`, `git branch` se negará a modificar una rama existente. En combinación con `-d` (o `--delete`), permite eliminar la rama sin importar su estado de fusión, o si incluso apunta a una confirmación válida. En combinación con `-m` (o `--move`) permite cambiarle el nombre a la rama incluso si el nombre de la nueva rama ya existe, lo mismo aplica para `-c`(o `--copy`)."
 
 #. type: Plain text
 #: en/git-branch.adoc:133
 #, placeholders:'`-f`', priority:260
 msgid "Note that `git branch -f <branch-name> [<start-point>]`, even with `-f`, refuses to change an existing branch _<branch-name>_ that is checked out in another worktree linked to the same repository."
-msgstr ""
+msgstr "Nótese que `git branch -f <nombre-de-rama> [<punto-inicial>]`, incluso con `-f`, se niega a modificar una rama existente _<nombre-de-rama>_ que se le haya hecho check-out en otro árbol de trabajo ligado al mismo repositorio."
 
 #. type: Labeled list
 #: en/git-branch.adoc:134 en/git-restore.adoc:85 en/git-switch.adoc:124 en/git-checkout.adoc:247 en/diff-options.adoc:40
@@ -9683,7 +9683,7 @@ msgstr "`--move`"
 #: en/git-branch.adoc:137
 #, priority:260
 msgid "Move/rename a branch, together with its config and reflog."
-msgstr ""
+msgstr "Mueve/renombra una rama, junto con su configuración y bitácora de referencias."
 
 #. type: Labeled list
 #: en/git-branch.adoc:138
@@ -9695,7 +9695,7 @@ msgstr "`-M`"
 #: en/git-branch.adoc:140
 #, placeholders:'`--move':'--force`', priority:260
 msgid "Shortcut for `--move --force`."
-msgstr ""
+msgstr "Atajo para `--move --force`."
 
 #. type: Labeled list
 #: en/git-branch.adoc:141 en/git-shortlog.adoc:88 en/diff-options.adoc:45
@@ -9713,7 +9713,7 @@ msgstr "`--copy`"
 #: en/git-branch.adoc:144
 #, priority:260
 msgid "Copy a branch, together with its config and reflog."
-msgstr ""
+msgstr "Copia una rama, junto con su configuración y bitácora de referencias."
 
 #. type: Labeled list
 #: en/git-branch.adoc:145
@@ -9725,7 +9725,7 @@ msgstr "`-C`"
 #: en/git-branch.adoc:147
 #, placeholders:'`--copy':'--force`', priority:260
 msgid "Shortcut for `--copy --force`."
-msgstr ""
+msgstr "Atajo para `--copy --force`."
 
 #. type: Labeled list
 #: en/git-branch.adoc:148 en/git-tag.adoc:133 en/for-each-ref-options.adoc:31 en/diff-options.adoc:344
@@ -9737,7 +9737,7 @@ msgstr "`--color[=<cuando>]`"
 #: en/git-branch.adoc:152
 #, priority:260
 msgid "Color branches to highlight current, local, and remote-tracking branches. The value must be `always` (the default), `never`, or `auto`."
-msgstr ""
+msgstr "Colorea ramas para resaltar las ramas actual, local y de seguimiento remoto. El valor debe ser `always` (el predeterminado), `never` o `auto`."
 
 #. type: Labeled list
 #: en/git-branch.adoc:153 en/diff-options.adoc:353
@@ -41714,7 +41714,7 @@ msgstr "`--resolved`"
 #: en/git-add.adoc:205
 #, placeholders:'`-u`':'`-A`', priority:300
 msgid "Update the index for unmerged paths matching _<pathspec>_ where no conflict markers remain in the working tree. Unmerged paths without conflict markers (including binary files and file deletions) are staged as resolved, while any path with leftover conflict markers causes the command to refuse to stage any files. Cannot be combined with `-u` or `-A`."
-msgstr ""
+msgstr "Actualiza el índice para rutas sin fusionar coincidentes con _<especificación-de-ruta>_ donde no queden marcadores de conflicto en el árbol de trabajo. Rutas sin fusionar sin marcadores de conflicto (incluyendo ficheros binarios y eliminaciones de fichero) se presentan como resueltos, mientras que cualquier ruta que quede con marcador de conflicto provocará que el comando rechace presentar fichero alguno. No se puede combinar con `-u` o `-A`."
 
 #. type: Labeled list
 #: en/git-add.adoc:206
@@ -61998,7 +61998,7 @@ msgstr "Es `<marca-de-tiempo-unix> <diferencia-zona-horaria>`, donde `<marca-de-
 #: en/date-formats.adoc:17
 #, priority:280
 msgid "It is safer to prepend the `<unix-timestamp>` with `@` (e.g., `@0 +0000`), which forces Git to interpret it as a raw timestamp. This is required for values less than 100,000,000 (which have fewer than 9 digits) to avoid confusion with other date formats like `YYYYMMDD`."
-msgstr ""
+msgstr "Es más seguro anteponer `@` a la `<marca-de-tiempo-unix>` (p. ej. `@0 +0000`), lo cual obliga a Git a interpretarla como una marca de tiempo en bruto. Esto es requerido para valores menores a 100,000,000 (que tengan menos de 9 dígitos) para evitar confusión con otros formatos de fecha, como `YYYYMMDD`."
 
 #. type: Labeled list
 #: en/date-formats.adoc:18
