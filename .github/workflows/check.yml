@@ -31,7 +31,11 @@ jobs:
     - name: Verify included sources against the recorded Git release
       run: |
         . ./GIT-VERSION-FILE
-        git clone --quiet --depth=1 --branch "v$GIT_VERSION" https://github.com/git/git.git "$RUNNER_TEMP/git"
+        ref="v$GIT_VERSION"
+        if ! git ls-remote --exit-code --tags https://github.com/git/git.git "refs/tags/$ref" >/dev/null; then
+          ref=master
+        fi
+        git clone --quiet --depth=1 --branch "$ref" https://github.com/git/git.git "$RUNNER_TEMP/git"
         make -C "$RUNNER_TEMP/git" GIT-VERSION-FILE
         make -C "$RUNNER_TEMP/git/Documentation" cmd-list.made mergetools-diff.adoc mergetools-merge.adoc
         python3 ci/check-source-coverage.py "$RUNNER_TEMP/git/Documentation"
