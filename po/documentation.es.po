@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: jn.avila@free.fr\n"
 "POT-Creation-Date: 2026-12-04 21:30+0100\n"
-"PO-Revision-Date: 2026-12-06 09:29+0000\n"
+"PO-Revision-Date: 2026-12-06 18:48+0000\n"
 "Last-Translator: Salvador Peña <sal@users.noreply.hosted.weblate.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: es\n"
@@ -1042,13 +1042,14 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/format.adoc:75
-#, fuzzy, no-wrap
+#, no-wrap
 msgid ""
 "\tThe default pretty format for log/show/whatchanged command.\n"
 "\tSee linkgit:git-log[1], linkgit:git-show[1],\n"
 "\tlinkgit:git-whatchanged[1].\n"
 msgstr ""
-"\tlinkgit:git-log[1], linkgit:git-show[1], y\n"
+"\tEl formato bonito predeterminado en comando log/show/whatchanged.\n"
+"\tVer linkgit:git-log[1], linkgit:git-show[1],\n"
 "\tlinkgit:git-whatchanged[1]\n"
 
 #. type: Plain text
@@ -7234,7 +7235,7 @@ msgstr ""
 
 #. type: verse
 #: en/git-ls-remote.adoc:16
-#, fuzzy, no-wrap
+#, no-wrap
 msgid ""
 "'git ls-remote' [--branches] [--tags] [--refs] [--upload-pack=<exec>]\n"
 "\t      [-q | --quiet] [--exit-code] [--get-url] [--sort=<key>]\n"
@@ -7243,7 +7244,8 @@ msgid ""
 msgstr ""
 "'git ls-remote' [--branches] [--tags] [--refs] [--upload-pack=<ejecutable>]\n"
 "\t      [-q | --quiet] [--exit-code] [--get-url] [--sort=<clave>]\n"
-"\t      [--symref] [<repositorio> [<patrones>...]]\n"
+"\t      [--symref] [--show-object-format]\n"
+"\t      [<repositorio> [<patrones>...]]\n"
 
 #. type: verse
 #: en/git-ls-remote.adoc:15
@@ -16865,9 +16867,8 @@ msgstr "Una colección de ficheros con información, cuyo contenido se almacena 
 
 #. type: Plain text
 #: en/glossary-content.adoc:256
-#, fuzzy
 msgid "A collection of files with stat information, whose contents are stored as objects. The index is a stored version of your <<def_working_tree,working tree>>. Truth be told, it can also contain a second, and even a third version of a working tree, which are used when <<def_merge,merging>>. See \"THE INDEX\" in linkgit:gitdatamodel[7] for details."
-msgstr "Una colección de ficheros con información, cuyo contenido se almacena como objetos. El índice es una versión guardada de tu <<def_working_tree,árbol de trabajo>>. A decir verdad, también puede contener una segunda, e incluso tercera versión de un árbol de trabajo, las cuales se usan en el <<def_merge,merge>>."
+msgstr "Una colección de ficheros con información, cuyo contenido se almacena como objetos. El índice es una versión guardada de tu <<def_working_tree,árbol de trabajo>>. A decir verdad, también puede contener una segunda, e incluso tercera versión de un árbol de trabajo, las cuales se usan al <<def_merge,fusionar>>. Ver \"El ÍNDICE\" en linkgit:gitdatamodel[7] para detalles."
 
 #. type: Plain text
 #: en/git-check-ref-format.adoc:77
@@ -17405,9 +17406,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/glossary-content.adoc:603
-#, fuzzy
 msgid "A reflog shows the local \"history\" of a ref. In other words, it can tell you what the 3rd last revision in _this_ repository was, and what was the current state in _this_ repository, yesterday 9:14pm."
-msgstr "Una bitácora de referencia muestra el historial local de una referencia. En otras palabras, te puede decir cuál fue la 3era última revisión en _este_ repositorio, y cuál era el estado actual en _este_ repositorio ayer a las 9:14pm. Ver linkgit:git-reflog[1] para detalles."
+msgstr "Una bitácora de referencias muestra el \"historial\" local de una referencia. En otras palabras, te puede decir cuál fue la 3era última revisión en _este_ repositorio, y cuál era el estado actual en _este_ repositorio ayer a las 9:14pm."
 
 #. type: Plain text
 #: en/glossary-content.adoc:596
@@ -17446,9 +17446,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/glossary-content.adoc:808
-#, fuzzy
 msgid "A repository can have zero (i.e. bare repository) or one or more worktrees attached to it. One \"worktree\" consists of a \"working tree\" and repository metadata, most of which are shared among other worktrees of a single repository, and some of which are maintained separately per worktree (e.g. the index, <<def_per_worktree_ref,per-worktree refs>>, and the per-worktree configuration file)."
-msgstr "Un repositorio puede tener cero (ej. repositorio básico) o uno o mas árboles de trabajo ligados a él. Un \"árbol de trabajo\" consiste en un \"árbol en trabajo\" y repositorio de metadatos, la mayoría de los cuales se comparten entre otros árboles de trabajo de un mismo repositorio, y algunos de los cuales son mantenidos separadamente por árbol de trabajo (ej. el índice, HEAD y pseudoreferencias como MERGE_HEAD, referencias por árbol de trabajo y fichero de configuración por árbol de trabajo)."
+msgstr "Un repositorio puede tener cero (p. ej. repositorio básico) o uno o más árboles de trabajo ligados a él. Un \"árbol de trabajo\" consiste en un \"árbol en trabajo\" y repositorio de metadatos, la mayoría de los cuales se comparten entre otros árboles de trabajo de un mismo repositorio, y algunos de los cuales son mantenidos separadamente por árbol de trabajo (p. ej. el índice, <<def_per_worktree_ref,referencias por árbol de trabajo>> y el fichero de configuración por árbol de trabajo)."
 
 #. type: Plain text
 #: en/glossary-content.adoc:771
@@ -21224,9 +21223,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/git-notes.adoc:35
-#, fuzzy
 msgid "By default, notes are saved to and read from `refs/notes/commits`, but this default can be overridden. See the <<OPTIONS,OPTIONS>>, <<CONFIGURATION,CONFIGURATION>>, and <<ENVIRONMENT,ENVIRONMENT>> sections below. If this ref does not exist, it will be quietly created when it is first needed to store a note."
-msgstr "Predeterminadamente, las notas se guardan y leen en/desde `refs/notes/commits`, pero esto se puede anular. Ver las secciones OPCIONES, CONFIGURACIÓN, y AMBIENTE mas abajo. Si esta referencia no existe, será creada silenciosamente la primera vez que se necesite guardar una nota."
+msgstr "Predeterminadamente, las notas se guardan y leen en/desde `refs/notes/commits`, pero esto se puede anular. Ver las secciones <<OPTIONS,OPCIONES>>, <<CONFIGURATION,CONFIGURACIÓN>> y <<ENVIRONMENT,AMBIENTE>> más abajo. Si esta referencia no existe, será creada silenciosamente la primera vez que se necesite guardar una nota."
 
 #. type: Plain text
 #: en/git-notes.adoc:34
@@ -23760,9 +23758,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/git-init.adoc:70 en/git-clone.adoc:362
-#, fuzzy
 msgid "Deprecated alias of `--ref-storage-format=<format>`."
-msgstr "`--ref-format=<formato>`"
+msgstr "Alias obsoleto de `--ref-storage-format=<formato>`."
 
 #. type: Plain text
 #: en/git-rev-parse.adoc:340
@@ -23771,9 +23768,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/git.adoc:603
-#, fuzzy
 msgid "Deprecated alias of `GIT_DEFAULT_REF_STORAGE_FORMAT`."
-msgstr "`GIT_DEFAULT_REF_FORMAT`"
+msgstr "Alias obsoleto de `GIT_DEFAULT_REF_STORAGE_FORMAT`."
 
 #. type: Plain text
 #: en/git.adoc:611
@@ -23782,9 +23778,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/init.adoc:23
-#, fuzzy
 msgid "Deprecated alias of `init.defaultRefStorageFormat`."
-msgstr "`init.defaultRefFormat`"
+msgstr "Alias obsoleto de `init.defaultRefStorageFormat`."
 
 #. type: Plain text
 #: en/config/trailer.adoc:110
@@ -23980,9 +23975,9 @@ msgstr ""
 
 #. type: Title ~
 #: en/git-diff.adoc:202
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "Diff branches or commits"
-msgstr "Mostrar ramas y sus confirmaciones."
+msgstr "Diferencias en ramas o confirmaciones"
 
 #. type: Title ~
 #: en/git-diff.adoc:171
@@ -24633,9 +24628,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/git-ls-remote.adoc:42
-#, fuzzy
 msgid "Do not show `HEAD` or peeled tags in the output."
-msgstr "mostrar archivos borrados en la salida"
+msgstr "No mostrar `HEAD` o etiquetas peladas en la salida."
 
 #. type: Plain text
 #: en/git-rebase.adoc:399 en/git-rebase.adoc:397
@@ -25315,9 +25309,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/core.adoc:789
-#, fuzzy
 msgid "Enable \"sparse checkout\" feature. See linkgit:git-sparse-checkout[1] for more information."
-msgstr "Ver la entrada 'pickaxe' en linkgit:gitdiffcore[7] para mas información."
+msgstr "Activa la característica \"sparse checkout\". Ver linkgit:git-sparse-checkout[1] para más información."
 
 #. type: Plain text
 #: en/git-send-email.adoc:321 en/git-send-email.adoc:302
@@ -26633,9 +26626,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/git-grep.adoc:104
-#, fuzzy
 msgid "For each _<pathspec>_ given on command line, descend at most _<depth>_ levels of directories. A value of -1 means no limit. This option is ignored if _<pathspec>_ contains active wildcards. In other words if \"a*\" matches a directory named \"a*\", \"*\" is matched literally so `--max-depth` is still effective."
-msgstr "Para cada especificación de ruta dada en la línea de comandos, desciende a lo mucho _<profundidad>_ niveles de directorios. Un valor de `-1` significa sin límite. No puede combinarse con comodines en la especificación de ruta. Dado un árbol conteniendo `foo/bar/baz`, la lista siguiente muestra las coincidencias generadas por cada conjunto de opciones:"
+msgstr "Para cada _<especificación-de-ruta>_ dada en la línea de comandos, desciende a lo mucho _<profundidad>_ niveles de directorios. Un valor de -1 significa sin límite. Esta opción es ignorada si _<especificación-de-ruta>_ contiene comodines activos. En otras palabras, si \"a*\" coincide con un directorio \"a*\", \"*\" coincide literalmente tanto que `--max-depth` aún es efectivo."
 
 #. type: Plain text
 #: en/git-check-mailmap.adoc:22
@@ -29331,9 +29323,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/sendemail.adoc:52
-#, fuzzy
 msgid "If `true`, makes linkgit:git-send-email[1] assume `--mailmap`, otherwise assume `--no-mailmap`. `False` by default."
-msgstr "Si es verdadero hace que linkgit:git-log[1], linkgit:git-show[1] y linkgit:git-whatchanged[1] asuman `--use-mailmap`, de lo contrario asumen `--no-use-mailmap`. Predeterminado a True."
+msgstr "Si es `true` hace que linkgit:git-send-email[1] asuma `--mailmap`, de lo contrario asume `--no-mailmap`. Predeterminado a `False`."
 
 #. type: Plain text
 #: en/config/sendemail.adoc:121
@@ -29622,9 +29613,8 @@ msgstr "Si surgen conflictos entre notas y no se proporciona una estrategia para
 
 #. type: Plain text
 #: en/git-notes.adoc:126
-#, fuzzy
 msgid "If conflicts arise and a strategy for automatically resolving conflicting notes (see the <<NOTES_MERGE_STRATEGIES,\"NOTES MERGE STRATEGIES\">> section) is not given, the `manual` resolver is used. This resolver checks out the conflicting notes in a special worktree (`.git/NOTES_MERGE_WORKTREE`), and instructs the user to manually resolve the conflicts there. When done, the user can either finalize the merge with `git notes merge --commit`, or abort the merge with `git notes merge --abort`."
-msgstr "Si surgen conflictos entre notas y no se proporciona una estrategia para resolverlos automáticamente (ver la sección \"ESTRATEGIAS DE FUSIÓN DE NOTAS\"), se usa el resolvedor `manual`. Este resolvedor revisa la notas en conflicto en un árbol de trabajo especial (`.git/NOTES_MERGE_WORKTREE`), e instruye al usuario a resolver manualmente los conflictos ahí. Al terminar, el usuario puede tanto finalizar la fusión con `git notes merge --commit` como abortar la fusión con `git notes merge --abort`."
+msgstr "Si surgen conflictos entre notas y no se proporciona una estrategia para resolverlos automáticamente (ver la sección <<NOTES_MERGE_STRATEGIES,\"ESTRATEGIAS DE FUSIÓN DE NOTAS\">>), se usa el resolvedor `manual`. Este resolvedor revisa la notas en conflicto en un árbol de trabajo especial (`.git/NOTES_MERGE_WORKTREE`), e instruye al usuario a resolver manualmente los conflictos ahí. Al terminar, el usuario puede tanto finalizar la fusión con `git notes merge --commit` como abortar la fusión con `git notes merge --abort`."
 
 #. type: Plain text
 #: en/git-fsck.adoc:138
@@ -30988,9 +30978,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/status.adoc:89
-#, fuzzy
 msgid "If this variable is not specified, it defaults to 'normal'. All usual spellings for Boolean value `true` are taken as `normal` and `false` as `no`. This variable can be overridden with the -u|--untracked-files option of linkgit:git-status[1] and linkgit:git-commit[1]."
-msgstr "Todas los formas comunes de escribir el valor boleano `true` se toman como `normal` y `false` como `no`. El predeterminado puede cambiarse usando la variable de configuración `status.showUntrackedFiles` documentada en linkgit:git-config[1]."
+msgstr "Si no se especifica esta variable se predetermina a 'normal'. Todas los formas comunes de escribir el valor boleano `true` se toman como `normal` y `false` como `no`. Esta variable puede se sobremontada con la opción -u|--untracked-files de linkgit:git-status[1] y linkgit:git-commit[1]."
 
 #. type: Plain text
 #: en/git.adoc:817 en/git.adoc:897 en/git.adoc:782 en/git.adoc:862
@@ -31004,9 +30993,8 @@ msgstr "Si a esta variable se le asigna una ruta, los ficheros que no son del á
 
 #. type: Plain text
 #: en/config/core.adoc:279
-#, fuzzy
 msgid "If this variable is set, `git fetch` and `git push` will use the specified command instead of `ssh` when they need to connect to a remote system. The command is in the same form as the `GIT_SSH_COMMAND` environment variable and is overridden when the environment variable is set."
-msgstr "Si cualquiera de estas variables de ambiente se asigna entonces 'git fetch' y 'git push' usarán el comando especificado en lugar de 'ssh' cuando se necesite conectar a un sistema remoto. Los parámetros de línea de comandos pasados al comando configurado los determina la variante de ssh. Ver la opción `ssh.variant` en linkgit:git-config[1] para detalles."
+msgstr "Si esta variable se asigna,`git fetch` y `git push` usarán el comando especificado en lugar de `ssh` cuando se necesite conectar a un sistema remoto. El comando está en la misma forma de la variable de ambiente `GIT_SSH_COMMAND` y es sobremontada cuando se asigna la variable de ambiente."
 
 #. type: Plain text
 #: en/git.adoc:595 en/git.adoc:581
@@ -38264,9 +38252,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/git-am.adoc:51
-#, fuzzy
 msgid "Pass `-b` flag to linkgit:git-mailinfo[1]."
-msgstr "linkgit:git-mailinfo[1]"
+msgstr "Pasa la bandera `-b` a linkgit:git-mailinfo[1]."
 
 #. type: Plain text
 #: en/git-am.adoc:47
@@ -38275,9 +38262,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/git-am.adoc:48
-#, fuzzy
 msgid "Pass `-k` flag to linkgit:git-mailinfo[1]."
-msgstr "linkgit:git-mailinfo[1]"
+msgstr "Pasa la bandera `-k` a linkgit:git-mailinfo[1]."
 
 #. type: Plain text
 #: en/git-am.adoc:113
@@ -38286,9 +38272,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/git-am.adoc:113
-#, fuzzy
 msgid "Pass `-n` flag to linkgit:git-mailinfo[1]."
-msgstr "linkgit:git-mailinfo[1]"
+msgstr "Pasa la bandera `-n` a linkgit:git-mailinfo[1]."
 
 #. type: Plain text
 #: en/git-fetch-pack.adoc:52
@@ -41733,9 +41718,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/glossary-content.adoc:597
-#, fuzzy
 msgid "See also \"REFERENCES\" in linkgit:gitdatamodel[7]."
-msgstr "Ver también linkgit:git-stash[1]."
+msgstr "Ver también \"REFERENCIAS\" en linkgit:gitdatamodel[7]."
 
 #. type: Plain text
 #: en/git-config.adoc:157 en/git-config.adoc:167 en/git-config.adoc:176
@@ -41839,9 +41823,8 @@ msgstr "Ver linkgit:git-add[1]."
 
 #. type: Plain text
 #: en/config/commitgraph.adoc:48
-#, fuzzy
 msgid "See linkgit:git-commit-graph[1] for more information."
-msgstr "Ver la entrada 'pickaxe' en linkgit:gitdiffcore[7] para mas información."
+msgstr "Ver linkgit:git-commit-graph[1] para más información."
 
 #. type: Plain text
 #: en/git-fast-import.adoc:217 en/git-fast-import.adoc:211
@@ -41926,9 +41909,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/glossary-content.adoc:672
-#, fuzzy
 msgid "See linkgit:gitrevisions[7] for descriptions of commonly used root refs."
-msgstr "Ver linkgit:gitworkflows[7] para un vistazo a los flujos de trabajo recomendados."
+msgstr "Ver linkgit:gitrevisions[7] para descripciones de referencias raíz comúnmente usadas."
 
 #. type: Plain text
 #: en/git.adoc:1147
@@ -41943,15 +41925,13 @@ msgstr "Ver linkgit:gittutorial[7] para comenzar, luego ver linkgit:giteveryday[
 
 #. type: Plain text
 #: en/config/gitweb.adoc:16
-#, fuzzy
 msgid "See linkgit:gitweb.conf[5] for description."
-msgstr "Ver linkgit:git-config[1]"
+msgstr "Ver linkgit:gitweb.conf[5] para su descripción."
 
 #. type: Plain text
 #: en/config/gitweb.adoc:6
-#, fuzzy
 msgid "See linkgit:gitweb[1] for description."
-msgstr "Ver linkgit:git-add[1]."
+msgstr "Ver linkgit:gitweb[1] para su descripción."
 
 #. type: Plain text
 #: en/git.adoc:1188 en/git.adoc:1148
@@ -41965,9 +41945,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/core.adoc:86
-#, fuzzy
 msgid "See the \"fsmonitor-watchman\" section of linkgit:githooks[5]."
-msgstr "Ver 'especificación de ruta' en linkgit:gitglossary[7]."
+msgstr "Ver la sección \"fsmonitor-watchman\" en linkgit:githooks[5]."
 
 #. type: Plain text
 #: en/git-status.adoc:159
@@ -42218,9 +42197,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/cmds-mainporcelain.adoc:96
-#, fuzzy
 msgid "Set `HEAD` or the index to a known state."
-msgstr "git-reset - Establece `HEAD` o el índice a un estado especifico"
+msgstr "Establece `HEAD` o el índice a un estado específico."
 
 #. type: Plain text
 #: en/config/difftool.adoc:45
@@ -42608,9 +42586,8 @@ msgstr "Asignando verdadero a esta variable de ambiente booleana le dice a Git q
 
 #. type: Plain text
 #: en/git.adoc:974
-#, fuzzy
 msgid "Setting this Boolean environment variable to true tells Git not to lazily fetch missing objects from the promisor remote on demand. On the server side, the `uploadpack.lazyFetchTrusted` configuration variable can control this per-repository. See linkgit:git-upload-pack[1]."
-msgstr "Asignando verdadero a esta variable de ambiente booleana le dice a Git que no traiga perezosamente objetos faltantes del remoto promitente bajo demanda."
+msgstr "Asignando verdadero a esta variable de ambiente booleana le dice a Git que no traiga perezosamente objetos faltantes del remoto promitente bajo demanda. En el lado del servidor, la variable de configuración `uploadpack.lazyFetchTrusted` puede controlar esto por repositorio. Ver linkgit:git-upload-pack[1]."
 
 #. type: Plain text
 #: en/git.adoc:967 en/git.adoc:932
@@ -42810,9 +42787,9 @@ msgstr ""
 
 #. type: Labeled list
 #: en/git-diff.adoc:179
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "Show all changes since the latest commit"
-msgstr "Mostrar ramas y sus confirmaciones."
+msgstr "Mostrar todos los cambios desde la última confirmación"
 
 #. type: Plain text
 #: en/rev-list-options.adoc:36
@@ -42892,9 +42869,9 @@ msgstr "Muestra cambios entre confirmaciones, confirmación y árbol de trabajo,
 
 #. type: Labeled list
 #: en/git-diff.adoc:207
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "Show changes between the `topic` branch and the `main` branch"
-msgstr "Cambios entre las puntas de las ramas topic y master."
+msgstr "Muestra los cambios entre las ramas `topic` y `main`"
 
 #. type: Plain text
 #: en/git-diff.adoc:25
@@ -43245,9 +43222,9 @@ msgstr ""
 
 #. type: Labeled list
 #: en/git-diff.adoc:176
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "Show staged changes"
-msgstr "Muestra los ficheros sin seguimiento."
+msgstr "Muestra los cambios presentados"
 
 #. type: Plain text
 #: en/git-ls-files.adoc:71
@@ -43522,9 +43499,9 @@ msgstr "Mostrar un objeto abreviado de manera única, como respaldo."
 
 #. type: Labeled list
 #: en/git-diff.adoc:173
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "Show unstaged changes"
-msgstr "Muestra los ficheros sin seguimiento."
+msgstr "Muestra los cambios despresentados"
 
 #. type: Labeled list
 #: en/git-diff.adoc:195
@@ -45242,9 +45219,8 @@ msgstr "Especifica el directorio de donde se usarán las plantillas; (Ver la sec
 
 #. type: Plain text
 #: en/blame-options.adoc:66
-#, fuzzy
 msgid "Specify the encoding used to output author names and commit summaries. Setting it to `none` makes blame output unconverted data. For more information see the discussion about encoding in the linkgit:git-log[1] manual page."
-msgstr "Muestra sólo el nombre de cada fichero modificado en el árbol post-imagen. Los nombres de ficheros suelen codificarse con UTF-8. Para mas información ver la discusión sobre codificación en la página del manual de linkgit:git-log[1]."
+msgstr "Especifica la codificación usada a la salida de nombres de autor y resúmenes de confirmación. Establecerla en `none` hace que la salida de blame sea datos sin convertir. Para mas información ver la discusión sobre codificación en la página del manual de linkgit:git-log[1]."
 
 #. type: Plain text
 #: en/git-send-email.adoc:187
@@ -45920,9 +45896,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/extensions.adoc:70
-#, fuzzy
 msgid "Supported formats are:"
-msgstr "otros formatos diff"
+msgstr "Los formatos soportados son:"
 
 #. type: Plain text
 #: en/git-cvsexportcommit.adoc:30
@@ -48180,9 +48155,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/showbranch.adoc:3
-#, fuzzy
 msgid "The default set of branches for linkgit:git-show-branch[1]. See linkgit:git-show-branch[1]."
-msgstr "linkgit:git-rev-list[1], linkgit:git-show-branch[1], linkgit:git-merge[1]"
+msgstr "El conjunto predeterminado de ramas para linkgit:git-show-branch[1]. Ver linkgit:git-show-branch[1]."
 
 #. type: Plain text
 #: en/config/remote.adoc:113
@@ -49000,9 +48974,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/git-add.adoc:121
-#, fuzzy
 msgid "The intent of this option is to pick and choose lines of the patch to apply, or even to modify the contents of lines to be staged. This can be quicker and more flexible than using the interactive hunk selector. However, it is easy to confuse oneself and create a patch that does not apply to the index. See <<EDITING_PATCHES,EDITING PATCHES>> below."
-msgstr "La intención de ésta opción es seleccionar y elegir líneas del parche a aplicar, o incluso para modificar el contenido de las líneas a ser preparadas. Esto puede ser mas rápido y mas flexible que usar el selector de pedazos interactivo; sin embargo, es fácil confundirse uno mismo y crear un parche que no aplica al índice. Ver EDITANDO PARCHES a continuación."
+msgstr "La intención de ésta opción es seleccionar y elegir líneas del parche a aplicar, o incluso para modificar el contenido de las líneas a ser preparadas. Esto puede ser más rápido y más flexible que usar el selector de pedazos interactivo; sin embargo, es fácil confundirse uno mismo y crear un parche que no aplica al índice. Ver <<EDITING_PATCHES,EDITANDO PARCHES>> a continuación."
 
 #. type: Plain text
 #: en/git-add.adoc:121
@@ -50209,9 +50182,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/glossary-content.adoc:591
-#, fuzzy
 msgid "The ref namespace is hierarchical. Ref names must either start with `refs/` or be located in the root of the hierarchy, in which case they must follow the naming rules for <<def_root_ref,root refs>>."
-msgstr "El espacio de nombres de referencias es jerárquico. Los nombres de referencias deben comenzar con `refs/` o estar ubicados en la raíz de la jerarquía. Para éste último, su nombre debe cumplir las reglas siguientes:"
+msgstr "El espacio de nombres de referencias es jerárquico. Los nombres de referencias deben comenzar con `refs/` o estar ubicados en la raíz de la jerarquía, en cuyo caso, debe cumplir las reglas de nombres para <<def_root_ref,referencias raíz>>."
 
 #. type: Plain text
 #: en/glossary-content.adoc:564
@@ -50792,9 +50764,8 @@ msgstr "La unidad de almacenamiento en Git. Se identifica únicamente (de unicid
 
 #. type: Plain text
 #: en/glossary-content.adoc:296
-#, fuzzy
 msgid "The unit of storage in Git. It is uniquely identified by the <<def_SHA1,SHA-1>> of its contents. Consequently, an object cannot be changed. See \"OBJECTS\" in linkgit:gitdatamodel[7] for details."
-msgstr "La unidad de almacenamiento en Git. Se identifica únicamente (de unicidad) por el <<def_SHA1,SHA1>> de su contenido. Consecuentemente, un objeto no puede ser modificado."
+msgstr "La unidad de almacenamiento en Git. Se identifica únicamente (de unicidad) por el <<def_SHA1,SHA1>> de su contenido. Consecuentemente, un objeto no puede ser modificado. Ver \"OBJETOS\" en linkgit:gitdatamodel[7] para detalles."
 
 #. type: Plain text
 #: en/git-update-index.adoc:592
@@ -52263,9 +52234,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/git-am.adoc:70
-#, fuzzy
 msgid "This flag will be passed down to linkgit:git-mailinfo[1]."
-msgstr "Ve también la opción `--amend` de linkgit:git-commit[1]."
+msgstr "Esta bandera será pasada a linkgit:git-mailinfo[1]."
 
 #. type: Plain text
 #: en/git-fast-import.adoc:1195 en/git-fast-import.adoc:1189
@@ -53734,9 +53704,8 @@ msgstr "Esta configuración se puede anular mediante la variable de entorno `GIT
 
 #. type: Plain text
 #: en/config/core.adoc:770
-#, fuzzy
 msgid "This setting defaults to \"refs/notes/commits\", and it can be overridden by the `GIT_NOTES_REF` environment variable. See linkgit:git-notes[1]."
-msgstr "Esta configuración puede anularse con la variable de ambiente `GIT_NOTES_REWRITE_MODE`."
+msgstr "Esta configuración está predeterminada a \"refs/notes/commits\", y puede anularse con la variable de ambiente `GIT_NOTES_REF`. Ver linkgit:git-notes[1]."
 
 #. type: Plain text
 #: en/config/hook.adoc:105
@@ -55675,9 +55644,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/git-format-patch.adoc:118
-#, fuzzy
 msgid "Use _<dir>_ to store the resulting files, instead of the current working directory."
-msgstr "Para restaurar todos los ficheros en el directorio actual"
+msgstr "Usar _<directorio>_ para almacenar los ficheros resultantes, en lugar del directorio de trabajo actual."
 
 #. type: Plain text
 #: en/git-format-patch.adoc:291
@@ -57811,9 +57779,8 @@ msgstr "Cuando se fusionan notas, resuelve conflictos de notas usando la estrate
 
 #. type: Plain text
 #: en/git-notes.adoc:234
-#, fuzzy
 msgid "When merging notes, resolve notes conflicts using the given strategy. The following strategies are recognized: `manual` (default), `ours`, `theirs`, `union` and `cat_sort_uniq`. This option overrides the `notes.mergeStrategy` configuration setting. See the <<NOTES_MERGE_STRATEGIES,\"NOTES MERGE STRATEGIES\">> section below for more information on each notes merge strategy."
-msgstr "Cuando se fusionan notas, resuelve conflictos de notas usando la estrategia dada. Se reconocen las estrategias siguientes: `manual` (predeterminada), `ours`, `theirs`, `union` y `cat_sort_uniq`. Esta opción anula la configuración `notes.mergeStrategy`. Ver la sección \"ESTRATEGIAS DE FUSIÓN DE NOTAS\" mas abajo para mayor información sobre cada estrategia."
+msgstr "Cuando se fusionan notas, resuelve conflictos de notas usando la estrategia dada. Se reconocen las estrategias siguientes: `manual` (predeterminada), `ours`, `theirs`, `union` y `cat_sort_uniq`. Esta opción anula la configuración `notes.mergeStrategy`. Ver la sección <<NOTES_MERGE_STRATEGIES,\"ESTRATEGIAS DE FUSIÓN DE NOTAS\">> más abajo para mayor información sobre cada estrategia."
 
 #. type: Plain text
 #: en/merge-options.adoc:69
@@ -69778,9 +69745,8 @@ msgstr "`combined`"
 
 #. type: Plain text
 #: en/config/core.adoc:696
-#, fuzzy
 msgid "`commit-graph` hardens the commit-graph file."
-msgstr "[[def_commit_graph_file]]fichero confirmación-grafo"
+msgstr "`commit-graph` solidifica el fichero confirmación-grafo."
 
 #. type: Labeled list
 #: en/config/hook.adoc:94
@@ -74905,9 +74871,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/column.adoc:12
-#, fuzzy
 msgid "always show in columns"
-msgstr "Mostrar data en columnas."
+msgstr "mostrar siempre en columnas"
 
 #. type: Labeled list
 #: en/config/advice.adoc:23
@@ -79797,9 +79762,8 @@ msgstr "git-instaweb(1)"
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:7
-#, fuzzy
 msgid "git-interpret-trailers - Add or parse metadata in commit messages"
-msgstr "Agregar o analizar información estructurada en mensajes de commit."
+msgstr "git-interpret-trailers - Agregar o analizar metadatos en mensajes de confirmación"
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:7
@@ -83873,9 +83837,9 @@ msgstr ""
 
 #. type: Labeled list
 #: en/config/maintenance.adoc:63
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "maintenance.commit-graph.auto"
-msgstr "Formato del grafo de confirmaciones de Git."
+msgstr "maintenance.commit-graph.auto"
 
 #. type: Labeled list
 #: en/config/maintenance.adoc:96
@@ -84139,9 +84103,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/column.adoc:14
-#, fuzzy
 msgid "never show in columns"
-msgstr "Revierte algunas confirmaciones existentes."
+msgstr "nunca mostrar en columnas"
 
 #. type: Labeled list
 #: en/git-add.adoc:436 en/git-add.adoc:435
@@ -87376,9 +87339,9 @@ msgstr ""
 
 #. type: Title =
 #: en/config/core.adoc:332
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "true)."
-msgstr "`true`"
+msgstr "true)."
 
 #. type: Plain text
 #: en/git-cherry-pick.adoc:257 en/git-cherry-pick.adoc:252
