@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: git documentation\n"
 "Report-Msgid-Bugs-To: jn.avila@free.fr\n"
 "POT-Creation-Date: 2026-12-04 21:30+0100\n"
-"PO-Revision-Date: 2026-11-23 09:33+0000\n"
-"Last-Translator: Zhengguo Yang <yangzhg@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-06 00:52+0000\n"
+"Last-Translator: Zhengguo Yang <yangzhgg@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: zh_HANS-CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #. type: delimited block -
 #: en/git-rerere.adoc:205
@@ -1230,9 +1230,9 @@ msgstr "\t只有在合并的时候才有用。\n"
 
 #. type: Plain text
 #: en/config/apply.adoc:9 en/config/apply.adoc:16
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "\tSee linkgit:git-apply[1].\n"
-msgstr "linkgit:git-apply[1]."
+msgstr "\t参见 linkgit:git-apply[1]。\n"
 
 #. type: Plain text
 #: en/config/clone.adoc:18
@@ -2785,6 +2785,9 @@ msgid ""
 "    # Which is equivalent to\n"
 "    $ git config --global alias.last.command \"cat-file commit HEAD\"\n"
 msgstr ""
+"    $ git config --global alias.last \"cat-file commit HEAD\"\n"
+"    # 等效写法\n"
+"    $ git config --global alias.last.command \"cat-file commit HEAD\"\n"
 
 #. type: delimited block -
 #: en/git-p4.adoc:245 en/git-p4.adoc:244
@@ -4470,6 +4473,11 @@ msgid ""
 "[alias \"rätta till\"]\n"
 "    command = commit --amend\n"
 msgstr ""
+"# 使用子节（允许任意字符，包括 UTF-8 字符）\n"
+"[alias \"hämta\"]\n"
+"    command = fetch\n"
+"[alias \"rätta till\"]\n"
+"    command = commit --amend\n"
 
 #. type: delimited block -
 #: en/config/alias.adoc:24
@@ -4480,6 +4488,10 @@ msgid ""
 "    co = checkout\n"
 "    st = status\n"
 msgstr ""
+"# 不使用子节（仅允许 ASCII 字母、数字和连字符）\n"
+"[alias]\n"
+"    co = checkout\n"
+"    st = status\n"
 
 #. type: delimited block -
 #: en/git-rev-list.adoc:101
@@ -18673,7 +18685,7 @@ msgstr "一个布尔值，用于抑制在每个空输出行前打印空格这一
 #. type: Plain text
 #: en/config/clean.adoc:3
 msgid "A boolean to make git-clean refuse to delete files unless -f is given. Defaults to true."
-msgstr ""
+msgstr "布尔值。设为 true 时，只有给出 -f，git-clean 才会删除文件。默认为 true。"
 
 #. type: Plain text
 #: en/config/color.adoc:137
@@ -18917,7 +18929,7 @@ msgstr "`--only-trailers --only-input --unfold` 的简写。使用它可以只�
 #. type: Plain text
 #: en/config/alias.adoc:78
 msgid "A convenient way to deal with this is to write your script operations in an inline function that is then called with any arguments from the command-line. For example `alias.cmd = \"!c() { echo $1 | grep $2 ; }; c\"` will correctly execute the prior example."
-msgstr ""
+msgstr "一种简便的办法是在别名中直接定义函数，把脚本操作写在函数里，再将命令行参数传给它。例如，`alias.cmd = \"!c() { echo $1 | grep $2 ; }; c\"` 就能让上例按预期执行。"
 
 #. type: Plain text
 #: en/git-tag.adoc:48
@@ -19312,7 +19324,7 @@ msgstr "一个形式为 `stash@{<版本>}` 的引用。如果没有给出 _<贮�
 #. type: Plain text
 #: en/config/attr.adoc:6
 msgid "A reference to a tree in the repository from which to read attributes, instead of the `.gitattributes` file in the working tree. If the value does not resolve to a valid tree object, an empty tree is used instead. When the `GIT_ATTR_SOURCE` environment variable or `--attr-source` command line option are used, this configuration variable has no effect."
-msgstr ""
+msgstr "指定仓库中用来读取属性的树，取代工作区中的 `.gitattributes` 文件。如果该值无法解析为有效的树对象，则使用空树。如果设置了 `GIT_ATTR_SOURCE` 环境变量或指定了 `--attr-source` 命令行选项，此配置变量不生效。"
 
 #. type: Plain text
 #: en/glossary-content.adoc:603
@@ -19844,7 +19856,7 @@ msgstr "当处理以 base64 或 quoted-printable 编码发送的电子邮件，�
 #. type: Plain text
 #: en/config/rerere.adoc:13
 msgid "Activate recording of resolved conflicts, so that identical conflict hunks can be resolved automatically, should they be encountered again. By default, linkgit:git-rerere[1] is enabled if there is an `rr-cache` directory under the `$GIT_DIR`, e.g. if \"rerere\" was previously used in the repository."
-msgstr ""
+msgstr "启用后会记录冲突的解决方式，再次遇到相同的冲突块时即可自动解决。默认情况下，如果 `$GIT_DIR` 中有 `rr-cache` 目录（例如此前已在仓库中使用过 \"rerere\"），就会启用 linkgit:git-rerere[1]。"
 
 #. type: delimited block =
 #: en/git-fast-import.adoc:1421 en/git-fast-import.adoc:1415
@@ -19929,7 +19941,7 @@ msgstr "在邮件标题中添加 `Cc:` 标头。这是在任何配置的头信�
 #. type: Plain text
 #: en/config/am.adoc:20
 msgid "Add a `Message-ID` trailer based on the email header to the commit when using linkgit:git-am[1] (see linkgit:git-interpret-trailers[1]). See also the `--message-id` and `--no-message-id` options."
-msgstr ""
+msgstr "使用 linkgit:git-am[1] 时，根据邮件头在提交说明中添加 `Message-ID` 尾注（参见 linkgit:git-interpret-trailers[1]）。另见 `--message-id` 和 `--no-message-id` 选项。"
 
 #. type: Plain text
 #: en/git-cherry-pick.adoc:114 en/git-revert.adoc:108
@@ -20201,6 +20213,8 @@ msgid ""
 "Advice shown when a non-trivial submodule merge conflict is\n"
 "encountered.\n"
 msgstr ""
+"遇到无法简单解决的\n"
+"子模块合并冲突时显示。\n"
 
 #. type: Plain text
 #: en/glossary-content.adoc:445 en/glossary-content.adoc:443
@@ -20473,7 +20487,7 @@ msgstr "算法"
 #. type: Plain text
 #: en/config/pretty.adoc:9
 msgid "Alias for a --pretty= format string, as specified in linkgit:git-log[1]. Any aliases defined here can be used just as the built-in pretty formats could. For example, running `git config pretty.changelog \"format:* %H %s\"` would cause the invocation `git log --pretty=changelog` to be equivalent to running `git log \"--pretty=format:* %H %s\"`. Note that an alias with the same name as a built-in format will be silently ignored."
-msgstr ""
+msgstr "为 linkgit:git-log[1] 所述的 --pretty= 格式字符串定义别名。这里定义的别名可以像内置格式一样使用。例如，运行 `git config pretty.changelog \"format:* %H %s\"` 后，`git log --pretty=changelog` 就等同于 `git log \"--pretty=format:* %H %s\"`。与内置格式同名的别名会被忽略，且不显示提示。"
 
 #. type: delimited block -
 #: en/git-http-backend.adoc:194 en/git-http-backend.adoc:193
@@ -20808,9 +20822,8 @@ msgstr "允许覆写新仓库的对象格式。参见 linkgit:git-init[1] 中的
 
 #. type: Plain text
 #: en/config/init.adoc:28
-#, fuzzy
 msgid "Allows overriding the default object storage format for new repositories. See `--object-storage-format=` in linkgit:git-init[1]. Both the command line option and the `GIT_DEFAULT_OBJECT_STORAGE_FORMAT` environment variable take precedence over this config."
-msgstr "允许覆写新仓库的引用存储格式。参见 linkgit:git-init[1] 中的 `--ref-format=`。命令行选项和环境变量 `GIT_DEFAULT_REF_FORMAT` 都优先于该配置。"
+msgstr "覆盖新仓库默认的对象存储格式。参见 linkgit:git-init[1] 中的 `--object-storage-format=`。命令行选项和 `GIT_DEFAULT_OBJECT_STORAGE_FORMAT` 环境变量的优先级都高于此配置。"
 
 #. type: Plain text
 #: en/config/init.adoc:21
@@ -20819,9 +20832,8 @@ msgstr "允许覆写新仓库的引用存储格式。参见 linkgit:git-init[1] 
 
 #. type: Plain text
 #: en/config/init.adoc:21
-#, fuzzy
 msgid "Allows overriding the default ref storage format for new repositories. See `--ref-storage-format=` in linkgit:git-init[1]. Both the command line option and the `GIT_DEFAULT_REF_STORAGE_FORMAT` environment variable take precedence over this config."
-msgstr "允许覆写新仓库的引用存储格式。参见 linkgit:git-init[1] 中的 `--ref-format=`。命令行选项和环境变量 `GIT_DEFAULT_REF_FORMAT` 都优先于该配置。"
+msgstr "覆盖新仓库默认的引用存储格式。参见 linkgit:git-init[1] 中的 `--ref-storage-format=`。命令行选项和 `GIT_DEFAULT_REF_STORAGE_FORMAT` 环境变量的优先级都高于此配置。"
 
 #. type: Plain text
 #: en/for-each-ref-options.adoc:85
@@ -21464,12 +21476,12 @@ msgstr "任何接受任意 <对象> 的 Git 命令也可以使用下面的符号
 #. type: Plain text
 #: en/config/url.adoc:11
 msgid "Any URL that starts with this value will be rewritten to start, instead, with <base>. In cases where some site serves a large number of repositories, and serves them with multiple access methods, and some users need to use different access methods, this feature allows people to specify any of the equivalent URLs and have Git automatically rewrite the URL to the best alternative for the particular user, even for a never-before-seen repository on the site. When more than one insteadOf strings match a given URL, the longest match is used."
-msgstr ""
+msgstr "如果 URL 以该值开头，Git 会将开头替换为 <base>。当一个站点提供大量仓库且支持多种访问方式，而不同用户需要使用不同方式时，用户可以指定任意等效的 URL，让 Git 自动将其改写为最适合自己的 URL，即使此前从未访问过该站点上的这个仓库也同样适用。如果有多个 insteadOf 值匹配同一 URL，使用最长的匹配项。"
 
 #. type: Plain text
 #: en/config/url.adoc:30
 msgid "Any URL that starts with this value will not be pushed to; instead, it will be rewritten to start with <base>, and the resulting URL will be pushed to. In cases where some site serves a large number of repositories, and serves them with multiple access methods, some of which do not allow push, this feature allows people to specify a pull-only URL and have Git automatically use an appropriate URL to push, even for a never-before-seen repository on the site. When more than one pushInsteadOf strings match a given URL, the longest match is used. If a remote has an explicit pushurl, Git will ignore this setting for that remote."
-msgstr ""
+msgstr "推送时，如果 URL 以该值开头，Git 会将开头替换为 <base>，并向改写后的 URL 推送。当一个站点为大量仓库提供多种访问方式，且其中某些方式不允许推送时，用户可以指定只用于拉取的 URL，让 Git 在推送时自动选用合适的 URL，即使此前从未访问过该站点上的这个仓库也同样适用。如果有多个 pushInsteadOf 值匹配同一 URL，使用最长的匹配项。如果为某个远程仓库显式设置了 pushurl，Git 会对该远程仓库忽略此配置。"
 
 #. type: Plain text
 #: en/git-filter-branch.adoc:637 en/git-filter-branch.adoc:636
@@ -21950,7 +21962,7 @@ msgstr "由于Git提交形成了一个有向无环图（DAG），在每一步找
 #. type: Plain text
 #: en/config/advice.adoc:12
 msgid "As they are intended to help human users, these messages are output to the standard error. When tools that run Git as a subprocess find them disruptive, they can set `GIT_ADVICE=0` in the environment to squelch all advice messages."
-msgstr ""
+msgstr "这些提示供人阅读，因此写入标准错误。如果工具将 Git 作为子进程运行，而这些提示会干扰工具，可以在环境中设置 `GIT_ADVICE=0`，关闭所有提示。"
 
 #. type: Plain text
 #: en/config/uploadpack.adoc:142
@@ -23188,9 +23200,8 @@ msgstr "默认情况下，如果给了 `--staged`，内容将从 `HEAD` 恢复�
 
 #. type: Plain text
 #: en/config/am.adoc:15
-#, fuzzy
 msgid "By default, linkgit:git-am[1] will fail if the patch does not apply cleanly. When set to true, this setting tells linkgit:git-am[1] to fall back on 3-way merge if the patch records the identity of blobs it is supposed to apply to and we have those blobs available locally (equivalent to giving the `--3way` option from the command line). Defaults to `false`."
-msgstr "当补丁不能干净地应用时，如果补丁记录了它应该应用到的二进制文件的身份，并且我们有这些二进制文件可以在本地使用，那么就退回到三路合并。`--no-3way` 可以用来覆盖 am.threeWay 配置变量。更多信息，见 linkgit:git-config[1] 中的 am.threeWay。"
+msgstr "默认情况下，补丁无法直接应用时，linkgit:git-am[1] 会失败。设为 true 后，如果补丁记录了它所适用的数据对象的标识，并且本地有这些对象，linkgit:git-am[1] 就会改为尝试三方合并，相当于在命令行指定 `--3way`。默认为 `false`。"
 
 #. type: Plain text
 #: en/config/repack.adoc:8
@@ -23664,7 +23675,7 @@ msgstr ""
 #. type: Plain text
 #: en/config/alias.adoc:74
 msgid "Care should be taken if your shell alias is a \"one-liner\" script with multiple commands (e.g. in a pipeline), references multiple arguments, or is otherwise not able to handle positional arguments added at the end. For example: `alias.cmd = \"!echo $1 | grep $2\"` called as `git cmd 1 2` will be executed as 'echo $1 | grep $2 1 2', which is not what you want."
-msgstr ""
+msgstr "如果 shell 别名是包含多条命令的单行脚本（例如管道）、引用了多个参数，或因其他原因无法处理追加到末尾的位置参数，就要特别小心。例如，定义 `alias.cmd = \"!echo $1 | grep $2\"` 后，运行 `git cmd 1 2` 实际执行的是 'echo $1 | grep $2 1 2'，结果与你预期的不同。"
 
 #. type: Plain text
 #: en/git-read-tree.adoc:235
@@ -23785,12 +23796,12 @@ msgstr "使用 Git fast-import 导入 p4 中的更改集。"
 #. type: Plain text
 #: en/config/i18n.adoc:10
 msgid "Character encoding the commit messages are converted to when running 'git log' and friends."
-msgstr ""
+msgstr "运行 'git log' 等命令时，将提交说明转换为此字符编码。"
 
 #. type: Plain text
 #: en/config/i18n.adoc:7
 msgid "Character encoding the commit messages are stored in; Git itself does not care per se, but this information is necessary e.g. when importing commits from emails or in the gitk graphical history browser (and possibly in other places in the future or in other porcelains). See e.g. linkgit:git-mailinfo[1]. Defaults to 'utf-8'."
-msgstr ""
+msgstr "存储提交说明时使用的字符编码。Git 本身不要求使用特定编码，但从邮件导入提交、用 gitk 图形界面浏览历史等操作需要这项信息，将来的其他操作或其他高层命令也可能用到它。例如，参见 linkgit:git-mailinfo[1]。默认为 'utf-8'。"
 
 #. type: Plain text
 #: en/git-check-attr.adoc:44
@@ -24113,7 +24124,7 @@ msgstr "除非你只是做一些微不足道的修改，比如删除几个文件
 #. type: Plain text
 #: en/config/alias.adoc:5
 msgid "Command aliases for the linkgit:git[1] command wrapper. Aliases can be defined using two syntaxes:"
-msgstr ""
+msgstr "为 linkgit:git[1] 命令入口定义别名。有两种写法："
 
 #. type: Plain text
 #: en/git-remote-ext.adoc:25
@@ -25795,9 +25806,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/init.adoc:23
-#, fuzzy
 msgid "Deprecated alias of `init.defaultRefStorageFormat`."
-msgstr "`init.defaultRefFormat`"
+msgstr "`init.defaultRefStorageFormat` 的已弃用别名。"
 
 #. type: Plain text
 #: en/config/trailer.adoc:110
@@ -26704,9 +26714,8 @@ msgstr "不要把 `---` 当作提交信息的结尾。当你知道你的输入�
 
 #. type: Plain text
 #: en/config/blame.adoc:22
-#, fuzzy
 msgid "Do not treat root commits as boundaries in linkgit:git-blame[1]. This option defaults to false."
-msgstr "不把根提交当作边界。 这也可以通过 `blame.showRoot` 配置选项来控制。"
+msgstr "让 linkgit:git-blame[1] 不把根提交视为边界。默认为 false。"
 
 #. type: Plain text
 #: en/blame-options.adoc:8
@@ -32192,30 +32201,27 @@ msgstr "若设为 `true`，则在客户端和服务器尝试找出共同提交�
 #. type: Plain text
 #: en/config/grep.adoc:18
 msgid "If set to `true`, enable `--extended-regexp` option by default. This option is ignored when the `grep.patternType` option is set to a value other than `default`."
-msgstr ""
+msgstr "设为 `true` 时，默认启用 `--extended-regexp` 选项。如果 `grep.patternType` 的值不是 `default`，Git 会忽略此设置。"
 
 #. type: Plain text
 #: en/config/grep.adoc:25
-#, fuzzy
 msgid "If set to `true`, enable `--full-name` option by default."
-msgstr "如果设为 true，则默认启用 `--update-refs` 选项。"
+msgstr "设为 `true` 时，默认启用 `--full-name` 选项。"
 
 #. type: Plain text
 #: en/config/grep.adoc:3
-#, fuzzy
 msgid "If set to `true`, enable `-n` option by default."
-msgstr "如果设为 true，则默认启用 `--update-refs` 选项。"
+msgstr "设为 `true` 时，默认启用 `-n` 选项。"
 
 #. type: Plain text
 #: en/config/grep.adoc:6
-#, fuzzy
 msgid "If set to `true`, enable the `--column` option by default."
-msgstr "如果设为 true，则默认启用 `--update-refs` 选项。"
+msgstr "设为 `true` 时，默认启用 `--column` 选项。"
 
 #. type: Plain text
 #: en/config/grep.adoc:28
 msgid "If set to `true`, fall back to `git grep --no-index` if `git grep` is executed outside of a git repository. Defaults to `false`."
-msgstr ""
+msgstr "设为 `true` 时，在 Git 仓库之外运行 `git grep` 会改用 `git grep --no-index`。默认为 `false`。"
 
 #. type: Plain text
 #: en/config/push.adoc:129
@@ -32523,7 +32529,7 @@ msgstr "如果动作是 `reject`，git-credential 将把描述发送到任何配
 #. type: Plain text
 #: en/config/alias.adoc:61
 msgid "If the alias expansion is prefixed with an exclamation point, it will be treated as a shell command. For example, defining `alias.new = !gitk --all --not ORIG_HEAD`, the invocation `git new` is equivalent to running the shell command `gitk --all --not ORIG_HEAD`. Note:"
-msgstr ""
+msgstr "如果别名展开后的内容以感叹号开头，Git 会将其作为 shell 命令执行。例如，定义 `alias.new = !gitk --all --not ORIG_HEAD` 后，调用 `git new` 等同于运行 shell 命令 `gitk --all --not ORIG_HEAD`。请注意："
 
 #. type: Plain text
 #: en/config/gc.adoc:62
@@ -32907,7 +32913,7 @@ msgstr "如果运行 `git p4 submit` 的用户不在 p4 用户映射中，`git p
 #. type: Plain text
 #: en/config/pager.adoc:8
 msgid "If the value is boolean, turns on or off pagination of the output of a particular Git subcommand when writing to a tty. Otherwise, turns on pagination for the subcommand using the pager specified by the value of `pager.<cmd>`. If `--paginate` or `--no-pager` is specified on the command line, it takes precedence over this option. To disable pagination for all commands, set `core.pager` or `GIT_PAGER` to `cat`."
-msgstr ""
+msgstr "如果值为布尔值，则控制特定 Git 子命令向终端写入输出时是否分页。其他值会启用分页，并指定该子命令使用的分页器，即 `pager.<cmd>` 的值。命令行中指定的 `--paginate` 或 `--no-pager` 优先于此设置。要为所有命令关闭分页，将 `core.pager` 或 `GIT_PAGER` 设为 `cat`。"
 
 #. type: Plain text
 #: en/git.adoc:822 en/git.adoc:902 en/git.adoc:787 en/git.adoc:867
@@ -33229,7 +33235,7 @@ msgstr ""
 #. type: Plain text
 #: en/config/uploadarchive.adoc:6
 msgid "If true, allow clients to use `git archive --remote` to request any tree, whether reachable from the ref tips or not. See the discussion in the \"SECURITY\" section of linkgit:git-upload-archive[1] for more details. Defaults to `false`."
-msgstr ""
+msgstr "设为 true 时，允许客户端使用 `git archive --remote` 请求任意树，无论从引用顶端能否到达该树。详见 linkgit:git-upload-archive[1] 的“安全”一节。默认为 `false`。"
 
 #. type: Plain text
 #: en/git-archive.adoc:171 en/git-archive.adoc:166
@@ -33254,7 +33260,7 @@ msgstr "如果为 true，且尚未设置相关 refspec，则 fetch 在 prune 时
 #. type: Plain text
 #: en/config/am.adoc:7
 msgid "If true, linkgit:git-am[1] will call linkgit:git-mailsplit[1] for patches in mbox format with parameter `--keep-cr`. In this case linkgit:git-mailsplit[1] will not remove `\\r` from lines ending with `\\r\\n`. Can be overridden by giving `--no-keep-cr` from the command line."
-msgstr ""
+msgstr "设为 true 时，linkgit:git-am[1] 处理 mbox 格式的补丁时会向 linkgit:git-mailsplit[1] 传入 `--keep-cr`。这样，linkgit:git-mailsplit[1] 就会保留以 `\\r\\n` 结尾的行中的 `\\r`。可以在命令行指定 `--no-keep-cr` 来覆盖此设置。"
 
 #. type: Plain text
 #: en/config/core.adoc:195
@@ -33274,7 +33280,7 @@ msgstr "如果为真，则使 linkgit:git-log[1]、linkgit:git-show[1] 和 linkg
 #. type: Plain text
 #: en/config/mailinfo.adoc:6
 msgid "If true, makes linkgit:git-mailinfo[1] (and therefore linkgit:git-am[1]) act by default as if the --scissors option was provided on the command-line. When active, this feature removes everything from the message body before a scissors line (i.e. consisting mainly of \">8\", \"8<\" and \"-\")."
-msgstr ""
+msgstr "设为 true 时，linkgit:git-mailinfo[1] 默认按命令行给出了 --scissors 选项来处理邮件，linkgit:git-am[1] 也因此具有相同的行为。启用后，会移除邮件正文中剪切线之前的全部内容。剪切线主要由 \">8\"、\"8<\" 和 \"-\" 组成。"
 
 #. type: Plain text
 #: en/config/remote.adoc:43
@@ -33910,7 +33916,7 @@ msgstr "忽略 `file` 中列出的修订，其格式必须与 `fsck.skipList` �
 #. type: Plain text
 #: en/config/blame.adoc:33
 msgid "Ignore revisions listed in the file, one unabbreviated object name per line, in linkgit:git-blame[1]. Whitespace and comments beginning with `#` are ignored. If `.git-blame-ignore-revs` exists at the root of the working tree (or `HEAD:.git-blame-ignore-revs` in a bare repository), it is added as the initial element in the list of ignore-revs files. Other files listed in the configuration are also used, but an empty element makes all elements that appeared before in the list forgotten. This option will be handled before the command line option `--ignore-revs-file`."
-msgstr ""
+msgstr "让 linkgit:git-blame[1] 忽略文件中列出的修订，每行一个完整的对象名。空白字符和以 `#` 开头的注释会被忽略。如果工作区根目录中存在 `.git-blame-ignore-revs`（裸仓库中为 `HEAD:.git-blame-ignore-revs`），它会排在忽略修订文件列表的首位。配置中列出的其他文件也会生效，但空条目会清除列表中此前的所有条目。此配置先于命令行选项 `--ignore-revs-file` 处理。"
 
 #. type: Plain text
 #: en/git-am.adoc:67 en/git-am.adoc:66
@@ -36342,9 +36348,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/mailmap.adoc:15
-#, fuzzy
 msgid "Like `mailmap.file`, but consider the value as a reference to a blob in the repository. If both `mailmap.file` and `mailmap.blob` are given, both are parsed, with entries from `mailmap.file` taking precedence. In a bare repository, this defaults to `HEAD:.mailmap`. In a non-bare repository, it defaults to empty."
-msgstr "类似于 `--mailmap-file` 选项，但将值视为对仓库中 blob 的引用。如果同时指定了 `--mailmap-file` 和 `--mailmap-blob` 选项，则优先使用 `--mailmap-file` 选项中的条目。"
+msgstr "类似 `mailmap.file`，但该值指向仓库中的数据对象。如果同时设置了 `mailmap.file` 和 `mailmap.blob`，Git 会解析两者，且 `mailmap.file` 中的条目优先。裸仓库中默认为 `HEAD:.mailmap`，非裸仓库中默认为空。"
 
 #. type: Plain text
 #: en/git-stash.adoc:116 en/git-stash.adoc:118
@@ -37219,7 +37224,7 @@ msgstr "将 P4 用户映射到 Git 中的名称和电子邮件地址。使用格
 #. type: Plain text
 #: en/cmds-userinterfaces.adoc:15
 msgid "Map author/committer names and/or E-Mail addresses."
-msgstr "地图作者/修订者姓名和/或电子邮件地址。"
+msgstr "将作者或提交者的姓名、电子邮件地址或两者映射为规范形式。"
 
 #. type: Plain text
 #: en/git-svn.adoc:1148 en/git-svn.adoc:1146
@@ -37229,12 +37234,12 @@ msgstr "Subversion 版本号与 Git 提交名之间的映射。 在未设置 noM
 #. type: Plain text
 #: en/config/blame.adoc:41
 msgid "Mark lines that were changed by an ignored revision that we attributed to another commit with a '?' in the output of linkgit:git-blame[1]."
-msgstr ""
+msgstr "如果某行曾被忽略的修订修改，但可以归到其他提交，则在 linkgit:git-blame[1] 的输出中用 '?' 标记该行。"
 
 #. type: Plain text
 #: en/config/blame.adoc:38
 msgid "Mark lines that were changed by an ignored revision that we could not attribute to another commit with a '*' in the output of linkgit:git-blame[1]."
-msgstr ""
+msgstr "如果某行曾被忽略的修订修改，又无法归到其他提交，则在 linkgit:git-blame[1] 的输出中用 '*' 标记该行。"
 
 #. type: Plain text
 #: en/git-rebase.adoc:998 en/git-rebase.adoc:994
@@ -38191,7 +38196,7 @@ msgstr "请注意，上述任何 'refs/*' 都可能来自 `$GIT_DIR/refs` 目录
 #. type: Plain text
 #: en/config/url.adoc:18
 msgid "Note that any protocol restrictions will be applied to the rewritten URL. If the rewrite changes the URL to use a custom protocol or remote helper, you may need to adjust the `protocol.*.allow` config to permit the request. In particular, protocols you expect to use for submodules must be set to `always` rather than the default of `user`. See the description of `protocol.allow` above."
-msgstr ""
+msgstr "协议限制适用于改写后的 URL。如果改写后的 URL 使用自定义协议或远程辅助程序，可能需要调整 `protocol.*.allow` 配置以允许此请求。特别是，子模块要使用的协议必须设为 `always`，默认的 `user` 不够。参见上文对 `protocol.allow` 的说明。"
 
 #. type: Plain text
 #: en/git-archive.adoc:192 en/git-archive.adoc:187
@@ -38416,7 +38421,7 @@ msgstr "请注意，我们将使用的例子实际上是一个小型例子，我
 #. type: Plain text
 #: en/config/alias.adoc:55
 msgid "Note that the first word of an alias does not necessarily have to be a command. It can be a command-line option that will be passed into the invocation of `git`. In particular, this is useful when used with `-c` to pass in one-time configurations or `-p` to force pagination. For example, `loud-rebase = -c commit.verbose=true rebase` can be defined such that running `git loud-rebase` would be equivalent to `git -c commit.verbose=true rebase`. Also, `ps = -p status` would be a helpful alias since `git ps` would paginate the output of `git status` where the original command does not."
-msgstr ""
+msgstr "别名展开后的第一个词也可以是传给 `git` 的命令行选项。例如，可以用 `-c` 传入仅对本次调用生效的配置，或用 `-p` 强制分页。定义 `loud-rebase = -c commit.verbose=true rebase` 后，运行 `git loud-rebase` 就等同于运行 `git -c commit.verbose=true rebase`。同理，定义 `ps = -p status` 后，`git ps` 会分页显示 `git status` 默认不分页的输出。"
 
 #. type: Plain text
 #: en/rev-list-options.adoc:1020 en/rev-list-options.adoc:1016
@@ -38861,7 +38866,7 @@ msgstr ""
 #. type: Plain text
 #: en/config/grep.adoc:22
 msgid "Number of grep worker threads to use. If unset (or set to 0), Git will use as many threads as the number of logical cores available."
-msgstr ""
+msgstr "指定 grep 使用的工作线程数。未设置或设为 0 时，Git 使用的线程数等于可用的逻辑核心数。"
 
 #. type: Plain text
 #: en/config/sendemail.adoc:130
@@ -40182,7 +40187,7 @@ msgstr "重写添加文件的可执行位。可执行位仅在索引中更改，
 #. type: Plain text
 #: en/config/browser.adoc:9
 msgid "Override the path for the given tool that may be used to browse HTML help (see `-w` option in linkgit:git-help[1]) or a working repository in gitweb (see linkgit:git-instaweb[1])."
-msgstr ""
+msgstr "覆盖指定工具的路径。此工具可用于浏览 HTML 帮助（见 linkgit:git-help[1] 的 `-w` 选项），也可用于在 gitweb 中浏览正在使用的仓库（见 linkgit:git-instaweb[1]）。"
 
 #. type: Plain text
 #: en/config/man.adoc:12
@@ -44634,7 +44639,7 @@ msgstr "为 `log` 命令设置默认的日期时间模式。为 `log.date` 设�
 #. type: Plain text
 #: en/config/grep.adoc:13
 msgid "Set the default matching behavior. Using a value of `basic`, `extended`, `fixed`, or `perl` will enable the `--basic-regexp`, `--extended-regexp`, `--fixed-strings`, or `--perl-regexp` option accordingly, while the value `default` will use the `grep.extendedRegexp` option to choose between `basic` and `extended`."
-msgstr ""
+msgstr "指定默认的匹配方式。`basic`、`extended`、`fixed` 和 `perl` 分别启用 `--basic-regexp`、`--extended-regexp`、`--fixed-strings` 和 `--perl-regexp`。值为 `default` 时，由 `grep.extendedRegexp` 决定使用 `basic` 还是 `extended`。"
 
 #. type: Plain text
 #: en/git-submodule.adoc:212 en/git-submodule.adoc:204
@@ -44730,6 +44735,10 @@ msgid ""
 "`pushFetchFirst`, `pushNeedsForce`, and `pushRefNeedsUpdate`\n"
 "simultaneously.\n"
 msgstr ""
+"将此变量设为 `false` 可同时关闭\n"
+"`pushNonFFCurrent`、`pushNonFFMatching`、`pushAlreadyExists`、\n"
+"`pushFetchFirst`、`pushNeedsForce` 和\n"
+"`pushRefNeedsUpdate`。\n"
 
 #. type: Plain text
 #: en/config/fetch.adoc:86
@@ -44859,7 +44868,7 @@ msgstr "设置读取 gitattributes 的树状对象。"
 #. type: Plain text
 #: en/config/alias.adoc:79
 msgid "Setting `GIT_TRACE=1` can help you debug the command being run for your alias."
-msgstr ""
+msgstr "设置 `GIT_TRACE=1` 可以帮助你调试别名实际运行的命令。"
 
 #. type: Plain text
 #: en/config/fsck.adoc:11
@@ -44955,7 +44964,7 @@ msgstr ""
 #. type: Plain text
 #: en/config/revert.adoc:3
 msgid "Setting this variable to true makes `git revert` behave as if the `--reference` option is given."
-msgstr ""
+msgstr "设为 true 时，运行 `git revert` 等同于指定了 `--reference` 选项。"
 
 #. type: Plain text
 #: en/git-ls-files.adoc:35
@@ -44965,12 +44974,12 @@ msgstr "可以使用多个标志来确定显示哪些文件，如果索引中有
 #. type: Plain text
 #: en/config/alias.adoc:68
 msgid "Shell command aliases always receive any extra arguments provided to the Git command-line as positional arguments."
-msgstr ""
+msgstr "传给 Git 命令行的额外参数总会作为位置参数传给 shell 命令别名。"
 
 #. type: Plain text
 #: en/config/alias.adoc:64
 msgid "Shell commands will be executed from the top-level directory of a repository, which may not necessarily be the current directory."
-msgstr ""
+msgstr "shell 命令在仓库的顶层目录中执行，该目录可能与当前目录不同。"
 
 #. type: Title ~
 #: en/git-status.adoc:174
@@ -45150,7 +45159,7 @@ msgstr "为边界提交显示空白的 SHA-1。 这也可以通过 `blame.blankB
 #. type: Plain text
 #: en/config/blame.adoc:4
 msgid "Show blank commit object name for boundary commits in linkgit:git-blame[1]. This option defaults to false."
-msgstr ""
+msgstr "在 linkgit:git-blame[1] 的输出中，将边界提交的提交对象名留空。默认为 false。"
 
 #. type: Plain text
 #: en/git-show-branch.adoc:50
@@ -45299,6 +45308,12 @@ msgid ""
 "by linkgit:git-switch[1] or\n"
 "linkgit:git-checkout[1] when switching branches.\n"
 msgstr ""
+"在以下位置说明如何从当前状态继续：\n"
+"linkgit:git-status[1] 的输出，\n"
+"用 linkgit:git-commit[1] 编写提交说明时\n"
+"显示的模板，\n"
+"以及 linkgit:git-switch[1] 或\n"
+"linkgit:git-checkout[1] 切换分支时显示的帮助信息。\n"
 
 #. type: Plain text
 #: en/git-rev-parse.adoc:237 en/git-rev-parse.adoc:236
@@ -45577,7 +45592,7 @@ msgstr "显示使用当前仓库作为子模块的父项目工作区（如果存
 #. type: Plain text
 #: en/config/blame.adoc:18
 msgid "Show the author email instead of author name in linkgit:git-blame[1]. This option defaults to false."
-msgstr ""
+msgstr "让 linkgit:git-blame[1] 显示作者的电子邮件地址，取代作者姓名。默认为 false。"
 
 #. type: Plain text
 #: en/git-blame.adoc:83
@@ -45927,6 +45942,8 @@ msgid ""
 "Shown by various commands when conflicts\n"
 "prevent the operation from being performed.\n"
 msgstr ""
+"各种命令因冲突而无法\n"
+"执行所请求的操作时显示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:133
@@ -45935,6 +45952,8 @@ msgid ""
 "Shown on failure in the output of linkgit:git-rm[1], to\n"
 "give directions on how to proceed from the current state.\n"
 msgstr ""
+"linkgit:git-rm[1] 执行失败时，\n"
+"在输出中说明如何从当前状态继续。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:178
@@ -45943,6 +45962,8 @@ msgid ""
 "Shown when Git is waiting for editor input. Relevant\n"
 "when e.g. the editor is not launched inside the terminal.\n"
 msgstr ""
+"Git 正在等待编辑器输入时显示。\n"
+"例如编辑器在终端外启动时，此提示有助于说明等待的原因。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:66
@@ -45952,12 +45973,15 @@ msgid ""
 "cannot be rewritten as a descendant of the squashed commit, to\n"
 "tell the user about `--update-refs=head`.\n"
 msgstr ""
+"如果本地分支无法改写为压缩合并所得提交的后代，\n"
+"导致 `git history squash` 拒绝执行，\n"
+"则提示用户可以使用 `--update-refs=head`。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:51
 #, no-wrap
 msgid "Shown when a fast-forward is not possible.\n"
-msgstr ""
+msgstr "无法快进时显示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:30
@@ -45967,6 +45991,9 @@ msgid ""
 "the same remote-tracking branch namespace and causes branch\n"
 "tracking set-up to fail.\n"
 msgstr ""
+"多个远程仓库的获取引用规格\n"
+"映射到同一远程跟踪分支命名空间，\n"
+"导致无法设置分支跟踪关系时显示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:69
@@ -45975,12 +46002,14 @@ msgid ""
 "Shown when a hook is ignored because the hook is not\n"
 "set as executable.\n"
 msgstr ""
+"钩子因未设为可执行\n"
+"而被忽略时显示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:135
 #, no-wrap
 msgid "Shown when a sequencer command is already in progress.\n"
-msgstr ""
+msgstr "已有一个序列操作命令正在执行时显示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:142
@@ -45990,6 +46019,9 @@ msgid ""
 "due to an unexpected set of files existing outside of the\n"
 "sparse-checkout.\n"
 msgstr ""
+"稀疏索引展开为完整索引时显示。\n"
+"这通常是因为稀疏检出范围之外\n"
+"出现了意料之外的文件。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:162
@@ -45998,12 +46030,14 @@ msgid ""
 "Shown when a submodule.alternateErrorStrategy option\n"
 "configured to \"die\" causes a fatal error.\n"
 msgstr ""
+"submodule.alternateErrorStrategy 选项设为 \"die\"\n"
+"并因此触发致命错误时显示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:77
 #, no-wrap
 msgid "Shown when a user attempts to recursively tag a tag object.\n"
-msgstr ""
+msgstr "用户尝试给标签对象再打一个标签时显示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:168
@@ -46012,6 +46046,8 @@ msgid ""
 "Shown when a user runs a submodule command that fails\n"
 "because `git submodule update --init` was not run.\n"
 msgstr ""
+"运行子模块命令时，如果先前未运行\n"
+"`git submodule update --init` 而导致失败，则显示此提示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:175
@@ -46021,6 +46057,9 @@ msgid ""
 "is asked to update index entries outside the current sparse\n"
 "checkout.\n"
 msgstr ""
+"要求 linkgit:git-add[1] 或 linkgit:git-rm[1]\n"
+"更新当前稀疏检出范围之外的索引条目时，\n"
+"会显示此提示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:26
@@ -46029,6 +46068,8 @@ msgid ""
 "Shown when linkgit:git-am[1] fails to apply a patch\n"
 "file, to tell the user the location of the file.\n"
 msgstr ""
+"linkgit:git-am[1] 无法应用补丁文件时，\n"
+"指出该文件所在的位置。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:55
@@ -46038,6 +46079,9 @@ msgid ""
 "differs from what is set locally and the user has opted into\n"
 "receiving a warning in this situation.\n"
 msgstr ""
+"linkgit:git-fetch[1] 发现远程 `HEAD`\n"
+"与本地设置不同时，如果用户已选择接收此类警告，\n"
+"则显示此提示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:59
@@ -46047,14 +46091,19 @@ msgid ""
 "to calculate forced updates after ref updates, or to warn\n"
 "that the check is disabled.\n"
 msgstr ""
+"linkgit:git-fetch[1] 更新引用后，\n"
+"如果判断哪些更新是强制更新耗时过长，则显示提示。\n"
+"也用于提醒用户这项检查已关闭。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:44
-#, fuzzy, no-wrap
+#, no-wrap
 msgid ""
 "Shown when linkgit:git-merge[1] refuses to\n"
 "merge to avoid overwriting local changes.\n"
-msgstr "参见 linkgit:git-merge[1] 以了解一些解决此类冲突的提示。"
+msgstr ""
+"linkgit:git-merge[1] 为避免覆盖本地改动\n"
+"而拒绝合并时显示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:92
@@ -46063,6 +46112,8 @@ msgid ""
 "Shown when linkgit:git-push[1] fails due to a\n"
 "non-fast-forward update to the current branch.\n"
 msgstr ""
+"对当前分支的更新无法快进，\n"
+"导致 linkgit:git-push[1] 失败时显示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:113
@@ -46075,6 +46126,12 @@ msgid ""
 "`refs/heads/*` or `refs/tags/*` based on the type of the\n"
 "source object.\n"
 msgstr ""
+"linkgit:git-push[1] 无法根据源引用和目标引用\n"
+"推断源引用在远程应属于哪个命名空间，\n"
+"但仍能根据源对象的类型\n"
+"给出推送建议时，会显示此提示。\n"
+"建议的目标是 `refs/heads/*`\n"
+"或 `refs/tags/*`。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:101
@@ -46084,6 +46141,9 @@ msgid ""
 "a branch when its remote-tracking ref has updates that we\n"
 "do not have locally.\n"
 msgstr ""
+"分支的远程跟踪引用包含本地尚未取得的更新，\n"
+"导致 linkgit:git-push[1] 拒绝强制更新该分支时，\n"
+"会显示此提示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:80
@@ -46092,6 +46152,8 @@ msgid ""
 "Shown when linkgit:git-push[1] rejects an update that\n"
 "does not qualify for fast-forwarding (e.g., a tag.)\n"
 msgstr ""
+"linkgit:git-push[1] 拒绝无法按快进方式进行的更新时显示\n"
+"（例如更新已有标签）。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:89
@@ -46102,6 +46164,10 @@ msgid ""
 "object that is not a commit-ish, or make the remote\n"
 "ref point at an object that is not a commit-ish.\n"
 msgstr ""
+"以下两种更新被 linkgit:git-push[1] 拒绝时显示：\n"
+"覆盖一个指向无法解析为提交的对象的远程引用，\n"
+"或让远程引用改为指向\n"
+"无法解析为提交的对象。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:84
@@ -46111,6 +46177,9 @@ msgid ""
 "tries to overwrite a remote ref that points at an\n"
 "object we do not have.\n"
 msgstr ""
+"若远程引用指向本地没有的对象，\n"
+"linkgit:git-push[1] 拒绝覆盖该引用时，\n"
+"会显示此提示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:138
@@ -46119,6 +46188,8 @@ msgid ""
 "Shown when linkgit:git-rebase[1] skips a commit that has already\n"
 "been cherry-picked onto the upstream branch.\n"
 msgstr ""
+"linkgit:git-rebase[1] 跳过已经拣选到\n"
+"上游分支的提交时显示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:127
@@ -46128,6 +46199,9 @@ msgid ""
 "seconds to refresh the index after reset, to tell the user\n"
 "that they can use the `--no-refresh` option.\n"
 msgstr ""
+"linkgit:git-reset[1] 在重置后\n"
+"刷新索引耗时超过 2 秒时，\n"
+"提示用户可以使用 `--no-refresh` 选项。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:148
@@ -46139,6 +46213,11 @@ msgid ""
 "appear if `status.aheadBehind` is false or the option\n"
 "`--no-ahead-behind` is given.\n"
 msgstr ""
+"linkgit:git-status[1] 计算本地引用相对于远程跟踪引用\n"
+"领先和落后的提交数时，如果用时超出预期，\n"
+"则显示此提示。\n"
+"如果 `status.aheadBehind` 为 false，或给出了\n"
+"`--no-ahead-behind` 选项，则不显示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:159
@@ -46148,6 +46227,9 @@ msgid ""
 "seconds to enumerate untracked files, to tell the user that\n"
 "they can use the `-u` option.\n"
 msgstr ""
+"linkgit:git-status[1] 列出未跟踪的文件\n"
+"耗时超过 2 秒时，\n"
+"提示用户可以使用 `-u` 选项。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:171
@@ -46156,6 +46238,8 @@ msgid ""
 "Shown when linkgit:git-switch[1] refuses to detach HEAD\n"
 "without the explicit `--detach` option.\n"
 msgstr ""
+"未显式指定 `--detach` 选项，\n"
+"导致 linkgit:git-switch[1] 拒绝让 HEAD 游离时显示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:41
@@ -46172,6 +46256,16 @@ msgid ""
 "to be used by default in some situations where this\n"
 "advice would be printed.\n"
 msgstr ""
+"当传给\n"
+"linkgit:git-checkout[1] 或 linkgit:git-switch[1] 的参数\n"
+"匹配多个远程仓库中同名的跟踪分支时，\n"
+"Git 会显示此提示。\n"
+"如果参数只匹配一个远程跟踪分支，\n"
+"Git 原本会检出该分支。\n"
+"在某些会显示此提示的情况下，\n"
+"可以指定默认使用的远程仓库。\n"
+"设置方法见配置变量\n"
+"`checkout.defaultRemote`。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:106
@@ -46182,6 +46276,10 @@ msgid ""
 "suggesting that the remote and branch be given as separate\n"
 "arguments.\n"
 msgstr ""
+"传给 linkgit:git-push[1] 的仓库参数\n"
+"没有配置为远程仓库，却形似 `<remote>/<branch>` 引用时，\n"
+"会提示用户将远程仓库和分支\n"
+"作为两个单独的参数传入。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:17
@@ -46190,6 +46288,8 @@ msgid ""
 "Shown when the user accidentally adds one\n"
 "git repo inside of another.\n"
 msgstr ""
+"用户意外地把一个 Git 仓库\n"
+"添加到另一个仓库中时显示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:23
@@ -46198,6 +46298,8 @@ msgid ""
 "Shown when the user attempts to add an ignored file to\n"
 "the index.\n"
 msgstr ""
+"尝试将被忽略的文件\n"
+"添加到索引时显示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:123
@@ -46206,6 +46308,8 @@ msgid ""
 "Shown when the user provides an illegal ref name, to\n"
 "tell the user about the ref syntax documentation.\n"
 msgstr ""
+"用户提供无效的引用名称时，\n"
+"提示用户查阅引用语法文档。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:97
@@ -46216,6 +46320,10 @@ msgid ""
 "specified a refspec that isn't the current branch) and\n"
 "it resulted in a non-fast-forward error.\n"
 msgstr ""
+"运行 linkgit:git-push[1] 显式推送“匹配的引用”时，\n"
+"如果遇到非快进错误，则显示此提示。\n"
+"这里的显式推送指使用 `:`，\n"
+"或指定当前分支以外的引用规格。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:20
@@ -46224,6 +46332,8 @@ msgid ""
 "Shown when the user runs `git add` without providing\n"
 "the pathspec parameter.\n"
 msgstr ""
+"运行 `git add` 时\n"
+"未指定路径规格参数，则显示此提示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:182
@@ -46233,6 +46343,9 @@ msgid ""
 "invalid reference, to tell the user how to create a new unborn\n"
 "branch instead.\n"
 msgstr ""
+"用户尝试从无效的引用创建工作树时，\n"
+"说明如何改为创建一个\n"
+"尚无提交的新分支。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:62
@@ -46241,6 +46354,8 @@ msgid ""
 "Shown when the user tries to delete a not fully merged\n"
 "branch without the force option set.\n"
 msgstr ""
+"用户尝试删除尚未完全合并的分支，\n"
+"又未指定强制删除选项时显示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:49
@@ -46251,6 +46366,10 @@ msgid ""
 "to move to the detached HEAD state, to tell the user how\n"
 "to create a local branch after the fact.\n"
 msgstr ""
+"用户通过 linkgit:git-switch[1]\n"
+"或 linkgit:git-checkout[1]\n"
+"进入 HEAD 游离状态时，\n"
+"说明如何在此位置创建本地分支。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:73
@@ -46260,18 +46379,21 @@ msgid ""
 "system username and domain name, to tell the user how to\n"
 "set their identity configuration.\n"
 msgstr ""
+"Git 根据系统用户名和域名\n"
+"推断用户身份时，\n"
+"说明如何自行配置身份信息。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:120
 #, no-wrap
 msgid "Shown when there is an error after editing the rebase todo list.\n"
-msgstr ""
+msgstr "编辑变基待办列表后出现错误时显示。\n"
 
 #. type: Plain text
 #: en/config/advice.adoc:75
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "Shown when various commands stop because of conflicts.\n"
-msgstr "展示各种类型的对象。"
+msgstr "各种命令因冲突而停止时显示。\n"
 
 #. type: Plain text
 #: en/git-show-branch.adoc:117
@@ -47044,7 +47166,7 @@ msgstr "源代码管理（工具）。"
 #. type: Plain text
 #: en/config/includeif.adoc:6
 msgid "Special variables to include other configuration files. See the \"CONFIGURATION FILE\" section in the main linkgit:git-config[1] documentation, specifically the \"Includes\" and \"Conditional Includes\" subsections."
-msgstr ""
+msgstr "用于引入其他配置文件的特殊变量。参见 linkgit:git-config[1] 手册“配置文件”一节中的“包括”和“有条件的包括”两小节。"
 
 #. type: Plain text
 #: en/git-mailinfo.adoc:36
@@ -47158,9 +47280,8 @@ msgstr "指定用于输出作者姓名和提交摘要的编码。设置为 `none
 
 #. type: Plain text
 #: en/config/blame.adoc:14
-#, fuzzy
 msgid "Specifies the format used to output dates in linkgit:git-blame[1]. If unset the iso format is used. For supported values, see the discussion of the `--date` option at linkgit:git-log[1]."
-msgstr "指定用于输出日期的格式。如果没有提供 --date，则使用 blame.date 配置变量的值。如果 blame.date 配置变量也没有设置，则使用 iso 格式。关于支持的值，请参见 linkgit:git-log[1] 中关于 --date 选项的讨论。"
+msgstr "指定 linkgit:git-blame[1] 输出日期时使用的格式。未设置时使用 iso 格式。可用值见 linkgit:git-log[1] 对 `--date` 选项的说明。"
 
 #. type: Plain text
 #: en/blame-options.adoc:77
@@ -47359,7 +47480,7 @@ msgstr "指定用于自定义段落间分隔符的字符串（根据需要在末
 #. type: Plain text
 #: en/config/web.adoc:4
 msgid "Specify a web browser that may be used by some commands. Currently only linkgit:git-instaweb[1] and linkgit:git-help[1] may use it."
-msgstr ""
+msgstr "指定某些命令可以使用的网页浏览器。目前只有 linkgit:git-instaweb[1] 和 linkgit:git-help[1] 可能会使用它。"
 
 #. type: Plain text
 #: en/git-send-email.adoc:437 en/git-send-email.adoc:418
@@ -47526,7 +47647,7 @@ msgstr "指定在生成的补丁中用来表示新、旧或上下文行的字符
 #. type: Plain text
 #: en/config/browser.adoc:5
 msgid "Specify the command to invoke the specified browser. The specified command is evaluated in shell with the URLs passed as arguments. (See linkgit:git-web{litdd}browse[1].)"
-msgstr ""
+msgstr "指定启动该浏览器的命令。shell 执行此命令时会将 URL 作为参数传入。（参见 linkgit:git-web{litdd}browse[1]。）"
 
 #. type: Plain text
 #: en/config/difftool.adoc:25
@@ -48723,7 +48844,7 @@ msgstr "当某些文件由于索引错误而无法添加时，使用 `git add` �
 #. type: Plain text
 #: en/config/apply.adoc:14
 msgid "Tells `git apply` how to handle whitespace, in the same way as the `--whitespace` option."
-msgstr ""
+msgstr "指定 `git apply` 如何处理空白字符，效果与 `--whitespace` 选项相同。"
 
 #. type: Plain text
 #: en/config/branch.adoc:8
@@ -50532,9 +50653,8 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/showbranch.adoc:3
-#, fuzzy
 msgid "The default set of branches for linkgit:git-show-branch[1]. See linkgit:git-show-branch[1]."
-msgstr "linkgit:git-rev-list[1], linkgit:git-show-branch[1], linkgit:git-merge[1]"
+msgstr "指定 linkgit:git-show-branch[1] 默认列出的分支。参见 linkgit:git-show-branch[1]。"
 
 #. type: Plain text
 #: en/config/remote.adoc:113
@@ -51463,7 +51583,7 @@ msgstr ""
 #. type: Plain text
 #: en/config/rerere.adoc:21
 msgid "The length of time, in milliseconds, to wait for the rerere lock when another process holds it, typically a background `git rerere gc`. Value 0 means not to wait at all; -1 means to wait indefinitely. Default is 1000 (i.e., wait for 1 second). A `git rerere gc` run by `git maintenance run --auto` or `git gc --auto` does not wait and does nothing while the lock is held."
-msgstr ""
+msgstr "其他进程（通常是在后台运行的 `git rerere gc`）持有 rerere 锁时，等待该锁的时间，单位为毫秒。0 表示不等待，-1 表示无限期等待。默认值为 1000，即等待 1 秒。由 `git maintenance run --auto` 或 `git gc --auto` 启动的 `git rerere gc` 遇到锁被占用时不会等待，也不会执行任何操作。"
 
 #. type: Plain text
 #: en/git.adoc:1186 en/git.adoc:1146
@@ -51493,7 +51613,7 @@ msgstr "从标准输入读取模式列表，而非从参数列表读取。"
 #. type: Plain text
 #: en/config/remotes.adoc:3
 msgid "The list of remotes which are fetched by \"git remote update <group>\". See linkgit:git-remote[1]."
-msgstr ""
+msgstr "指定运行 \"git remote update <group>\" 时从哪些远程仓库获取更新。参见 linkgit:git-remote[1]。"
 
 #. type: Plain text
 #: en/glossary-content.adoc:167
@@ -51514,7 +51634,7 @@ msgstr "除任何已配置的邮件映射文件外，读取指定的邮件映射
 #. type: Plain text
 #: en/config/mailmap.adoc:8
 msgid "The location of an augmenting mailmap file. The default mailmap, located in the root of the repository, is loaded first, then the mailmap file pointed to by this variable. The location of the mailmap file may be in a repository subdirectory, or somewhere outside of the repository itself. See linkgit:git-shortlog[1] and linkgit:git-blame[1]."
-msgstr ""
+msgstr "补充 mailmap 文件的位置。Git 先加载仓库根目录中的默认 mailmap，再加载此变量指定的文件。补充文件可以位于仓库的子目录中，也可以位于仓库之外。参见 linkgit:git-shortlog[1] 和 linkgit:git-blame[1]。"
 
 #. type: Plain text
 #: en/git-format-patch.adoc:61 en/git-format-patch.adoc:60
@@ -53863,7 +53983,7 @@ msgstr ""
 #. type: Plain text
 #: en/config/advice.adoc:7
 msgid "These variables control various optional help messages designed to aid new users. When left unconfigured, Git will give the message alongside instructions on how to squelch it. You can tell Git that you have understood the issue and no longer need a specific help message by setting the corresponding variable to `false`."
-msgstr ""
+msgstr "这些变量控制 Git 为新用户提供的各类提示。默认情况下，Git 会显示提示，并说明如何关闭它。如果你已经了解某个问题，可以将对应的变量设为 `false`，关闭该提示。"
 
 #. type: Plain text
 #: en/git-cvsserver.adoc:316
@@ -54422,7 +54542,7 @@ msgstr "通过在 `refs/remotes/origin` 下创建对远程分支头的引用，�
 #. type: Plain text
 #: en/config/blame.adoc:9
 msgid "This determines the coloring scheme to be applied to blame output. It can be 'repeatedLines', 'highlightRecent', or 'none' which is the default."
-msgstr ""
+msgstr "指定 blame 输出的配色方案。可用值为 'repeatedLines'、'highlightRecent'，以及默认值 'none'。"
 
 #. type: Plain text
 #: en/git-svn.adoc:828
@@ -55091,7 +55211,7 @@ msgstr "它现在是 `ort` 的同义词。它在 v2.49.0 之前是一个替代�
 #. type: Plain text
 #: en/config/completion.adoc:7
 msgid "This is only used by git-completion.bash to add or remove commands from the list of completed commands. Normally only porcelain commands and a few select others are completed. You can add more commands, separated by space, in this variable. Prefixing the command with '-' will remove it from the existing list."
-msgstr ""
+msgstr "此变量仅由 git-completion.bash 使用，用于调整支持补全的命令列表。默认只补全面向用户的高层命令和少数其他命令。可以在这里添加更多命令，以空格分隔。在命令前加上 '-' 可将其从现有列表中移除。"
 
 #. type: Plain text
 #: en/line-range-format.adoc:23
@@ -56314,9 +56434,8 @@ msgstr "该值保存一个 URI，用于在从 origin Git 服务器执行增量 f
 
 #. type: Plain text
 #: en/config/tar.adoc:6
-#, fuzzy
 msgid "This variable can be used to restrict the permission bits of tar archive entries. The default is 0002, which turns off the world write bit. The special value \"user\" indicates that the archiving user's umask will be used instead. See umask(2) and linkgit:git-archive[1]."
-msgstr "这个变量可以用来限制 tar 存档条目的权限位。 默认值是 0002，它关闭了世界写入位。 特殊值 \"user\" 表示将使用归档用户的 umask 来代替。 详情见 umask(2)。 如果使用 `--remote`，那么只有远程仓库的配置才会生效。"
+msgstr "限制 tar 归档中条目的权限位。默认值为 0002，会清除其他用户的写权限位。特殊值 \"user\" 表示使用创建归档的用户的 umask。参见 umask(2) 和 linkgit:git-archive[1]。"
 
 #. type: Plain text
 #: en/git-archive.adoc:153 en/git-archive.adoc:148
@@ -56575,7 +56694,7 @@ msgstr ""
 #. type: Plain text
 #: en/config/alias.adoc:45
 msgid "To avoid confusion and troubles with script usage, aliases that hide existing Git commands are ignored except for deprecated commands. Arguments are split by spaces, the usual shell quoting and escaping are supported. A quote pair or a backslash can be used to quote them."
-msgstr ""
+msgstr "为避免混淆或干扰脚本，Git 会忽略与现有命令同名的别名，但已弃用的命令除外。参数以空格分隔，支持常见的 shell 引用和转义语法。可以用成对的引号括住空格，也可以用反斜杠转义。"
 
 #. type: Plain text
 #: en/git-fast-import.adoc:1353 en/git-fast-import.adoc:1347
@@ -60521,7 +60640,7 @@ msgstr ""
 #. type: Plain text
 #: en/config/apply.adoc:7
 msgid "When set to `change`, tells `git apply` to ignore changes in whitespace, in the same way as the `--ignore-space-change` option. When set to one of: `no`, `none`, `never`, `false`, it tells `git apply` to respect all whitespace differences."
-msgstr ""
+msgstr "设为 `change` 时，`git apply` 会忽略空白字符的变化，效果与 `--ignore-space-change` 相同。设为 `no`、`none`、`never` 或 `false` 时，`git apply` 会区分所有空白字符差异。"
 
 #. type: Plain text
 #: en/fetch-options.adoc:273
@@ -60536,7 +60655,7 @@ msgstr "若设为 `true`，在操作开始前自动创建临时贮藏条目，�
 #. type: Plain text
 #: en/config/rerere.adoc:5
 msgid "When set to true, `git-rerere` updates the index with the resulting contents after it cleanly resolves conflicts using previously recorded resolutions. Defaults to false."
-msgstr ""
+msgstr "设为 true 后，如果 `git-rerere` 使用先前记录的解决方案成功解决冲突，它会将结果写入索引。默认为 false。"
 
 #. type: Plain text
 #: en/config/interactive.adoc:8
@@ -60866,12 +60985,12 @@ msgstr "当第一次调用指定的命令来添加带有指定 <token> 的尾注
 #. type: Plain text
 #: en/config/splitindex.adoc:24
 msgid "When the split index feature is used, shared index files that were not modified since the time this variable specifies will be removed when a new shared index file is created. The value \"now\" expires all entries immediately, and \"never\" suppresses expiration altogether. The default value is \"2.weeks.ago\". Note that a shared index file is considered modified (for the purpose of expiration) each time a new split-index file is either created based on it or read from it. See linkgit:git-update-index[1]."
-msgstr ""
+msgstr "启用拆分索引时，每次创建新的共享索引文件，都会移除从此变量指定的时间点起就未再修改过的共享索引文件。\"now\" 会让所有条目立即过期，\"never\" 会完全关闭过期清理。默认为 \"2.weeks.ago\"。计算过期时间时，每当基于某个共享索引文件创建新的拆分索引文件，或从该共享索引文件读取拆分索引时，该共享索引文件都视为已修改。参见 linkgit:git-update-index[1]。"
 
 #. type: Plain text
 #: en/config/splitindex.adoc:13
 msgid "When the split index feature is used, this specifies the percent of entries the split index can contain compared to the total number of entries in both the split index and the shared index before a new shared index is written. The value should be between 0 and 100. If the value is 0, then a new shared index is always written; if it is 100, a new shared index is never written. By default, the value is 20, so a new shared index is written if the number of entries in the split index would be greater than 20 percent of the total number of entries. See linkgit:git-update-index[1]."
-msgstr ""
+msgstr "启用拆分索引时，此值规定拆分索引条目数最多可占拆分索引和共享索引条目总数的百分比。超过这一比例就写入新的共享索引。取值范围为 0 至 100。0 表示始终写入新的共享索引，100 表示永不写入。默认值为 20，即拆分索引条目数将超过总数的 20% 时写入新的共享索引。参见 linkgit:git-update-index[1]。"
 
 #. type: Plain text
 #: en/config/repack.adoc:66
@@ -61937,7 +62056,7 @@ msgstr "执行 `worktree add <路径>` 且未给出 _<提交号>_ 时，如果�
 #. type: Plain text
 #: en/config/alias.adoc:33
 msgid "With a Git alias defined, e.g.,"
-msgstr ""
+msgstr "例如，按下面的方式定义一个 Git 别名后，"
 
 #. type: Plain text
 #: en/git-branch.adoc:91
@@ -61957,7 +62076,7 @@ msgstr ""
 #. type: Plain text
 #: en/config/alias.adoc:15
 msgid "With a subsection, e.g., `[alias \"co\"] command = checkout`. The alias name can contain any characters (except for newlines and NUL bytes), including UTF-8, and is matched case-sensitively as raw bytes. You define the action of the alias in the `command`."
-msgstr ""
+msgstr "使用子节，例如 `[alias \"co\"] command = checkout`。别名可以包含除换行符和 NUL 字节以外的任意字符，包括 UTF-8 字符。Git 按原始字节区分大小写进行匹配。别名执行的操作由 `command` 指定。"
 
 #. type: Plain text
 #: en/pretty-options.adoc:83
@@ -62135,7 +62254,7 @@ msgstr "未指定 `mode` 时，诊断归档将包含 `git diagnose` 默认报告
 #. type: Plain text
 #: en/config/alias.adoc:11
 msgid "Without a subsection, e.g., `[alias] co = checkout`. The alias name (\"co\" in this example) is limited to ASCII alphanumeric characters and `-`, and is matched case-insensitively."
-msgstr ""
+msgstr "不使用子节，例如 `[alias] co = checkout`。别名（本例中的 \"co\"）只能包含 ASCII 字母、数字和 `-`，匹配时不区分大小写。"
 
 #. type: Plain text
 #: en/git-push.adoc:712 en/git-push.adoc:710
@@ -71177,7 +71296,7 @@ msgstr "`GIT_PAGER`"
 #. type: Plain text
 #: en/config/alias.adoc:66
 msgid "`GIT_PREFIX` is set as returned by running `git rev-parse --show-prefix` from the original current directory. See linkgit:git-rev-parse[1]."
-msgstr ""
+msgstr "`GIT_PREFIX` 的值是在原工作目录中运行 `git rev-parse --show-prefix` 得到的结果。参见 linkgit:git-rev-parse[1]。"
 
 #. type: Labeled list
 #: en/git.adoc:1068 en/git.adoc:1031
@@ -71850,21 +71969,21 @@ msgstr "`always` 总会在发送前确认。"
 
 #. type: Labeled list
 #: en/config/am.adoc:1
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`am.keepcr`"
-msgstr "`keep`"
+msgstr "`am.keepcr`"
 
 #. type: Labeled list
 #: en/config/am.adoc:16
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`am.messageId`"
-msgstr "消息\n"
+msgstr "`am.messageId`"
 
 #. type: Labeled list
 #: en/config/am.adoc:8
 #, no-wrap
 msgid "`am.threeWay`"
-msgstr ""
+msgstr "`am.threeWay`"
 
 #. type: Plain text
 #: en/config/http.adoc:29
@@ -73871,9 +73990,8 @@ msgstr "本手册页只描述了最常用的选项。"
 
 #. type: Plain text
 #: en/config/alias.adoc:39
-#, fuzzy
 msgid "`git last` is equivalent to `git cat-file commit HEAD`."
-msgstr "`auto` 等同于 `cc` + `compose`"
+msgstr "`git last` 等同于 `git cat-file commit HEAD`。"
 
 #. type: Labeled list
 #: en/git-log.adoc:175 en/git-log.adoc:172
@@ -74438,45 +74556,45 @@ msgstr "`gpgsig`"
 
 #. type: Labeled list
 #: en/config/grep.adoc:4
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`grep.column`"
-msgstr "`--no-column`"
+msgstr "`grep.column`"
 
 #. type: Labeled list
 #: en/config/grep.adoc:14
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`grep.extendedRegexp`"
-msgstr "grep.extendedRegexp"
+msgstr "`grep.extendedRegexp`"
 
 #. type: Labeled list
 #: en/config/grep.adoc:26
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`grep.fallbackToNoIndex`"
-msgstr "grep.fallbackToNoIndex"
+msgstr "`grep.fallbackToNoIndex`"
 
 #. type: Labeled list
 #: en/config/grep.adoc:23
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`grep.fullName`"
-msgstr "grep.fullName"
+msgstr "`grep.fullName`"
 
 #. type: Labeled list
 #: en/config/grep.adoc:1
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`grep.lineNumber`"
-msgstr "行号"
+msgstr "`grep.lineNumber`"
 
 #. type: Labeled list
 #: en/config/grep.adoc:7
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`grep.patternType`"
-msgstr "grep.patternType"
+msgstr "`grep.patternType`"
 
 #. type: Labeled list
 #: en/config/grep.adoc:19
 #, no-wrap
 msgid "`grep.threads`"
-msgstr ""
+msgstr "`grep.threads`"
 
 #. type: Labeled list
 #: en/git-init.adoc:123 en/git-init.adoc:109
@@ -74741,9 +74859,9 @@ msgstr "`init.defaultObjectFormat`"
 
 #. type: Labeled list
 #: en/config/init.adoc:23
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`init.defaultObjectStorageFormat`"
-msgstr "`init.defaultObjectFormat`"
+msgstr "`init.defaultObjectStorageFormat`"
 
 #. type: Labeled list
 #: en/config/init.adoc:21 en/config/init.adoc:16
@@ -74758,9 +74876,9 @@ msgstr ""
 
 #. type: Labeled list
 #: en/config/init.adoc:16
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`init.defaultRefStorageFormat`"
-msgstr "`init.defaultRefFormat`"
+msgstr "`init.defaultRefStorageFormat`"
 
 #. type: Labeled list
 #: en/config/init.adoc:6
@@ -77444,19 +77562,19 @@ msgstr "添加未跟踪文件"
 #: en/config/advice.adoc:14
 #, no-wrap
 msgid "addEmbeddedRepo"
-msgstr ""
+msgstr "addEmbeddedRepo"
 
 #. type: Labeled list
 #: en/config/advice.adoc:17
 #, no-wrap
 msgid "addEmptyPathspec"
-msgstr ""
+msgstr "addEmptyPathspec"
 
 #. type: Labeled list
 #: en/config/advice.adoc:20
 #, no-wrap
 msgid "addIgnoredFile"
-msgstr ""
+msgstr "addIgnoredFile"
 
 #. type: Plain text
 #: en/git-status.adoc:217
@@ -77482,21 +77600,21 @@ msgstr "添加上下文（\" \"）行或添加删除（\"-\"）行"
 
 #. type: Labeled list
 #: en/config/advice.adoc:1
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "advice.*"
-msgstr "--no-advice"
+msgstr "advice.*"
 
 #. type: Labeled list
 #: en/config/alias.adoc:1
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "alias.*"
-msgstr "`alias`"
+msgstr "alias.*"
 
 #. type: Labeled list
 #: en/config/alias.adoc:2
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "alias.*.command"
-msgstr "命令"
+msgstr "alias.*.command"
 
 #. type: delimited block -
 #: en/git-http-backend.adoc:226 en/git-http-backend.adoc:225
@@ -77555,13 +77673,13 @@ msgstr "以列显示数据。"
 #: en/config/advice.adoc:23
 #, no-wrap
 msgid "amWorkDir"
-msgstr ""
+msgstr "amWorkDir"
 
 #. type: Labeled list
 #: en/config/advice.adoc:26
 #, no-wrap
 msgid "ambiguousFetchRefspec"
-msgstr ""
+msgstr "ambiguousFetchRefspec"
 
 #. type: Plain text
 #: en/diff-format.adoc:54
@@ -77737,9 +77855,9 @@ msgstr "属性匹配（attr）"
 
 #. type: Labeled list
 #: en/config/attr.adoc:1
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "attr.tree"
-msgstr "属性匹配"
+msgstr "attr.tree"
 
 #. type: delimited block -
 #: en/git-http-backend.adoc:250 en/git-http-backend.adoc:249
@@ -77967,49 +78085,49 @@ msgstr "历史追溯"
 #: en/config/blame.adoc:1
 #, no-wrap
 msgid "blame.blankBoundary"
-msgstr ""
+msgstr "blame.blankBoundary"
 
 #. type: Labeled list
 #: en/config/blame.adoc:5
 #, no-wrap
 msgid "blame.coloring"
-msgstr ""
+msgstr "blame.coloring"
 
 #. type: Labeled list
 #: en/config/blame.adoc:10
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "blame.date"
-msgstr "历史追溯"
+msgstr "blame.date"
 
 #. type: Labeled list
 #: en/config/blame.adoc:23
 #, no-wrap
 msgid "blame.ignoreRevsFile"
-msgstr ""
+msgstr "blame.ignoreRevsFile"
 
 #. type: Labeled list
 #: en/config/blame.adoc:39
 #, no-wrap
 msgid "blame.markIgnoredLines"
-msgstr ""
+msgstr "blame.markIgnoredLines"
 
 #. type: Labeled list
 #: en/config/blame.adoc:34
 #, no-wrap
 msgid "blame.markUnblamableLines"
-msgstr ""
+msgstr "blame.markUnblamableLines"
 
 #. type: Labeled list
 #: en/config/blame.adoc:15
 #, no-wrap
 msgid "blame.showEmail"
-msgstr ""
+msgstr "blame.showEmail"
 
 #. type: Labeled list
 #: en/config/blame.adoc:19
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "blame.showRoot"
-msgstr "`log.showRoot`"
+msgstr "blame.showRoot"
 
 #. type: Plain text
 #: en/pretty-formats.adoc:303
@@ -78253,7 +78371,7 @@ msgstr "cd_to_toplevel"
 #: en/config/advice.adoc:30
 #, no-wrap
 msgid "checkoutAmbiguousRemoteBranchName"
-msgstr ""
+msgstr "checkoutAmbiguousRemoteBranchName"
 
 #. type: Plain text
 #: en/git-sh-setup.adoc:66
@@ -78296,7 +78414,7 @@ msgstr "清理"
 #: en/config/clean.adoc:1
 #, no-wrap
 msgid "clean.requireForce"
-msgstr ""
+msgstr "clean.requireForce"
 
 #. type: Plain text
 #: en/git-notes.adoc:195 en/git-stripspace.adoc:26 en/git-notes.adoc:192
@@ -78565,7 +78683,7 @@ msgstr "commit-id"
 #: en/config/advice.adoc:41
 #, no-wrap
 msgid "commitBeforeMerge"
-msgstr ""
+msgstr "commitBeforeMerge"
 
 #. type: Labeled list
 #: en/config/commitgraph.adoc:11
@@ -78737,9 +78855,9 @@ msgstr "`init.defaultObjectFormat`"
 
 #. type: Labeled list
 #: en/config/completion.adoc:1
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "completion.commands"
-msgstr "控制命令"
+msgstr "completion.commands"
 
 #. type: verse
 #: en/git-svn.adoc:273
@@ -79427,9 +79545,9 @@ msgstr "删除上下文行或删除标签为删除的行"
 
 #. type: Labeled list
 #: en/config/advice.adoc:44
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "detachedHead"
-msgstr "`--detach`"
+msgstr "detachedHead"
 
 #. type: Labeled list
 #: en/git-sh-setup.adoc:36
@@ -79548,7 +79666,7 @@ msgstr "显示 linkgit:git-interpret-trailers[1] 从正文中解析出的尾注�
 #: en/config/advice.adoc:49
 #, no-wrap
 msgid "diverging"
-msgstr ""
+msgstr "diverging"
 
 #. type: Plain text
 #: en/config/push.adoc:25
@@ -79846,15 +79964,15 @@ msgstr ""
 
 #. type: Labeled list
 #: en/config/advice.adoc:51
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "fetchRemoteHEADWarn"
-msgstr "`fetch.followRemoteHEAD`"
+msgstr "fetchRemoteHEADWarn"
 
 #. type: Labeled list
 #: en/config/advice.adoc:55
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "fetchShowForcedUpdates"
-msgstr "`fetch.showForcedUpdates`"
+msgstr "fetchShowForcedUpdates"
 
 #. type: Plain text
 #: en/git-status.adoc:216
@@ -80094,7 +80212,7 @@ msgstr "force"
 #: en/config/advice.adoc:59
 #, no-wrap
 msgid "forceDeleteBranch"
-msgstr ""
+msgstr "forceDeleteBranch"
 
 #. type: Plain text
 #: en/git-update-index.adoc:397
@@ -84453,7 +84571,7 @@ msgstr "隐藏对子模块的所有更改（并且当设置了 `status.submodule
 #: en/config/advice.adoc:62
 #, no-wrap
 msgid "historyUpdateRefs"
-msgstr ""
+msgstr "historyUpdateRefs"
 
 #. type: Labeled list
 #: en/config/hook.adoc:49
@@ -84967,15 +85085,15 @@ msgstr "已忽略"
 
 #. type: Labeled list
 #: en/config/advice.adoc:66
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "ignoredHook"
-msgstr "已忽略"
+msgstr "ignoredHook"
 
 #. type: Labeled list
 #: en/config/advice.adoc:69
 #, no-wrap
 msgid "implicitIdentity"
-msgstr ""
+msgstr "implicitIdentity"
 
 #. type: Plain text
 #: en/git-fast-import.adoc:1253 en/git-fast-import.adoc:1312
@@ -85025,15 +85143,15 @@ msgstr ""
 
 #. type: Labeled list
 #: en/config/includeif.adoc:1
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "include.path"
-msgstr "--include=<路径>"
+msgstr "include.path"
 
 #. type: Labeled list
 #: en/config/includeif.adoc:2
 #, no-wrap
 msgid "includeIf.<condition>.path"
-msgstr ""
+msgstr "includeIf.<condition>.path"
 
 #. type: Plain text
 #: en/git-rebase.adoc:851 en/git-rebase.adoc:848
@@ -86910,15 +87028,15 @@ msgstr "mailinfo.scissors"
 
 #. type: Labeled list
 #: en/config/mailmap.adoc:9
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "mailmap.blob"
-msgstr "邮件地图.*"
+msgstr "mailmap.blob"
 
 #. type: Labeled list
 #: en/config/mailmap.adoc:1
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "mailmap.file"
-msgstr "邮件地图.*"
+msgstr "mailmap.file"
 
 #. type: Labeled list
 #: en/config/maintenance.adoc:51
@@ -87116,9 +87234,9 @@ msgstr "merge.summary"
 
 #. type: Labeled list
 #: en/config/advice.adoc:73
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "mergeConflict"
-msgstr "3. Merge 冲突"
+msgstr "mergeConflict"
 
 #. type: Plain text
 #: en/git-merge-file.adoc:117
@@ -87209,7 +87327,7 @@ msgstr "命名工作区中的更改所基于的提交。\n"
 #: en/config/advice.adoc:75
 #, no-wrap
 msgid "nestedTag"
-msgstr ""
+msgstr "nestedTag"
 
 #. type: Plain text
 #: en/config/column.adoc:14
@@ -87714,7 +87832,7 @@ msgstr "packs：包文件的数量"
 #: en/config/pager.adoc:1
 #, no-wrap
 msgid "pager.<cmd>"
-msgstr ""
+msgstr "pager.<cmd>"
 
 #. type: Plain text
 #: en/pretty-formats.adoc:217
@@ -87929,9 +88047,9 @@ msgstr "编写提交系列"
 
 #. type: Labeled list
 #: en/config/pretty.adoc:1
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "pretty.<name>"
-msgstr "已重命名"
+msgstr "pretty.<name>"
 
 #. type: Plain text
 #: en/git-p4.adoc:546 en/git-p4.adoc:543
@@ -88081,55 +88199,55 @@ msgstr "将当前分支推送到远程上的同名分支。"
 #: en/config/advice.adoc:77
 #, no-wrap
 msgid "pushAlreadyExists"
-msgstr ""
+msgstr "pushAlreadyExists"
 
 #. type: Labeled list
 #: en/config/advice.adoc:80
 #, no-wrap
 msgid "pushFetchFirst"
-msgstr ""
+msgstr "pushFetchFirst"
 
 #. type: Labeled list
 #: en/config/advice.adoc:84
 #, no-wrap
 msgid "pushNeedsForce"
-msgstr ""
+msgstr "pushNeedsForce"
 
 #. type: Labeled list
 #: en/config/advice.adoc:89
 #, no-wrap
 msgid "pushNonFFCurrent"
-msgstr ""
+msgstr "pushNonFFCurrent"
 
 #. type: Labeled list
 #: en/config/advice.adoc:92
 #, no-wrap
 msgid "pushNonFFMatching"
-msgstr ""
+msgstr "pushNonFFMatching"
 
 #. type: Labeled list
 #: en/config/advice.adoc:97
 #, no-wrap
 msgid "pushRefNeedsUpdate"
-msgstr ""
+msgstr "pushRefNeedsUpdate"
 
 #. type: Labeled list
 #: en/config/advice.adoc:101
 #, no-wrap
 msgid "pushRepoLooksLikeRef"
-msgstr ""
+msgstr "pushRepoLooksLikeRef"
 
 #. type: Labeled list
 #: en/config/advice.adoc:106
 #, no-wrap
 msgid "pushUnqualifiedRefname"
-msgstr ""
+msgstr "pushUnqualifiedRefname"
 
 #. type: Labeled list
 #: en/config/advice.adoc:113
 #, no-wrap
 msgid "pushUpdateRejected"
-msgstr ""
+msgstr "pushUpdateRejected"
 
 #. type: Plain text
 #: en/git-branch.adoc:227
@@ -88275,7 +88393,7 @@ msgstr "rebase.updateRefs"
 #: en/config/advice.adoc:118
 #, no-wrap
 msgid "rebaseTodoError"
-msgstr ""
+msgstr "rebaseTodoError"
 
 #. type: Labeled list
 #: en/git-daemon.adoc:249
@@ -88488,9 +88606,9 @@ msgstr ""
 
 #. type: Labeled list
 #: en/config/advice.adoc:120
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "refSyntax"
-msgstr "语法"
+msgstr "refSyntax"
 
 #. type: Plain text
 #: en/pretty-formats.adoc:334
@@ -88756,9 +88874,9 @@ msgstr "remote.pushDefault"
 
 #. type: Labeled list
 #: en/config/remotes.adoc:1
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "remotes.<group>"
-msgstr "--remote=<仓库>"
+msgstr "remotes.<group>"
 
 #. type: Plain text
 #: en/git-notes.adoc:196 en/git-stripspace.adoc:27 en/git-notes.adoc:193
@@ -88932,21 +89050,21 @@ msgstr "require_work_tree_exists"
 
 #. type: Labeled list
 #: en/config/rerere.adoc:1
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "rerere.autoUpdate"
-msgstr "`--rerere-autoupdate`"
+msgstr "rerere.autoUpdate"
 
 #. type: Labeled list
 #: en/config/rerere.adoc:6
 #, no-wrap
 msgid "rerere.enabled"
-msgstr ""
+msgstr "rerere.enabled"
 
 #. type: Labeled list
 #: en/config/rerere.adoc:14
 #, no-wrap
 msgid "rerere.lockTimeout"
-msgstr ""
+msgstr "rerere.lockTimeout"
 
 #. type: Plain text
 #: en/pretty-formats.adoc:157
@@ -88997,15 +89115,15 @@ msgstr ""
 
 #. type: Labeled list
 #: en/config/advice.adoc:123
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "resetNoRefresh"
-msgstr "--refresh"
+msgstr "resetNoRefresh"
 
 #. type: Labeled list
 #: en/config/advice.adoc:127
 #, no-wrap
 msgid "resolveConflict"
-msgstr ""
+msgstr "resolveConflict"
 
 #. type: Labeled list
 #: en/git-instaweb.adoc:64
@@ -89031,15 +89149,15 @@ msgstr "还原"
 
 #. type: Labeled list
 #: en/config/revert.adoc:1
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "revert.reference"
-msgstr "--dereference"
+msgstr "revert.reference"
 
 #. type: Labeled list
 #: en/config/advice.adoc:130
 #, no-wrap
 msgid "rmHints"
-msgstr ""
+msgstr "rmHints"
 
 #. type: Labeled list
 #: en/git-mergetool--lib.adoc:45
@@ -89145,9 +89263,9 @@ msgstr "sequence.editor"
 
 #. type: Labeled list
 #: en/config/advice.adoc:133
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "sequencerInUse"
-msgstr "sequence.editor"
+msgstr "sequencerInUse"
 
 #. type: Labeled list
 #: en/git-config.adoc:82
@@ -89229,9 +89347,9 @@ msgstr "显示用于签署已签名的提交的密钥的信任级别"
 
 #. type: Labeled list
 #: en/config/showbranch.adoc:1
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "showBranch.default"
-msgstr "`push.default`"
+msgstr "showBranch.default"
 
 #. type: Plain text
 #: en/git-show-branch.adoc:201
@@ -89345,7 +89463,7 @@ msgstr ""
 #: en/config/advice.adoc:135
 #, no-wrap
 msgid "skippedCherryPicks"
-msgstr ""
+msgstr "skippedCherryPicks"
 
 #. type: delimited block -
 #: en/git-rev-parse.adoc:437 en/git-rev-parse.adoc:427
@@ -89372,7 +89490,7 @@ msgstr ""
 #: en/config/advice.adoc:138
 #, no-wrap
 msgid "sparseIndexExpanded"
-msgstr ""
+msgstr "sparseIndexExpanded"
 
 #. type: Plain text
 #: en/git-cat-file.adoc:137
@@ -89584,21 +89702,21 @@ msgstr "status.submoduleSummary"
 
 #. type: Labeled list
 #: en/config/advice.adoc:142
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "statusAheadBehind"
-msgstr "`--ahead-behind`"
+msgstr "statusAheadBehind"
 
 #. type: Labeled list
 #: en/config/advice.adoc:148
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "statusHints"
-msgstr "状态"
+msgstr "statusHints"
 
 #. type: Labeled list
 #: en/config/advice.adoc:155
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "statusUoption"
-msgstr "--strategy-option"
+msgstr "statusUoption"
 
 #. type: Labeled list
 #: en/git-instaweb.adoc:58
@@ -89709,13 +89827,13 @@ msgstr "submodule.recurse"
 #: en/config/advice.adoc:159
 #, no-wrap
 msgid "submoduleAlternateErrorStrategyDie"
-msgstr ""
+msgstr "submoduleAlternateErrorStrategyDie"
 
 #. type: Labeled list
 #: en/config/advice.adoc:162
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "submoduleMergeConflict"
-msgstr "3. Merge 冲突"
+msgstr "submoduleMergeConflict"
 
 #. type: Labeled list
 #: en/config/extensions.adoc:113
@@ -89730,15 +89848,15 @@ msgstr "当子模块仅包含未跟踪内容时，不认为其 dirty（但仍会
 
 #. type: Labeled list
 #: en/config/advice.adoc:165
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "submodulesNotUpdated"
-msgstr "该子模块不被更新。"
+msgstr "submodulesNotUpdated"
 
 #. type: Labeled list
 #: en/config/advice.adoc:168
 #, no-wrap
 msgid "suggestDetachingHead"
-msgstr ""
+msgstr "suggestDetachingHead"
 
 #. type: Plain text
 #: en/git-cherry-pick.adoc:251 en/git-cherry-pick.adoc:246
@@ -90700,7 +90818,7 @@ msgstr "更新索引文件中已检出条目的统计信息。"
 #: en/config/advice.adoc:171
 #, no-wrap
 msgid "updateSparsePath"
-msgstr ""
+msgstr "updateSparsePath"
 
 #. type: Plain text
 #: en/git-status.adoc:221
@@ -90729,7 +90847,7 @@ msgstr "upload-pack"
 #: en/config/uploadarchive.adoc:1
 #, no-wrap
 msgid "uploadarchive.allowUnreachable"
-msgstr ""
+msgstr "uploadarchive.allowUnreachable"
 
 #. type: Labeled list
 #: en/config/uploadpack.adoc:25
@@ -90839,13 +90957,13 @@ msgstr ""
 #: en/config/url.adoc:1
 #, no-wrap
 msgid "url.<base>.insteadOf"
-msgstr ""
+msgstr "url.<base>.insteadOf"
 
 #. type: Labeled list
 #: en/config/url.adoc:19
 #, no-wrap
 msgid "url.<base>.pushInsteadOf"
-msgstr ""
+msgstr "url.<base>.pushInsteadOf"
 
 #. type: Labeled list
 #: en/git-sh-setup.adoc:40
@@ -90958,7 +91076,7 @@ msgstr "w3m（这是图形环境之外的默认设置）"
 #: en/config/advice.adoc:175
 #, no-wrap
 msgid "waitingForEditor"
-msgstr ""
+msgstr "waitingForEditor"
 
 #. type: Plain text
 #: en/git-show-ref.adoc:100
@@ -90972,9 +91090,9 @@ msgstr "我们得到："
 
 #. type: Labeled list
 #: en/config/web.adoc:1
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "web.browser"
-msgstr "浏览器"
+msgstr "web.browser"
 
 #. type: Plain text
 #: en/git-merge-tree.adoc:250
@@ -91508,9 +91626,9 @@ msgstr ""
 
 #. type: Labeled list
 #: en/config/advice.adoc:178
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "worktreeAddOrphan"
-msgstr "`worktreepath`"
+msgstr "worktreeAddOrphan"
 
 #. type: Labeled list
 #: en/config/extensions.adoc:142
