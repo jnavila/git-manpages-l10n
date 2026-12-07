@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: git documentation\n"
 "Report-Msgid-Bugs-To: jn.avila@free.fr\n"
 "POT-Creation-Date: 2026-12-04 21:30+0100\n"
-"PO-Revision-Date: 2026-12-07 08:13+0000\n"
+"PO-Revision-Date: 2026-12-07 08:20+0000\n"
 "Last-Translator: Zhengguo Yang <yangzhgg@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: zh_HANS-CN\n"
@@ -18679,7 +18679,7 @@ msgstr "一个布尔值，用于在使用编辑器准备提交信息时启用或
 #. type: Plain text
 #: en/config/imap.adoc:40
 msgid "A boolean to enable/disable the use of html encoding when sending a patch. An html encoded patch will be bracketed with `<pre>` and have a content type of text/html. Ironically, enabling this option causes Thunderbird to send the patch as a plain/text, format=fixed email. Default is `false`."
-msgstr "控制发送补丁时是否使用 HTML 编码。采用 HTML 编码的补丁会用 `<pre>` 标签包裹，内容类型为 text/html。启用此选项后，Thunderbird 反而会 以固定格式的纯文本邮件（format=fixed）发送补丁。默认为 `false`。"
+msgstr "控制发送补丁时是否使用 HTML 编码。采用 HTML 编码的补丁会用 `<pre>` 标签包裹，内容类型为 text/html。启用此选项后，Thunderbird 反而会以固定格式的纯文本邮件（format=fixed）发送补丁。默认为 `false`。"
 
 #. type: Plain text
 #: en/config/imap.adoc:33
@@ -25455,7 +25455,7 @@ msgstr "数据库表名前缀。 支持变量替换（见下文）。 任何非�
 #. type: Plain text
 #: en/config/gitcvs.adoc:41
 msgid "Database used by git-cvsserver to cache revision information derived from the Git repository. The exact meaning depends on the used database driver, for SQLite (which is the default driver) this is a filename. Supports variable substitution (see linkgit:git-cvsserver[1] for details). May not contain semicolons (`;`). Default: '%Ggitcvs.%m.sqlite'"
-msgstr "git-cvsserver 使用此数据库缓存从 Git 仓库取得的修订版本信息。其含义取决于数据库驱动。对默认驱动 SQLite 而言，此值是文件名。支持变量替换（详见 linkgit:git-cvsserver[1]）。不得含有分号（`;`）。默认为 '%Ggitcvs.%m.sqlite'。"
+msgstr "指定 git-cvsserver 用来缓存 Git 仓库修订版本信息的数据库。此值的含义取决于数据库驱动。使用默认驱动 SQLite 时，此处填写数据库文件名。支持变量替换（详见 linkgit:git-cvsserver[1]），但不能含有分号（`;`）。默认为 '%Ggitcvs.%m.sqlite'。"
 
 #. type: Plain text
 #: en/config/gitcvs.adoc:56
@@ -44663,7 +44663,7 @@ msgstr "linkgit:git-fsck[1] 读取 `fsck.<msg-id>` 设置。要允许其他人�
 #. type: Plain text
 #: en/config/fsck.adoc:38
 msgid "Setting an unknown `fsck.<msg-id>` value will cause fsck to die, but doing the same for `receive.fsck.<msg-id>` and `fetch.fsck.<msg-id>` will only cause git to warn."
-msgstr "为 `fsck.<msg-id>` 指定未知的消息 ID 会使 fsck 中止。对 `receive.fsck.<msg-id>` 或 `fetch.fsck.<msg-id>` 这样做，Git 只会发出警告。"
+msgstr "如果配置键 `fsck.<msg-id>` 中的消息 ID 无法识别，fsck 会中止。对于 `receive.fsck.<msg-id>` 和 `fetch.fsck.<msg-id>` 中无法识别的消息 ID，Git 只会发出警告。"
 
 #. type: Plain text
 #: en/git.adoc:946 en/git.adoc:911
@@ -47217,7 +47217,7 @@ msgstr "指定用于发送邮件的命令。它应与 sendmail 兼容，尤其�
 #. type: Plain text
 #: en/config/extensions.adoc:16
 msgid "Specify a compatibility hash algorithm to use. The acceptable values are `sha1` and `sha256`. The value specified must be different from the value of `extensions.objectFormat`. This allows client level interoperability between git repositories whose objectFormat matches this compatObjectFormat. In particular when fully implemented the pushes and pulls from a repository in whose objectFormat matches compatObjectFormat. As well as being able to use oids encoded in compatObjectFormat in addition to oids encoded with objectFormat to locally specify objects."
-msgstr "指定兼容用的哈希算法，可取 `sha1` 或 `sha256`，且必须与 `extensions.objectFormat` 不同。此扩展用于与 objectFormat 等于本仓库 compatObjectFormat 的仓库在客户端层面互操作。完整实现后，将支持与这类仓库相互推送和拉取，也可在本地同时使用按 compatObjectFormat 和 objectFormat 编码的对象 ID 指定对象。"
+msgstr "指定兼容用的哈希算法，可取 `sha1` 或 `sha256`，且必须与 `extensions.objectFormat` 不同。在本地指定对象时，可以使用 objectFormat 或 compatObjectFormat 任一格式的对象 ID。如果另一个仓库的 objectFormat 与本仓库的 compatObjectFormat 相同，那么在客户端互操作功能完整实现后，就能向该仓库推送，也能从中拉取。"
 
 #. type: Plain text
 #: en/git-difftool.adoc:96
@@ -47492,7 +47492,7 @@ msgstr "指定补丁系列中提交列表的格式。format-spec 可以是 `shor
 #. type: Plain text
 #: en/blame-options.adoc:78
 msgid "Specify the format used to output dates. If `--date` is not provided, the value of the `blame.date` config variable is used. If the `blame.date` config variable is also not set, the iso format is used. For supported values, see the discussion of the `--date` option at linkgit:git-log[1]."
-msgstr "指定日期的输出格式。省略 `--date` 时，使用配置变量 `blame.date` 的值。如果也没有设置 `blame.date`，则使用 ISO 格式。支持的值见 linkgit:git-log[1] 中对 `--date` 选项的说明。"
+msgstr "指定日期的输出格式。省略 `--date` 时，使用配置变量 `blame.date` 的值。如果也没有设置 `blame.date`，则使用 `iso` 格式。支持的值见 linkgit:git-log[1] 中对 `--date` 选项的说明。"
 
 #. type: Plain text
 #: en/git-ls-remote.adoc:52 en/git-ls-remote.adoc:49
@@ -54388,7 +54388,7 @@ msgstr "这将从当前 HEAD 的 SVN 父版本中获取修订版本，并将当�
 #. type: Plain text
 #: en/config/gpg.adoc:68
 msgid "This file can be set to a location outside of the repository and every developer maintains their own trust store. A central repository server could generate this file automatically from ssh keys with push access to verify the code against. In a corporate setting this file is probably generated at a global location from automation that already handles developer ssh keys."
-msgstr "此文件可以放在仓库外，让每位开发者维护自己的信任库。中央仓库服务器也可以根据有推送权限的 SSH 密钥自动生成此文件，用来验证提交的代码。在企业环境中，可以由管理开发者 SSH 密钥的现有自动化系统在公共位置生成此文件。"
+msgstr "此文件可以放在仓库外，让每位开发者维护自己的信任库。中央仓库服务器也可以根据有推送权限的 SSH 公钥自动生成此文件，供 Git 验证签名使用。在企业环境中，通常由管理开发者 SSH 密钥的现有系统在共用位置自动生成此文件。"
 
 #. type: Plain text
 #: en/git-commit.adoc:584
@@ -60045,7 +60045,7 @@ msgstr "当合并而不是变基时，指定当被合并的历史已经是当前
 #. type: Plain text
 #: en/config/core.adoc:153
 msgid "When missing or is set to `default`, many fields in the stat structure are checked to detect if a file has been modified since Git looked at it. When this configuration variable is set to `minimal`, sub-second part of mtime and ctime, the uid and gid of the owner of the file, the inode number (and the device number, if Git was compiled to use it), are excluded from the check among these fields, leaving only the whole-second part of mtime (and ctime, if `core.trustCtime` is set) and the filesize to be checked."
-msgstr "未设置或设为 `default` 时，Git 检查 stat 结构的多个字段，判断文件自上次检查以来是否更改。设为 `minimal` 时，跳过 mtime 和 ctime 的不足一秒部分、文件所有者的 UID 和 GID、inode 编号，以及设备编号（若编译时启用了该项）。此时只检查文件大小和以整秒计的 mtime，并在设置了 `core.trustCtime` 时检查以整秒计的 ctime。"
+msgstr "未设置或设为 `default` 时，Git 会比较 stat 结构的多个字段，判断文件自上次检查以来是否有更改。设为 `minimal` 时，只比较文件大小和 mtime 的整秒部分。文件的 UID 和 GID、inode 编号及设备编号（若编译时启用了该项）都不参与比较。即使启用了 `core.trustCtime`，也不比较 ctime。"
 
 #. type: Plain text
 #: en/config/diff.adoc:267
