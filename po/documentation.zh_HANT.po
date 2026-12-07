@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: Git Documentation\n"
 "Report-Msgid-Bugs-To: jn.avila@free.fr\n"
 "POT-Creation-Date: 2026-12-04 21:30+0100\n"
-"PO-Revision-Date: 2026-12-06 00:52+0000\n"
+"PO-Revision-Date: 2026-12-07 00:53+0000\n"
 "Last-Translator: Zhengguo Yang <yangzhgg@gmail.com>\n"
 "Language-Team: French\n"
 "Language: zh_HANT\n"
@@ -7200,24 +7200,25 @@ msgstr ""
 
 #. type: delimited block -
 #: en/git-var.adoc:51
-#, fuzzy, no-wrap
+#, no-wrap
 msgid ""
 "$ git var GIT_AUTHOR_IDENT\n"
 "Eric W. Biederman <ebiederm@lnxi.com> 1121223278 -0600\n"
 msgstr ""
-"\t$ git var GIT_AUTHOR_IDENT\n"
-"\tEric W. Biederman <ebiederm@lnxi.com> 1121223278 -0600\n"
+"$ git var GIT_AUTHOR_IDENT\n"
+"Eric W. Biederman <ebiederm@lnxi.com> 1121223278 -0600\n"
 
 #. type: delimited block -
 #: en/git-var.adoc:59
-#, fuzzy, no-wrap
+#, no-wrap
 msgid ""
 "$ git var GIT_AUTHOR_NAME GIT_AUTHOR_EMAIL\n"
 "GIT_AUTHOR_NAME=Eric W. Biederman\n"
 "GIT_AUTHOR_EMAIL=ebiederm@lnxi.com\n"
 msgstr ""
-"\t$ git var GIT_AUTHOR_IDENT\n"
-"\tEric W. Biederman <ebiederm@lnxi.com> 1121223278 -0600\n"
+"$ git var GIT_AUTHOR_NAME GIT_AUTHOR_EMAIL\n"
+"GIT_AUTHOR_NAME=Eric W. Biederman\n"
+"GIT_AUTHOR_EMAIL=ebiederm@lnxi.com\n"
 
 #. type: delimited block -
 #: en/git-worktree.adoc:80
@@ -18465,7 +18466,7 @@ msgstr "_<參照規格>_ 的 _<源>_ 中可以包含一個 `*`，像 glob 一樣
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:26
 msgid "A _trailer_ in its simplest form is a key-value pair with a colon as a separator. The _key_ consists of ASCII alphanumeric characters and hyphens (`-`). A _trailer block_ consists of one or more trailers. The trailer block needs to be preceded by a blank line, where a _blank line_ is either an empty or a whitespace-only line. For example, in the following commit message"
-msgstr ""
+msgstr "_結尾資訊_ 最簡單的形式是用冒號分隔的鍵值組。_鍵_ 由 ASCII 字母、數字和連字號（`-`）組成。一個 _結尾資訊區塊_ 包含一條或多條結尾資訊，前面必須有一行 _空白行_，即空行或只含空白字元的行。以下面的提交訊息為例："
 
 #. type: synopsis
 #: en/diff-generate-patch.adoc:198
@@ -18665,7 +18666,7 @@ msgstr "一個簡短的中繼資料標頭，以 `From <commit>` 開頭，並帶�
 #. type: Plain text
 #: en/git-format-patch.adoc:53
 msgid "A brief metadata header that begins with `From <commit>` with a fixed `Mon Sep 17 00:00:00 2001` datestamp to help programs like `file`(1) to recognize that the file is an output from this command, fields that record the author identity, the author date, and the title of the change (taken from the first paragraph of the commit log message)."
-msgstr ""
+msgstr "簡短的中繼資料標頭以 `From <提交>` 和固定時間戳記 `Mon Sep 17 00:00:00 2001` 開頭，以便 `file`(1) 等程式辨識本命令產生的檔案。後續欄位記錄作者身分、作者日期和變更標題。標題取自提交訊息的第一段。"
 
 #. type: Plain text
 #: en/git-bundle.adoc:336
@@ -18830,7 +18831,7 @@ msgstr "`--only-trailers --only-input --unfold` 的簡寫。使用它可以只�
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:221
 msgid "A convenience alias for `--only-trailers --only-input --unfold`. This makes it easier to only see the trailers coming from the input without influencing them with any command line options or configuration variables, while also making the output machine-friendly with `--unfold`."
-msgstr ""
+msgstr "這是 `--only-trailers --only-input --unfold` 的簡寫，方便只檢視輸入中已有的結尾資訊，避免命令列選項或組態變數對結果產生影響。`--unfold` 使輸出也便於程式處理。"
 
 #. type: Plain text
 #: en/config/alias.adoc:78
@@ -19375,7 +19376,7 @@ msgstr "單一提交 `<since>` 指定要輸出從目前分支頂端開始、但�
 #. type: Plain text
 #: en/git-format-patch.adoc:67
 msgid "A single commit, _<since>_, specifies that the commits leading to the tip of the current branch that are not in the history that leads to the _<since>_ to be output."
-msgstr ""
+msgstr "如果只指定一個提交 _<起始提交>_，就輸出從目前分支頂端可達、但從 _<起始提交>_ 不可達的所有提交。"
 
 #. type: Plain text
 #: en/glossary-content.adoc:433 en/gitignore.adoc:140
@@ -19680,7 +19681,7 @@ msgstr "中止修補檔操作，但保留 HEAD 與索引不變。"
 #. type: Plain text
 #: en/git-am.adoc:221
 msgid "Abort the patching operation but keep `HEAD` and the index untouched."
-msgstr ""
+msgstr "終止套用修補檔的操作，保留 `HEAD` 和索引的目前狀態。"
 
 #. type: Plain text
 #: en/git-rebase.adoc:194
@@ -19851,7 +19852,7 @@ msgstr "在所有重寫的提交中新增 `Signed-off-by` 結尾資訊。請注�
 #. type: Plain text
 #: en/git-am.adoc:44
 msgid "Add a `Signed-off-by` trailer to the commit message (see linkgit:git-interpret-trailers[1]), using the committer identity of yourself. See the signoff option in linkgit:git-commit[1] for more information."
-msgstr ""
+msgstr "使用你自己的提交者身分，在提交訊息中新增 `Signed-off-by` 結尾資訊（參見 linkgit:git-interpret-trailers[1]）。詳情見 linkgit:git-commit[1] 關於 signoff 選項的說明。"
 
 #. type: Plain text
 #: en/git-format-patch.adoc:143 en/git-am.adoc:43
@@ -19881,7 +19882,7 @@ msgstr "為位於 _<URL>_ 的儲存庫新增名為 _<名稱>_ 的遠端。隨後
 #. type: Plain text
 #: en/git-format-patch.adoc:414
 msgid "Add a signature to each message produced. Per RFC 3676 the signature is separated from the body by a line with \"-- \" on it. If the signature option is omitted the signature defaults to the Git version number."
-msgstr ""
+msgstr "為輸出的每封郵件新增簽名。依照 RFC 3676，本文與簽名用單獨一行的 \"-- \"（兩個連字號後接一個空格）隔開。省略簽名選項時，預設簽名是 Git 版本號。"
 
 #. type: Plain text
 #: en/git-format-patch.adoc:390
@@ -19956,7 +19957,7 @@ msgstr "在提交訊息中新增或解析結構化資訊。"
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:19
 msgid "Add or parse trailer metadata at the end of the otherwise free-form part of a commit message, or any other kind of text."
-msgstr ""
+msgstr "在提交訊息的自由格式本文末端新增或解析結尾資訊這類中繼資料。其他文字也能以同樣方式處理。"
 
 #. type: verse
 #: en/git-svn.adoc:288
@@ -20026,7 +20027,7 @@ msgstr "此外，它還能智慧地偵測並處理重新命名與完全重寫，
 #. type: Plain text
 #: en/git-format-patch.adoc:811
 msgid "Additionally, it detects and handles renames and complete rewrites intelligently to produce a renaming patch. A renaming patch reduces the amount of text output, and generally makes it easier to review. Note that non-Git `patch` programs won't understand renaming patches, so use it only when you know the recipient uses Git to apply your patch."
-msgstr ""
+msgstr "它還會辨識重新命名和完整重寫，產生可表示重新命名的修補檔。這類修補檔輸出的文字更少，通常也更便於審閱。Git 之外的 `patch` 程式無法辨識這種格式，因此只有在確定收件者會用 Git 套用修補檔時才使用它。"
 
 #. type: Plain text
 #: en/git-svn.adoc:983
@@ -20262,7 +20263,7 @@ msgstr "完成後，您應該能夠像其他方式一樣編寫電子郵件（剪
 #. type: Plain text
 #: en/git-format-patch.adoc:659
 msgid "After that is done, you should be able to compose email as you otherwise would (cut + paste, `git format-patch` | `git imap-send`, etc), and the patches will not be mangled."
-msgstr ""
+msgstr "設定完成後，就可以照常撰寫郵件（剪下與貼上、`git format-patch` | `git imap-send` 等），修補檔內容也能保持完整。"
 
 #. type: Plain text
 #: en/git-bisect-lk2009.adoc:1173
@@ -21382,7 +21383,7 @@ msgstr "任何在某個位置被新增，且在另一個位置被刪除的行，
 #. type: Plain text
 #: en/format-patch-end-of-commit-message.adoc:2
 msgid "Any line that is of the form:"
-msgstr ""
+msgstr "具有下列任一形式的行："
 
 #. type: Plain text
 #: en/git-gc.adoc:162
@@ -21523,7 +21524,7 @@ msgstr "從一個郵箱中應用一系列的修補檔。"
 #. type: Plain text
 #: en/git-apply.adoc:184
 msgid "Apply changes to files matching the _<path-pattern>_. This can be useful when importing patchsets, where you want to include certain files or directories."
-msgstr ""
+msgstr "套用與 _<路徑模式>_ 相符的檔案的變更。匯入一組修補檔時，可以藉此選入特定檔案或目錄。"
 
 #. type: Plain text
 #: en/git-apply.adoc:184
@@ -21691,7 +21692,7 @@ msgstr "作名詞時，除<<def_fast_forward,快進>>外，一次成功的合併
 #. type: Plain text
 #: en/git-format-patch.adoc:364
 msgid "As a reviewer aid, insert a range-diff (see linkgit:git-range-diff[1]) into the cover letter, or as commentary of the lone patch of a 1-patch series, showing the differences between the previous version of the patch series and the series currently being formatted. _<previous>_ can be a single revision naming the tip of the previous series if it shares a common base with the series being formatted (for example `git format-patch --cover-letter --range-diff=feature/v1 -3 feature/v2`), or a revision range if the two versions of the series are disjoint (for example `git format-patch --cover-letter --range-diff=feature/v1~3..feature/v1 -3 feature/v2`)."
-msgstr ""
+msgstr "在說明信中插入 range-diff（見 linkgit:git-range-diff[1]），展示上一版修補檔系列與正在產生的系列有何不同，以方便審閱。如果系列只有一個修補檔，差異會寫進該修補檔的附註。如果兩版有共同的基點，_<上一版>_ 可以是指向上一版頂端的單一修訂版，例如 `git format-patch --cover-letter --range-diff=feature/v1 -3 feature/v2`。如果兩版系列彼此不相交，則可以指定一個修訂版範圍，例如 `git format-patch --cover-letter --range-diff=feature/v1~3..feature/v1 -3 feature/v2`。"
 
 #. type: Plain text
 #: en/git-format-patch.adoc:351
@@ -21701,7 +21702,7 @@ msgstr "作為審查員的輔助工具，請在封面信中插入範圍差異（
 #. type: Plain text
 #: en/git-format-patch.adoc:352
 msgid "As a reviewer aid, insert an interdiff into the cover letter, or as commentary of the lone patch of a 1-patch series, showing the differences between the previous version of the patch series and the series currently being formatted. _<previous>_ is a single revision naming the tip of the previous series which shares a common base with the series being formatted (for example `git format-patch --cover-letter --interdiff=feature/v1 -3 feature/v2`)."
-msgstr ""
+msgstr "在說明信中插入 interdiff，展示上一版修補檔系列與正在產生的系列有何不同，以方便審閱。如果系列只有一個修補檔，差異會寫進該修補檔的附註。_<上一版>_ 是指定上一版系列頂端的單一修訂版，兩個系列必須有共同的基點。例如，`git format-patch --cover-letter --interdiff=feature/v1 -3 feature/v2`。"
 
 #. type: Plain text
 #: en/git-format-patch.adoc:339
@@ -21897,7 +21898,7 @@ msgstr "假設 \"master\" 中有本機更改，但需要重新獲取 \"r2\"（�
 #. type: Plain text
 #: en/config/trailer.adoc:85
 msgid "At the end of the _<key>_, a separator can appear and then some space characters. By default the only valid separator is `:`, but this can be changed using the `trailer.separators` config variable."
-msgstr ""
+msgstr "_<鍵>_ 末端可以加一個分隔字元，後面可以跟空格。預設只有 `:` 是有效的分隔字元，可以透過組態變數 `trailer.separators` 變更。"
 
 #. type: Plain text
 #: en/git-reset.adoc:290
@@ -22278,7 +22279,7 @@ msgstr "在套用任何修補檔之前，ORIG_HEAD 會設為目前分支的頂�
 #. type: Plain text
 #: en/git-am.adoc:286
 msgid "Before any patches are applied, `ORIG_HEAD` is set to the tip of the current branch. This is useful if you have problems with multiple commits, like running linkgit:git-am[1] on the wrong branch or an error in the commits that is more easily fixed by changing the mailbox (e.g. errors in the `From:` lines)."
-msgstr ""
+msgstr "在套用任何修補檔之前，`ORIG_HEAD` 會被設為目前分支的頂端。如果處理多個提交時出了問題，這一點很有用，例如在錯誤的分支上執行了 linkgit:git-am[1]，或提交中的錯誤更適合直接修改信箱檔案來修復（例如 `From:` 行有誤）。"
 
 #. type: Plain text
 #: en/git-receive-pack.adoc:66
@@ -22404,7 +22405,7 @@ msgstr "請注意，'git send-email' 的預設設定是對郵件本身進行執�
 #. type: Plain text
 #: en/git-format-patch.adoc:182
 msgid "Beware that the default for `git send-email` is to thread emails itself. If you want `git format-patch` to take care of threading, you will want to ensure that threading is disabled for `git send-email`."
-msgstr ""
+msgstr "`git send-email` 預設會自行建立郵件間的回覆關係。如果希望由 `git format-patch` 處理這種關係，請停用 `git send-email` 的相應功能。"
 
 #. type: Plain text
 #: en/cmds-foreignscminterface.adoc:30
@@ -22909,7 +22910,7 @@ msgstr "預設情況下，Thunderbird 會將郵件包裹起來，並將其標記
 #. type: Plain text
 #: en/git-format-patch.adoc:611
 msgid "By default, Thunderbird will both wrap emails as well as flag them as being `format=flowed`, both of which will make the resulting email unusable by Git."
-msgstr ""
+msgstr "Thunderbird 預設會自動將郵件折行，並加上 `format=flowed` 標記。這兩種行為都會導致產生的修補檔郵件無法供 Git 使用。"
 
 #. type: Plain text
 #: en/git-worktree.adoc:215
@@ -22929,7 +22930,7 @@ msgstr "預設情況下， `git add` 將在向索引新增嵌入式儲存庫時�
 #. type: Plain text
 #: en/git-apply.adoc:150
 msgid "By default, `git apply` expects that the patch being applied is a unified diff with at least one line of context. This provides good safety measures, but breaks down when applying a diff generated with `--unified=0`. To bypass these checks use `--unidiff-zero`."
-msgstr ""
+msgstr "預設情況下，`git apply` 要求修補檔採用至少有一行上下文的統一差異格式。這可以防止修補檔被套用到錯誤的位置，但也會拒絕用 `--unified=0` 產生的差異。使用 `--unidiff-zero` 可跳過這項檢查。"
 
 #. type: Plain text
 #: en/git-log.adoc:129
@@ -22974,7 +22975,7 @@ msgstr "預設情況下，影響工作樹之外（無論是 Git 控制的工作�
 #. type: Plain text
 #: en/git-apply.adoc:262
 msgid "By default, a patch that affects outside the working area (either a Git controlled working tree, or the current working directory when `git apply` is used as a replacement of GNU `patch`) is rejected as a mistake (or a mischief)."
-msgstr ""
+msgstr "預設情況下，超出工作範圍的修補檔會視為可能有誤或有害而遭到拒絕。這個範圍是 Git 管理的工作樹，或在用 `git apply` 替代 GNU `patch` 時的目前工作目錄。"
 
 #. type: Plain text
 #: en/git-rebase.adoc:531
@@ -23515,7 +23516,7 @@ msgstr "取消操作並返回到預排序狀態。"
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:135
 msgid "Candidate trailer lines that have `:` as the separator, that have no whitespace before the value part, and that start with `//` are not recognized as trailers. This is to avoid accidentally interpreting URLs as trailers (e.g. lines that start with `https://`)."
-msgstr ""
+msgstr "如果鍵後緊接分隔字元 `:`，分隔字元後又緊接以 `//` 開頭的值， Git 就不會把這一行辨識為結尾資訊。這可以避免將以 `https://` 等開頭的網址誤認為結尾資訊。"
 
 #. type: Plain text
 #: en/config/alias.adoc:74
@@ -24095,7 +24096,7 @@ msgstr "提交結束於（預設為 HEAD）。這將命名您要求提取的歷�
 #. type: Plain text
 #: en/git-request-pull.adoc:42
 msgid "Commit to end at (defaults to `HEAD`). This names the commit at the tip of the history you are asking to be pulled."
-msgstr ""
+msgstr "結束位置的提交，預設為 `HEAD`。它指向你請求對方拉取的那段歷史的頂端。"
 
 #. type: Plain text
 #: en/git-request-pull.adoc:35
@@ -24397,32 +24398,32 @@ msgstr "設定一個帶有命令的 'sign' 結尾資訊，只有在沒有 'Signe
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:322
 msgid "Configure a `fix` trailer with a key that contains a `#` and no space after this character, and show how it works:"
-msgstr ""
+msgstr "設定一條 `fix` 結尾資訊，讓鍵包含 `#` 且該字元後面沒有空格。以下示範用法："
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:334
 msgid "Configure a `help` trailer with a command that searches for an author identity and show how it works:"
-msgstr ""
+msgstr "為 `help` 結尾資訊設定一個尋找作者身分資訊的命令。以下示範用法："
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:357
 msgid "Configure a `ref` trailer with a command that searches for the last relevant commit and show how it works:"
-msgstr ""
+msgstr "為 `ref` 結尾資訊設定一個尋找最近一次相關提交的命令。以下示範用法："
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:379
 msgid "Configure a `see` trailer with a command to show the subject of a commit that is related, and show how it works:"
-msgstr ""
+msgstr "為 `see` 結尾資訊設定一個顯示相關提交的標題的命令。以下示範用法："
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:243
 msgid "Configure a `sign` trailer with a `Signed-off-by` key, and then add two of these trailers to a commit message file:"
-msgstr ""
+msgstr "設定一個鍵為 `Signed-off-by` 的 `sign` 結尾資訊，再將兩條這樣的結尾資訊新增到提交訊息檔案中："
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:290
 msgid "Configure a `sign` trailer with a command to automatically add a \"`Signed-off-by:`{nbsp}\" with the author information only if there is no \"`Signed-off-by:`{nbsp}\" already, and show how it works:"
-msgstr ""
+msgstr "為 `sign` 結尾資訊設定一個命令，僅在還沒有「`Signed-off-by:`{nbsp}」時才自動新增帶有作者資訊的「`Signed-off-by:`{nbsp}」。以下示範用法："
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:364
@@ -24432,7 +24433,7 @@ msgstr "設定一個包含若干空值結尾資訊的提交模板（使用 sed �
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:407
 msgid "Configure a commit template with some trailers with empty values (using sed to show and keep the trailing spaces at the end of the trailers), then configure a commit-msg hook that uses git-interpret-trailers(1) to remove trailers with empty values and to add a `git-version` trailer:"
-msgstr ""
+msgstr "在提交範本中設定幾條空值結尾資訊（用 sed 顯示並保留每條結尾資訊末端的空格）。然後設定一個 commit-msg 掛鉤，讓它透過 git-interpret-trailers(1) 刪除空值結尾資訊，再新增一條 `git-version` 結尾資訊："
 
 #. type: Plain text
 #: en/config/mergetool.adoc:57
@@ -24560,7 +24561,7 @@ msgstr ""
 #. type: Plain text
 #: en/git-format-patch.adoc:169
 msgid "Control addition of `In-Reply-To` and `References` headers to make the second and subsequent mails appear as replies to the first. Also controls generation of the `Message-ID` header to reference."
-msgstr ""
+msgstr "控制是否新增 `In-Reply-To` 和 `References` 郵件標頭，讓第二封及後續郵件顯示為對第一封郵件的回覆。此選項也控制是否產生供其他郵件參照的 `Message-ID` 郵件標頭。"
 
 #. type: Plain text
 #: en/config/fetch.adoc:78
@@ -24595,7 +24596,7 @@ msgstr "控制是否透過 'git refs verify' 檢查參照資料庫的一致性�
 #. type: Plain text
 #: en/git-format-patch.adoc:202
 msgid "Control which parts of the cover letter will be automatically populated using the branch's description."
-msgstr ""
+msgstr "指定自動使用分支描述填寫說明信的哪些部分。"
 
 #. type: Plain text
 #: en/git-format-patch.adoc:168
@@ -24620,12 +24621,12 @@ msgstr "控制是否接受單級參照名稱（即不包含多個 `/` 分隔的�
 #. type: Plain text
 #: en/config/difftool.adoc:15
 msgid "Controls which diff tool is used by linkgit:git-difftool[1] when the `-g`/`--gui` flag is specified. This variable overrides the value configured in `merge.guitool`. The list below shows the valid built-in values. Any other value is treated as a custom diff tool and requires that a corresponding `difftool.<guitool>.cmd` variable is defined."
-msgstr ""
+msgstr "指定使用 `-g` 或 `--gui` 旗標時 linkgit:git-difftool[1] 所用的差異比較工具。此變數會覆寫 `merge.guitool` 的設定。下方列出了可用的內建工具。其他值均作為自訂工具名稱處理，必須為它定義相應的 `difftool.<guitool>.cmd` 變數。"
 
 #. type: Plain text
 #: en/config/difftool.adoc:7
 msgid "Controls which diff tool is used by linkgit:git-difftool[1]. This variable overrides the value configured in `merge.tool`. The list below shows the valid built-in values. Any other value is treated as a custom diff tool and requires that a corresponding `difftool.<tool>.cmd` variable is defined."
-msgstr ""
+msgstr "指定 linkgit:git-difftool[1] 使用的差異比較工具。此變數會覆寫 `merge.tool` 的設定。下方列出了可用的內建工具。其他值均作為自訂工具名稱處理，必須為它定義相應的 `difftool.<tool>.cmd` 變數。"
 
 #. type: Plain text
 #: en/config/merge.adoc:118
@@ -25452,7 +25453,7 @@ msgstr "預設為目前分支已設定的上游分支；如果沒有，則為 `o
 #. type: Plain text
 #: en/config/trailer.adoc:80
 msgid "Defines a _<key-alias>_ for the _<key>_. The _<key-alias>_ must be a prefix (case does not matter) of the _<key>_. For example, in `git config trailer.ack.key \"Acked-by\"` the `Acked-by` is the _<key>_ and the `ack` is the _<key-alias>_. This configuration allows the shorter `--trailer \"ack:...\"` invocation on the command line using the \"ack\" `<key-alias>` instead of the longer `--trailer \"Acked-by:...\"`."
-msgstr ""
+msgstr "為 _<鍵>_ 定義 _<鍵的別名>_。_<鍵的別名>_ 必須是 _<鍵>_ 的前綴，比對時不分大小寫。例如，在 `git config trailer.ack.key \"Acked-by\"` 中，`Acked-by` 是 _<鍵>_，`ack` 是 _<鍵的別名>_。有了這項設定，命令列可以寫成 `--trailer \"ack:...\"`，用「ack」作為 `<鍵的別名>`，省去較長的 `--trailer \"Acked-by:...\"` 寫法。"
 
 #. type: Plain text
 #: en/config/merge.adoc:132
@@ -25621,7 +25622,7 @@ msgstr "`init.defaultRefStorageFormat` 已棄用的別名。"
 #. type: Plain text
 #: en/config/trailer.adoc:110
 msgid "Deprecated in favor of `trailer.<key-alias>.cmd`. This option behaves in the same way as `trailer.<key-alias>.cmd`, except that it doesn't pass anything as argument to the specified command. Instead the first occurrence of substring `$ARG` is replaced by the _<value>_ that would be passed as argument."
-msgstr ""
+msgstr "此選項已棄用，請改用 `trailer.<key-alias>.cmd`。其行為與 `trailer.<key-alias>.cmd` 相同，但不會向指定的命令傳入引數，而是將命令中第一次出現的 `$ARG` 替換為本應作為引數傳入的 _<值>_。"
 
 #. type: Plain text
 #: en/git-cherry-pick.adoc:164
@@ -25803,7 +25804,7 @@ msgstr "如果封包大於 <size>，則死亡。"
 #: en/git-diff.adoc:186
 #, no-wrap
 msgid "Diff a specific file/directory"
-msgstr ""
+msgstr "比較指定檔案或目錄"
 
 #. type: Plain text
 #: en/git-diff-files.adoc:32
@@ -25812,15 +25813,15 @@ msgstr "與「基底」版本、「我們的分支」或「他們的分支」分
 
 #. type: Title ~
 #: en/git-diff.adoc:202
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "Diff branches or commits"
-msgstr "顯示分支和它們的送交。"
+msgstr "比較分支或提交"
 
 #. type: Title ~
 #: en/git-diff.adoc:171
 #, no-wrap
 msgid "Diff uncommitted changes"
-msgstr ""
+msgstr "比較尚未提交的變更"
 
 #. type: Plain text
 #: en/glossary-content.adoc:595
@@ -26069,7 +26070,7 @@ msgstr "顯示邏輯變數。此外，Git 組態檔 .git/config 中的所有變�
 #. type: Plain text
 #: en/git-var.adoc:37
 msgid "Display the logical variables. In addition, all the variables of the Git configuration file .git/config are listed as well. (However, the configuration variables listing functionality is deprecated in favor of `git config list`.)"
-msgstr ""
+msgstr "顯示邏輯變數，以及 Git 組態檔 .git/config 中的所有變數。本命令列出組態變數的功能已棄用，請改用 `git config list`。"
 
 #. type: Plain text
 #: en/git-status.adoc:141
@@ -26154,7 +26155,7 @@ msgstr "不要實際修剪任何項目，只需顯示本應修剪的內容。"
 #. type: Plain text
 #: en/git-am.adoc:95
 msgid "Do not add the Message-ID header to the commit message. `--no-message-id` is useful to override `am.messageid`."
-msgstr ""
+msgstr "不在提交訊息中加入 Message-ID 郵件標頭。使用 `--no-message-id` 可覆寫 `am.messageid`。"
 
 #. type: Plain text
 #: en/git-am.adoc:94
@@ -26264,7 +26265,7 @@ msgstr "不包括與 <until>..<since> 中的提交相符的修補檔。這將檢
 #. type: Plain text
 #: en/git-format-patch.adoc:194
 msgid "Do not include a patch that matches a commit in _<until>_.._<since>_. This will examine all patches reachable from _<since>_ but not from _<until>_ and compare them with the patches being generated, and any patch that matches is ignored."
-msgstr ""
+msgstr "如果修補檔與 _<結束提交>_.._<起始提交>_ 範圍內的某個提交相符，就將它略過。Git 會檢查從 _<起始提交>_ 可達但從 _<結束提交>_ 不可達的所有修補檔，並將它們與正在產生的修補檔進行比較，跳過相符項目。"
 
 #. type: Plain text
 #: en/git-rev-parse.adoc:216
@@ -26632,7 +26633,7 @@ msgstr "不允許遞迴到子目錄中"
 #. type: Plain text
 #: en/git-apply.adoc:179
 msgid "Don't apply changes to files matching _<path-pattern>_. This can be useful when importing patchsets, where you want to exclude certain files or directories."
-msgstr ""
+msgstr "不套用與 _<路徑模式>_ 相符的檔案的變更。匯入一組修補檔時，可以藉此排除特定檔案或目錄。"
 
 #. type: Plain text
 #: en/git-apply.adoc:179
@@ -27086,9 +27087,8 @@ msgstr "就地編輯檔案。"
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:142
-#, fuzzy
 msgid "Edit the files in place. The default is `--no-in-place`."
-msgstr "就地編輯檔案。"
+msgstr "直接修改輸入檔案。預設選項為 `--no-in-place`。"
 
 #. type: Plain text
 #: en/git-notes.adoc:106
@@ -27330,7 +27330,7 @@ msgstr "確保每次變更前後至少有 <n> 行的周圍環境相符。當周�
 #. type: Plain text
 #: en/git-apply.adoc:143
 msgid "Ensure at least _<n>_ lines of surrounding context match before and after each change. When fewer lines of surrounding context exist they all must match. By default no context is ever ignored."
-msgstr ""
+msgstr "每處變更的前後必須各有至少 _<n>_ 行上下文與修補檔相符。如果實際的上下文行數更少，則必須全部相符。預設不忽略任何上下文。"
 
 #. type: Plain text
 #: en/git-rebase.adoc:410
@@ -27416,7 +27416,7 @@ msgstr "'git-difftool' 在每個檔案上單獨呼叫一個差異工具。預設
 #. type: Plain text
 #: en/git-difftool.adoc:114
 msgid "Errors reported by the diff tool are ignored by default. Use `--trust-exit-code` to make `git-difftool` exit when an invoked diff tool returns a non-zero exit code."
-msgstr ""
+msgstr "預設忽略差異比較工具報告的錯誤。使用 `--trust-exit-code` 後，只要呼叫的比較工具傳回非零結束碼，`git-difftool` 就會結束。"
 
 #. type: Plain text
 #: en/git-submodule.adoc:227
@@ -27615,7 +27615,7 @@ msgstr "從輸入內容中提取現有結尾資訊的方法是，在一行或多
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:94
 msgid "Existing trailers are extracted from the input by looking for the trailer block. A trailer block is a group of one or more lines that (i) is all trailers, or (ii) contains at least one Git-generated or user-configured trailer and consists of at least 25% trailers. The trailer block is by definition at the end of the commit message. The message in turn is either (i) at the end of the input, or (ii) the last non-whitespace lines before a line that starts with `---` (followed by a space or the end of the line)."
-msgstr ""
+msgstr "命令會尋找結尾資訊區塊，從輸入中擷取既有的結尾資訊。相連的一行或多行只要符合以下任一條件，就構成結尾資訊區塊：所有行都是結尾資訊，或者至少有一筆是由 Git 產生或由使用者設定的結尾資訊，且結尾資訊至少占這組行數的 25%。區塊必須位於提交訊息末端。提交訊息可以延伸到輸入末端，也可以結束於 `---` 分隔行之前最後一個非空白行。分隔行以這三個連字號開頭，接著是空格或行尾。"
 
 #. type: Plain text
 #: en/git-bisect-lk2009.adoc:350
@@ -27625,7 +27625,7 @@ msgstr "128 到 255 之間的退出碼對「git bisect run」而言具有特殊�
 #. type: Plain text
 #: en/config/difftool.adoc:34
 msgid "Exit difftool if the invoked diff tool returns a non-zero exit status."
-msgstr ""
+msgstr "如果呼叫的差異比較工具傳回非零結束狀態，就結束 difftool。"
 
 #. type: Plain text
 #: en/git-rm.adoc:74
@@ -27723,7 +27723,7 @@ msgstr "提取自專案開始以來所有導致 'origin' 的提交："
 #. type: Plain text
 #: en/git-format-patch.adoc:795
 msgid "Extract all commits that lead to `origin` since the inception of the project:"
-msgstr ""
+msgstr "擷取自專案建立以來從 `origin` 可以到達的所有提交："
 
 #. type: Plain text
 #: en/git-format-patch.adoc:760
@@ -27743,7 +27743,7 @@ msgstr "從修訂版 R1 與 R2 之間提取提交，並使用「git am」將它�
 #. type: Plain text
 #: en/git-format-patch.adoc:779
 msgid "Extract commits between revisions R1 and R2, and apply them on top of the current branch using `git am` to cherry-pick them:"
-msgstr ""
+msgstr "擷取修訂版 R1 與 R2 之間的提交，再使用 `git am` 將它們逐個揀選到目前分支之上："
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:235
@@ -27753,7 +27753,7 @@ msgstr "將最後一次提交的內容提取為修補檔，並在其中加入 'C
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:280
 msgid "Extract the last commit as a patch, and add a `Cc` and a `Reviewed-by` trailer to it:"
-msgstr ""
+msgstr "將最後一次提交匯出為修補檔，並為其新增一條 `Cc` 結尾資訊和一條 `Reviewed-by` 結尾資訊："
 
 #. type: Plain text
 #: en/git-format-patch.adoc:788
@@ -28384,7 +28384,7 @@ msgstr "為了確保原子性，'git apply' 預設會使整個修補檔失效，
 #. type: Plain text
 #: en/git-apply.adoc:123
 msgid "For atomicity, `git apply` by default fails the whole patch and does not touch the working tree when some of the hunks do not apply. This option makes it apply the parts of the patch that are applicable, and leave the rejected hunks in corresponding `*.rej` files."
-msgstr ""
+msgstr "預設情況下，只要有一處修補區塊無法套用，`git apply` 就會放棄整個修補檔，工作樹也不會改變。這能確保整個操作要麼全部成功，要麼完全不生效。此選項會套用能套用的部分，將其餘修補區塊儲存到對應的 `*.rej` 檔案。"
 
 #. type: Plain text
 #: en/git-send-email.adoc:259
@@ -28444,7 +28444,7 @@ msgstr "為方便起見，可以設定 <keyAlias> 以縮短使用 `--trailer` �
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:100
 msgid "For convenience, a _<key-alias>_ can be configured to make using `--trailer` shorter to type on the command line. This can be configured using the `trailer.<key-alias>.key` configuration variable. The _<key-alias>_ must be a prefix of the full _<key>_ string, although case sensitivity does not matter. For example, if you have"
-msgstr ""
+msgstr "可以設定 _<鍵的別名>_，以便在命令列使用 `--trailer` 時少打幾個字。使用組態變數 `trailer.<key-alias>.key` 來定義別名。_<鍵的別名>_ 必須是完整 _<鍵>_ 的前綴，比對時不分大小寫。例如，若有以下設定："
 
 #. type: Plain text
 #: en/git-cvsimport.adoc:163
@@ -28469,7 +28469,7 @@ msgstr "對於命令列上給出的每個 <路徑規格>，最多下降 <深度>
 #. type: Plain text
 #: en/git-grep.adoc:104
 msgid "For each _<pathspec>_ given on command line, descend at most _<depth>_ levels of directories. A value of -1 means no limit. This option is ignored if _<pathspec>_ contains active wildcards. In other words if \"a*\" matches a directory named \"a*\", \"*\" is matched literally so `--max-depth` is still effective."
-msgstr ""
+msgstr "對命令列指定的每個 _<路徑規格>_，最多往下搜尋 _<深度>_ 層目錄。值為 -1 時不限制深度。如果 _<路徑規格>_ 中的萬用字元實際參與模式比對，就會忽略此選項。例如，當 \"a*\" 符合名稱就叫作 \"a*\" 的目錄時，\"*\" 是按字面比對的，因此 `--max-depth` 仍然有效。"
 
 #. type: Plain text
 #: en/git-check-mailmap.adoc:22
@@ -28674,7 +28674,7 @@ msgstr ""
 #. type: Plain text
 #: en/config/trailer.adoc:17
 msgid "For example, if the value for this option is `%=$`, then only lines using the format _<key><sep><value>_ with _<sep>_ containing `%`, `=` or `$` and then spaces will be considered trailers. And `%` will be the default separator used, so by default trailers will appear like: `<key>% <value>` (one percent sign and one space will appear between the key and the value)."
-msgstr ""
+msgstr "例如，將此選項設為 `%=$` 時，只有符合 _<鍵><分隔字元><值>_ 格式的行才會視為結尾資訊，其中 _<分隔字元>_ 由 `%`、`=` 或 `$` 後接空格組成。預設使用 `%` 作為分隔字元，因此結尾資訊通常寫作 `<鍵>% <值>`，鍵和值之間是一個百分號和一個空格。"
 
 #. type: Plain text
 #: en/config/receive.adoc:130
@@ -28801,7 +28801,7 @@ msgstr "關於使用 'git send-email' 透過 GMail SMTP 伺服器傳送修補檔
 #. type: Plain text
 #: en/git-format-patch.adoc:602
 msgid "For hints on using `git send-email` to send your patches through the GMail SMTP server, see the EXAMPLE section of linkgit:git-send-email[1]."
-msgstr ""
+msgstr "關於如何用 `git send-email` 透過 Gmail 的 SMTP 伺服器寄送修補檔，參見 linkgit:git-send-email[1] 的範例一節。"
 
 #. type: Plain text
 #: en/config/extensions.adoc:27 en/config/extensions.adoc:51
@@ -28871,9 +28871,8 @@ msgstr "有關 _<路徑規格>_ 格式的更多細節，請參考 linkgit:gitglo
 
 #. type: Plain text
 #: en/git-grep.adoc:322
-#, fuzzy
 msgid "For more details about the _<pathspec>_ syntax, see the `pathspec` entry in linkgit:gitglossary[7]."
-msgstr "請參見 linkgit:gitglossary[7]。"
+msgstr "關於 _<路徑規格>_ 的語法，詳見 linkgit:gitglossary[7] 中的 `pathspec` 項目。"
 
 #. type: Plain text
 #: en/git-commit.adoc:413 en/git-stash.adoc:292 en/git-restore.adoc:149
@@ -29538,7 +29537,7 @@ msgstr "GMail 沒有辦法在網頁介面上關閉換行，所以它會把您傳
 #. type: Plain text
 #: en/git-format-patch.adoc:599
 msgid "GMail does not have any way to turn off line wrapping in the web interface, so it will mangle any emails that you send. You can however use `git send-email` and send your patches through the GMail SMTP server, or use any IMAP email client to connect to the google IMAP server and forward the emails through that."
-msgstr ""
+msgstr "Gmail 的網頁介面無法停用自動換行，因此從網頁寄送修補檔郵件會破壞修補檔的原有格式。可以用 `git send-email` 透過 Gmail 的 SMTP 伺服器寄送修補檔，也可以用支援 IMAP 的郵件用戶端連線 Google 的 IMAP 伺服器，再從那裡轉寄郵件。"
 
 #. type: Plain text
 #: en/git-commit.adoc:402
@@ -29687,7 +29686,7 @@ msgstr "通用的 <修訂範圍> 表示式（見 linkgit:gitrevisions[7]中的 \
 #. type: Plain text
 #: en/git-format-patch.adoc:71
 msgid "Generic _<revision-range>_ expression (see 'SPECIFYING REVISIONS' section in linkgit:gitrevisions[7]) means the commits in the specified range."
-msgstr ""
+msgstr "一般的 _<修訂範圍>_ 運算式代表指定範圍內的提交，詳見 linkgit:gitrevisions[7] 的「SPECIFYING REVISIONS」一節。"
 
 #. type: Plain text
 #: en/git-difftool.adoc:139
@@ -29702,12 +29701,12 @@ msgstr "讀取及設定儲存庫或全域選項。"
 #. type: Plain text
 #: en/git-var.adoc:47
 msgid "Get the author identity:"
-msgstr ""
+msgstr "取得作者的身分資訊："
 
 #. type: Plain text
 #: en/git-var.adoc:54
 msgid "Get the author name and email:"
-msgstr ""
+msgstr "取得作者姓名和電子郵件地址："
 
 #. type: verse
 #: en/git-svn.adoc:492
@@ -30007,7 +30006,7 @@ msgstr "以下是尚未整理的輸入，其中 '$' 表示行尾："
 #. type: Plain text
 #: en/format-patch-caveats.adoc:33
 msgid "Given these limitations, one might be tempted to use a general-purpose utility like `patch`(1) instead. However, `patch`(1) will not only look for unindented diffs (like linkgit:git-am[1]) but will try to apply indented diffs as well."
-msgstr ""
+msgstr "鑑於這些限制，可能會想到改用 `patch`(1) 之類的通用工具。不過，`patch`(1) 除了會像 linkgit:git-am[1] 一樣尋找未縮排的差異，還會嘗試套用已縮排的差異。"
 
 #. type: Plain text
 #: en/git-update-ref.adoc:29
@@ -30374,7 +30373,7 @@ msgstr "此處通常 `<資料參照>` 必須是先前 `blob` 指令設定的標�
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:429
 msgid "Here we try to use three different trailer keys. But it fails because two of them are not recognized as trailer keys."
-msgstr ""
+msgstr "這裡嘗試使用三種不同的結尾資訊鍵。由於其中兩個不能辨識為結尾資訊鍵，嘗試失敗了。"
 
 #. type: Plain text
 #: en/git-bisect.adoc:430
@@ -31085,7 +31084,7 @@ msgstr "若指定 `-o`，輸出檔案將建立於 `<dir>`；否則，則建立�
 #. type: Plain text
 #: en/git-format-patch.adoc:92
 msgid "If `-o` is specified, output files are created in _<dir>_. Otherwise they are created in the current working directory. The default path can be set with the `format.outputDirectory` configuration option. The `-o` option takes precedence over `format.outputDirectory`. To store patches in the current working directory even when `format.outputDirectory` points elsewhere, use `-o .`. All directory components will be created."
-msgstr ""
+msgstr "指定 `-o` 時，輸出檔案建立在 _<目錄>_ 中，否則建立在目前工作目錄中。預設路徑可以透過 `format.outputDirectory` 設定。`-o` 優先於 `format.outputDirectory`。如果 `format.outputDirectory` 指向別處，但希望將修補檔儲存在目前工作目錄，可使用 `-o .`。路徑中缺少的各級目錄都會被建立。"
 
 #. type: Plain text
 #: en/git-cat-file.adoc:294
@@ -31115,7 +31114,7 @@ msgstr "如果未指定 `-z`："
 #. type: Plain text
 #: en/git-var.adoc:24
 msgid "If `-z` is given, the output format changes depending on the mode:"
-msgstr ""
+msgstr "指定 `-z` 後，輸出格式依查詢方式而定："
 
 #. type: Plain text
 #: en/git-merge-tree.adoc:171
@@ -31286,7 +31285,7 @@ msgstr "若未指定差異工具，'git difftool' 將使用組態變數 `diff.to
 #. type: Plain text
 #: en/git-difftool.adoc:55
 msgid "If a diff tool is not specified, `git difftool` will use the configuration variable `diff.tool`. If the configuration variable `diff.tool` is not set, `git difftool` will pick a suitable default."
-msgstr ""
+msgstr "如果未指定差異比較工具，`git difftool` 會使用組態變數 `diff.tool`。如果也未設定 `diff.tool`，`git difftool` 會選擇合適的預設工具。"
 
 #. type: Plain text
 #: en/git-submodule.adoc:277
@@ -31376,7 +31375,7 @@ msgstr "如果結尾資訊中的某個值跨越多行（又稱 「摺疊」）�
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:214
 msgid "If a trailer has a value that runs over multiple lines (aka \"folded\"), reformat the value into a single line. The default is `--no-unfold`."
-msgstr ""
+msgstr "如果一條結尾資訊的值跨越多行（即使用了「折行」），將該值重新排成一行。預設選項為 `--no-unfold`。"
 
 #. type: Plain text
 #: en/git-ls-files.adoc:76
@@ -31586,7 +31585,7 @@ msgstr "如果給出 `--thread`，`git-format-patch` 將產生 `In-Reply-To` 和
 #. type: Plain text
 #: en/git-grep.adoc:319
 msgid "If given, limit the search to paths matching at least one pattern. Both leading paths match and `glob`(7) patterns are supported."
-msgstr ""
+msgstr "指定後，只搜尋至少相符一個模式的路徑。支援按路徑前綴比對，也支援 `glob`(7) 模式。"
 
 #. type: Plain text
 #: en/git-grep.adoc:318
@@ -31616,22 +31615,22 @@ msgstr "如果某個合併基底有問題，則二分法流程會停止，並顯
 #. type: Plain text
 #: en/config/trailer.adoc:31
 msgid "If it is `after`, then each new trailer will appear just after the last trailer with the same _<key>_."
-msgstr ""
+msgstr "設為 `after` 時，每條新結尾資訊都放在最後一條具有相同 _<鍵>_ 的結尾資訊之後，緊鄰該結尾資訊。"
 
 #. type: Plain text
 #: en/config/trailer.adoc:34
 msgid "If it is `before`, then each new trailer will appear just before the first trailer with the same _<key>_."
-msgstr ""
+msgstr "設為 `before` 時，每條新結尾資訊都放在第一條具有相同 _<鍵>_ 的結尾資訊之前，緊鄰該結尾資訊。"
 
 #. type: Plain text
 #: en/config/trailer.adoc:25
 msgid "If it is `end`, then each new trailer will appear at the end of the existing trailers."
-msgstr ""
+msgstr "設為 `end` 時，每條新結尾資訊都放在已有結尾資訊的末端。"
 
 #. type: Plain text
 #: en/config/trailer.adoc:28
 msgid "If it is `start`, then each new trailer will appear at the start, instead of the end, of the existing trailers."
-msgstr ""
+msgstr "設為 `start` 時，每條新結尾資訊都放在已有結尾資訊的開頭。"
 
 #. type: Plain text
 #: en/config/fetch.adoc:18
@@ -32121,7 +32120,7 @@ msgstr ""
 #. type: Plain text
 #: en/config/trailer.adoc:137
 msgid "If some `--trailer <key-alias>=<value>` arguments are also passed on the command line, the command is called again once for each of these arguments with the same _<key-alias>_. And the _<value>_ part of these arguments, if any, will be passed to the command as its first argument. This way the command can produce a _<value>_ computed from the _<value>_ passed in the `--trailer <key-alias>=<value>` argument."
-msgstr ""
+msgstr "如果命令列還指定了 `--trailer <鍵的別名>=<值>` 引數，每遇到一個具有相同 _<鍵的別名>_ 的引數，就再次呼叫該命令。如果該引數含有 _<值>_ 部分，就將這一部分作為第一個引數傳給命令。這樣，命令就可以產生一個 _<值>_，其值根據透過 `--trailer <鍵的別名>=<值>` 引數傳入的 _<值>_ 計算得出。"
 
 #. type: Plain text
 #: en/git-add.adoc:175
@@ -32181,7 +32180,7 @@ msgstr ""
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:148
 msgid "If the _<value>_ part of any trailer contains only whitespace, the whole trailer will be removed from the output. This applies to existing trailers as well as new trailers."
-msgstr ""
+msgstr "如果某條結尾資訊的 _<值>_ 只含空白字元，就從輸出中移除整條結尾資訊。這對已有結尾資訊和新結尾資訊都適用。"
 
 #. type: Plain text
 #: en/git-fast-export.adoc:231
@@ -32461,7 +32460,7 @@ msgstr "如果該修補檔包含對子模組的任何修改，那麼 'git apply'
 #. type: Plain text
 #: en/git-apply.adoc:283
 msgid "If the patch contains any changes to submodules then `git apply` treats these changes as follows."
-msgstr ""
+msgstr "如果修補檔涉及子模組，`git apply` 會按以下方式處理這些變更。"
 
 #. type: Plain text
 #: en/config.adoc:140
@@ -32686,7 +32685,7 @@ msgstr "如果模式末尾有分隔符號，則模式只能比對目錄，否則
 #. type: Plain text
 #: en/config/trailer.adoc:88
 msgid "If there is a separator in the key, then it overrides the default separator when adding the trailer."
-msgstr ""
+msgstr "如果鍵中包含分隔字元，新增結尾資訊時會使用它來取代預設分隔字元。"
 
 #. type: Plain text
 #: en/git-fast-import.adoc:1219
@@ -33417,7 +33416,7 @@ msgstr "如果您使用了上面標有 \"關閉 'apply' \" 的任何選項，'gi
 #. type: Plain text
 #: en/git-apply.adoc:160
 msgid "If you use any of the options marked \"Turns off 'apply'\" above, `git apply` reads and outputs the requested information without actually applying the patch. Give this flag after those flags to also apply the patch."
-msgstr ""
+msgstr "如果使用了上文標有「停用套用修補檔功能」的選項，`git apply` 會讀取修補檔並輸出所請求的資訊，但不會套用修補檔。在這些選項之後指定本旗標，還可以同時套用修補檔。"
 
 #. type: Plain text
 #: en/config/safe.adoc:23
@@ -33551,9 +33550,9 @@ msgstr "如果在二分搜尋工作階段中，您知道建議的修訂版不是
 
 #. type: Labeled list
 #: en/git-diff.adoc:228
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "Ignore all whitespace changes"
-msgstr "ignore-space-change"
+msgstr "忽略所有空白字元變化"
 
 #. type: Plain text
 #: en/diff-options.adoc:775
@@ -33959,7 +33958,7 @@ msgstr "除了它所指向的物件之外，在顯示一個符號參照時，還
 #. type: Plain text
 #: en/git-format-patch.adoc:324
 msgid "In addition to the patches, generate a cover letter file containing the branch description, commit list and the overall diffstat. You can fill in a description in the file before sending it out."
-msgstr ""
+msgstr "除修補檔外，還會產生一個說明信檔案，包含分支描述、提交清單和彙總差異統計。可以在寄送前編輯檔案中的描述。"
 
 #. type: Plain text
 #: en/git-format-patch.adoc:323
@@ -34409,7 +34408,7 @@ msgstr "在 Thunderbird 主視窗中，在您開啟修補檔的撰寫視窗之�
 #. type: Plain text
 #: en/git-format-patch.adoc:677
 msgid "In the main Thunderbird window, _before_ you open the compose window for the patch, use Tools->about:config to set the following to the indicated values:"
-msgstr ""
+msgstr "在開啟修補檔的郵件編輯視窗 _之前_，先在 Thunderbird 主視窗中透過 Tools->about:config 將下列設定改為指定的值："
 
 #. type: Plain text
 #: en/git-merge-base.adoc:33
@@ -34819,7 +34818,7 @@ msgstr "請從 https://addons.thunderbird.net/thunderbird/addon/toggle-line-wrap
 #. type: Plain text
 #: en/git-format-patch.adoc:625
 msgid "Install the Toggle Line Wrap add-on that is available from https://addons.thunderbird.net/thunderbird/addon/toggle-line-wrap It adds a button \"Line Wrap\" to the composer's toolbar that you can tick off. Now you can compose the message as you otherwise do (cut + paste, `git format-patch` | `git imap-send`, etc), but you have to insert line breaks manually in any text that you type."
-msgstr ""
+msgstr "從 https://addons.thunderbird.net/thunderbird/addon/toggle-line-wrap 下載並安裝 Toggle Line Wrap 擴充套件。它會在郵件編輯器的工具列中新增可停用的「Line Wrap」按鈕。停用後，就可以照常撰寫郵件（剪下與貼上、`git format-patch` | `git imap-send` 等）。手動輸入的文字需要自行換行。"
 
 #. type: Plain text
 #: en/cmds-ancillaryinterrogators.adoc:27
@@ -34944,7 +34943,7 @@ msgstr "與其將衝突保留在檔案中，不如解決衝突以優先採用我
 #. type: Plain text
 #: en/git-apply.adoc:102
 msgid "Instead of leaving conflicts in the file, resolve conflicts favouring our (or their or both) side of the lines. Requires `--3way`."
-msgstr ""
+msgstr "遇到衝突時，選用我方、對方或雙方的行來解決衝突，避免在檔案中留下衝突。必須與 `--3way` 一起使用。"
 
 #. type: Plain text
 #: en/git-archive.adoc:106
@@ -35024,7 +35023,7 @@ msgstr "透過在組態變數 `difftool.<工具>.cmd` 中指定要呼叫的命�
 #. type: Plain text
 #: en/git-difftool.adoc:66
 msgid "Instead of running one of the known diff tools, `git difftool` can be customized to run an alternative program by specifying the command line to invoke in a configuration variable `difftool.<tool>.cmd`."
-msgstr ""
+msgstr "除了內建支援的差異比較工具，`git difftool` 還可以執行其他程式。在組態變數 `difftool.<tool>.cmd` 中指定要執行的命令列即可。"
 
 #. type: Plain text
 #: en/git-mergetool.adoc:49
@@ -35054,7 +35053,7 @@ msgstr "不顯示每個比對行，只顯示包含（或不包含）相符的檔
 #. type: Plain text
 #: en/git-grep.adoc:173
 msgid "Instead of showing every matched line, show only the names of files that contain (or do not contain) matches. For better compatibility with `git diff`, `--name-only` is a synonym for `--files-with-matches`."
-msgstr ""
+msgstr "只顯示包含相符項目（或不含相符項目）的檔名，省略各相符的行。為了與 `git diff` 相容，`--name-only` 是 `--files-with-matches` 的同義選項。"
 
 #. type: Plain text
 #: en/git-grep.adoc:200
@@ -35169,7 +35168,7 @@ msgstr "代替標準的 64 位元組，將產生的輸出檔名壓縮到 '<n>' �
 #. type: Plain text
 #: en/git-format-patch.adoc:240
 msgid "Instead of the standard 64 bytes, chomp the generated output filenames at around _<n>_ bytes (too short a value will be silently raised to a reasonable length). Defaults to the value of the `format.filenameMaxLength` configuration variable, or 64 if unconfigured."
-msgstr ""
+msgstr "將產生的檔名截短至大約 _<n>_ 位元組，而非常規的 64 位元組。若設定的值太小，Git 會自動調高到合理長度，不顯示提示。預設使用組態變數 `format.filenameMaxLength` 的值，未設定時為 64。"
 
 #. type: Plain text
 #: en/git-format-patch.adoc:399
@@ -35938,7 +35937,7 @@ msgstr "我們也假設我們有一個清理後的圖譜，例如在步驟之後
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:71
 msgid "Let's consider new trailers added with `--trailer`. By default, the new trailer will appear at the end of the trailer block. Also by default, this new trailer will only be added if the last trailer is different to it. A trailer block will be created with only that trailer if a trailer block does not already exist. Recall that a trailer block needs to be preceded by a blank line, so a blank line will be inserted before the new trailer block in that case."
-msgstr ""
+msgstr "透過 `--trailer` 新增結尾資訊時，預設將它放在結尾資訊區塊末端。只有當最後一筆與新的一筆不同時才會加入。原先沒有結尾資訊區塊時，就建立一個只含這筆資訊的區塊，並在區塊前插入所需的空白行。"
 
 #. type: Plain text
 #: en/mergetools/vimdiff.adoc:45
@@ -36764,7 +36763,7 @@ msgstr "使第一封郵件（或所有帶有 `--no-thread`（無執行緒）的�
 #. type: Plain text
 #: en/git-format-patch.adoc:187
 msgid "Make the first mail (or all the mails with `--no-thread`) appear as a reply to the given _<message-id>_, which avoids breaking threads to provide a new patch series."
-msgstr ""
+msgstr "讓第一封郵件（指定 `--no-thread` 時為所有郵件）顯示為對 _<郵件識別碼>_ 的回覆，以便在已有的郵件討論中提交新的修補檔系列。"
 
 #. type: Plain text
 #: en/diff-options.adoc:819
@@ -36921,7 +36920,7 @@ msgstr "將該系列標記為該主題的第 <n> 次迭代。輸出的檔名有 
 #. type: Plain text
 #: en/git-format-patch.adoc:270
 msgid "Mark the series as the _<n>_-th iteration of the topic. The output filenames have `v<n>` prepended to them, and the subject prefix (\"PATCH\" by default, but configurable via the `--subject-prefix` option) has `v<n>` appended to it. E.g. `--reroll-count=4` may produce `v4-0001-add-makefile.patch` file that has \"Subject: [PATCH v4 1/20] Add makefile\" in it. _<n>_ does not have to be an integer (e.g. `--reroll-count=4.4`, or `--reroll-count=4rev2` are allowed), but the downside of using such a reroll-count is that the range-diff/interdiff with the previous version does not state exactly which version the new iteration is compared against."
-msgstr ""
+msgstr "將修補檔系列標記為該主題的第 _<n>_ 版。輸出檔名以 `v<n>` 開頭，郵件主旨前綴（預設是 \"PATCH\"，可用 `--subject-prefix` 設定）末端加上 `v<n>`。例如，`--reroll-count=4` 可能產生 `v4-0001-add-makefile.patch`，其中包含 \"Subject: [PATCH v4 1/20] Add makefile\"。_<n>_ 不必是整數，例如 `--reroll-count=4.4` 和 `--reroll-count=4rev2` 都有效。不過，使用這類版本號時，與上一版的 range-diff 或 interdiff 將無法準確說明本次比較的是哪個舊版本。"
 
 #. type: Plain text
 #: en/git-imap-send.adoc:61
@@ -37211,6 +37210,8 @@ msgstr "大多數向資料庫新增物件的操作都會更新物件的修改時
 #: en/git-var.adoc:144
 msgid "Most path values contain only one value. However, some can contain multiple values, which are separated by newlines (or NUL bytes if `-z` is given), and are listed in order from highest to lowest priority. When querying multiple variables (or using `-l`), each value is output as a separate `VARIABLE=value` entry (or `VARIABLE\\nvalue\\0` with `-z`). Callers should be prepared for any such path value to contain multiple items."
 msgstr ""
+"多數路徑變數只有一個值，但也可能有多個。這些值依優先順序由高至低排列，以換行字元分隔（指定 `-z` 時以 NUL 位元組分隔）。查詢多個變數或使用 `-l` 時，每個值各自輸出為一筆 `VARIABLE=value`（使用 `-z` 時則為 `VARIABLE\\n"
+"value\\0`）。呼叫端應能處理任一路徑變數傳回多個值的情況。"
 
 #. type: Plain text
 #: en/git-var.adoc:91
@@ -37421,7 +37422,7 @@ msgstr "註解 合併策略"
 #: en/git-grep.adoc:341
 #, no-wrap
 msgid "NOTES ON THREADS"
-msgstr "Thread 註解"
+msgstr "執行緒使用說明"
 
 #. type: Plain text
 #: en/config/promisor.adoc:70
@@ -37529,7 +37530,7 @@ msgstr "較新的 \"git diff\" 輸出為每個 blob 嵌入了 \"索引資訊\"�
 #. type: Plain text
 #: en/git-apply.adoc:109
 msgid "Newer `git diff` output has embedded 'index information' for each blob to help identify the original version that the patch applies to. When this flag is given, and if the original versions of the blobs are available locally, builds a temporary index containing those blobs."
-msgstr ""
+msgstr "較新版本的 `git diff` 會在輸出中為每個資料物件嵌入索引資訊，用以辨識修補檔所針對的原始版本。指定此旗標時，如果本機有這些原始資料物件，Git 會建立一個包含它們的暫存索引。"
 
 #. type: Plain text
 #: en/git-rerere.adoc:177
@@ -37777,7 +37778,7 @@ msgstr ""
 #. type: Plain text
 #: en/config/trailer.adoc:113
 msgid "Note that `$ARG` in the user's command is only replaced once and that the original way of replacing `$ARG` is not safe."
-msgstr ""
+msgstr "注意，使用者命令中的 `$ARG` 只會被替換一次，原來替換 `$ARG` 的方式並不安全。"
 
 #. type: Plain text
 #: en/git-cherry-pick.adoc:160
@@ -37817,7 +37818,7 @@ msgstr "請注意，`git branch -f <branch-name> [<start-point>]` 命令，即�
 #. type: Plain text
 #: en/git-am.adoc:160
 msgid "Note that `post-applypatch` cannot be skipped."
-msgstr ""
+msgstr "`post-applypatch` 掛鉤無法跳過。"
 
 #. type: Plain text
 #: en/git-fast-import.adoc:815
@@ -38187,7 +38188,7 @@ msgstr "請注意，目前僅在拓製和獲取的用戶端實施了這一功能
 #. type: Plain text
 #: en/format-patch-caveats.adoc:18
 msgid "Note that this is especially problematic for unindented diffs that occur in the commit message; the diff in the commit message might get applied along with the patch section, or the patch application machinery might trip up because the patch target doesn't apply. This could for example be caused by a diff in a Markdown code block."
-msgstr ""
+msgstr "提交訊息中未縮排的差異文字尤其容易引起問題。這段差異可能隨真正的修補檔一起被套用，也可能因其目標無法相符而導致整個修補檔套用失敗。例如，Markdown 程式碼區塊裡的差異文字就可能觸發這種情況。"
 
 #. type: Plain text
 #: en/config.adoc:370
@@ -38508,7 +38509,7 @@ msgstr "要使用的 `grep` 工作執行緒數量。更多資訊請參閱「設�
 #. type: Plain text
 #: en/git-grep.adoc:262
 msgid "Number of `grep` worker threads to use. See <<NOTES_ON_THREADS,`NOTES ON THREADS`>> and `grep.threads` in <<CONFIGURATION,'CONFIGURATION'>> for more information."
-msgstr ""
+msgstr "指定 `grep` 使用的工作執行緒數。詳情見<<NOTES_ON_THREADS,`執行緒使用說明`>>，以及<<CONFIGURATION,'組態'>>一節中的 `grep.threads`。"
 
 #. type: Plain text
 #: en/config/core.adoc:433
@@ -38640,7 +38641,7 @@ msgstr ""
 #: en/git-interpret-trailers.adoc:121
 #, no-wrap
 msgid "OTHER RULES"
-msgstr ""
+msgstr "其他規則"
 
 #. type: Title -
 #: en/git-push.adoc:498 en/git-check-attr.adoc:54 en/git-show-ref.adoc:113
@@ -39210,13 +39211,13 @@ msgstr "只顯示錯誤訊息。"
 #: en/git-diff.adoc:222
 #, no-wrap
 msgid "Only show filenames and whether they were modified/deleted/added"
-msgstr ""
+msgstr "只顯示檔名及其修改、刪除或新增狀態"
 
 #. type: Labeled list
 #: en/git-diff.adoc:219
 #, no-wrap
 msgid "Only show names of changed files"
-msgstr ""
+msgstr "只顯示發生變更的檔案的名稱"
 
 #. type: Plain text
 #: en/git-show-ref.adoc:68
@@ -39362,7 +39363,7 @@ msgstr "在分頁器中開啟相符的檔案（而非 'grep' 的輸出）。若�
 #. type: Plain text
 #: en/git-grep.adoc:183
 msgid "Open the matching files in the pager (not the output of `grep`). If the pager happens to be \"less\" or \"vi\", and the user specified only one pattern, the first file is positioned at the first match automatically. The `pager` argument is optional; if specified, it must be stuck to the option without a space. If `pager` is unspecified, the default pager will be used (see `core.pager` in linkgit:git-config[1])."
-msgstr ""
+msgstr "在分頁程式中開啟包含相符項目的檔案，而非 `grep` 的輸出。如果分頁程式是 \"less\" 或 \"vi\"，且只指定了一個模式，那麼開啟第一個檔案時會自動定位到第一個相符項目。`pager` 引數可省略。如果指定，必須緊跟選項，中間不能有空格。未指定 `pager` 時使用預設分頁程式（見 linkgit:git-config[1] 中的 `core.pager`）。"
 
 #. type: Plain text
 #: en/git-config.adoc:105
@@ -39501,13 +39502,13 @@ msgstr "與合併有關的選項"
 #: en/git-diff.adoc:226
 #, no-wrap
 msgid "Options to display the diff in another way"
-msgstr ""
+msgstr "改變差異顯示方式的選項"
 
 #. type: Title ~
 #: en/git-diff.adoc:214
 #, no-wrap
 msgid "Options to summarize the output"
-msgstr ""
+msgstr "彙總差異的選項"
 
 #. type: Plain text
 #: en/git-config.adoc:399
@@ -39643,7 +39644,7 @@ msgstr "否則，該命令會在每個輸入檔案中應用 `trailer.*` 組態�
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:50
 msgid "Otherwise, this command applies `trailer.<key-alias>` configuration variables (which could potentially add new trailers, as well as reposition them), as well as any command line arguments that can override configuration variables (such as `--trailer=...` which could also add new trailers), to each input file. The result is emitted on the standard output."
-msgstr ""
+msgstr "其他情況下，命令會對每個輸入檔案套用 `trailer.<key-alias>` 組態變數，這些變數可以加入新的結尾資訊或調整結尾資訊位置。命令列引數可覆寫設定，例如 `--trailer=...` 也可以新增結尾資訊。結果寫入標準輸出。"
 
 #. type: Plain text
 #: en/config/core.adoc:80
@@ -39729,7 +39730,7 @@ msgstr "只輸出結尾資訊，不輸出輸入的任何其他部分。"
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:203
 msgid "Output only the trailers, not any other parts of the input. The default is `--no-only-trailers`."
-msgstr ""
+msgstr "只輸出結尾資訊，省略輸入的其他部分。預設選項為 `--no-only-trailers`。"
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:169
@@ -39739,7 +39740,7 @@ msgstr "只輸出輸入中存在的結尾資訊；不從命令列或透過應用
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:209
 msgid "Output only trailers that exist in the input; do not add any from the command-line or by applying `trailer.<key-alias>` configuration variables. The default is `--no-only-input`."
-msgstr ""
+msgstr "只輸出輸入中已有的結尾資訊，忽略透過命令列或 `trailer.<key-alias>` 組態變數新增的新結尾資訊。預設選項為 `--no-only-input`。"
 
 #. type: Plain text
 #: en/rev-list-options.adoc:925
@@ -39839,7 +39840,7 @@ msgstr ""
 #. type: Plain text
 #: en/config/difftool.adoc:31
 msgid "Override the path for the given tool. This is useful in case your tool is not in the PATH."
-msgstr ""
+msgstr "為指定工具另設路徑。如果無法透過 PATH 找到該工具，可以使用此設定。"
 
 #. type: Plain text
 #: en/config/mergetool.adoc:4
@@ -39898,7 +39899,7 @@ msgstr "PARSEOPT"
 #: en/git-format-patch.adoc:827
 #, no-wrap
 msgid "PATCH APPLICATION"
-msgstr ""
+msgstr "套用修補檔"
 
 #. type: Plain text
 #: en/git-http-backend.adoc:266
@@ -40143,9 +40144,8 @@ msgstr "傳遞 `-b` 旗標給 'git mailinfo'（請參見 linkgit:git-mailinfo[1]
 
 #. type: Plain text
 #: en/git-am.adoc:51
-#, fuzzy
 msgid "Pass `-b` flag to linkgit:git-mailinfo[1]."
-msgstr "傳遞 `-b` 旗標給 'git mailinfo'（請參見 linkgit:git-mailinfo[1]）。"
+msgstr "向 linkgit:git-mailinfo[1] 傳入 `-b` 旗標。"
 
 #. type: Plain text
 #: en/git-am.adoc:47
@@ -40154,9 +40154,8 @@ msgstr "傳遞 `-k` 旗標給 'git mailinfo'（請參見 linkgit:git-mailinfo[1]
 
 #. type: Plain text
 #: en/git-am.adoc:48
-#, fuzzy
 msgid "Pass `-k` flag to linkgit:git-mailinfo[1]."
-msgstr "傳遞 `-k` 旗標給 'git mailinfo'（請參見 linkgit:git-mailinfo[1]）。"
+msgstr "向 linkgit:git-mailinfo[1] 傳入 `-k` 旗標。"
 
 #. type: Plain text
 #: en/git-am.adoc:113
@@ -40165,9 +40164,8 @@ msgstr "傳遞 `-n` 旗標給 'git mailinfo'（請參見 linkgit:git-mailinfo[1]
 
 #. type: Plain text
 #: en/git-am.adoc:113
-#, fuzzy
 msgid "Pass `-n` flag to linkgit:git-mailinfo[1]."
-msgstr "傳遞 `-n` 旗標給 'git mailinfo'（請參見 linkgit:git-mailinfo[1]）。"
+msgstr "向 linkgit:git-mailinfo[1] 傳入 `-n` 旗標。"
 
 #. type: Plain text
 #: en/git-fetch-pack.adoc:52
@@ -40182,7 +40180,7 @@ msgstr "傳遞 `-u` 參數給 `git mailinfo`（請參見 linkgit:git-mailinfo[1]
 #. type: Plain text
 #: en/git-am.adoc:107
 msgid "Pass `-u` flag to linkgit:git-mailinfo[1]. The proposed commit log message taken from the e-mail is re-coded into UTF-8 encoding (configuration variable `i18n.commitEncoding` can be used to specify the project's preferred encoding if it is not UTF-8)."
-msgstr ""
+msgstr "向 linkgit:git-mailinfo[1] 傳入 `-u` 旗標，將從郵件中擷取的提交訊息轉換為 UTF-8 編碼。如果專案首選其他編碼，可以透過組態變數 `i18n.commitEncoding` 指定。"
 
 #. type: Plain text
 #: en/git.adoc:82
@@ -40242,7 +40240,7 @@ msgstr "傳遞 `-m` 參數給 `git mailinfo`（見 linkgit:git-mailinfo[1]），
 #. type: Plain text
 #: en/git-am.adoc:91
 msgid "Pass the `-m` flag to linkgit:git-mailinfo[1], so that the `Message-ID` header is added to the commit message. The `am.messageid` configuration variable can be used to specify the default behaviour."
-msgstr ""
+msgstr "將 `-m` 旗標傳給 linkgit:git-mailinfo[1]，以便在提交訊息中加入 `Message-ID` 郵件標頭。可以透過組態變數 `am.messageid` 設定預設行為。"
 
 #. type: Plain text
 #: en/git-submodule.adoc:424
@@ -40288,7 +40286,7 @@ msgstr "透過 <file> 傳遞模式，可指定包含 \\0 的搜尋模式。"
 #. type: Plain text
 #: en/git-grep.adoc:268
 msgid "Passing the pattern via _<file>_ allows for providing a search pattern containing a \\0."
-msgstr ""
+msgstr "透過 _<檔案>_ 傳入模式，可以提供含有 \\0 的搜尋模式。"
 
 #. type: Plain text
 #: en/git-send-email.adoc:237
@@ -40740,7 +40738,7 @@ msgstr "將每個非合併提交及其 「修補檔」 準備在每個提交的�
 #. type: Plain text
 #: en/git-format-patch.adoc:44
 msgid "Prepare each non-merge commit with its \"patch\" in one \"message\" per commit, formatted to resemble a UNIX mailbox. The output of this command is convenient for e-mail submission or for use with `git am`."
-msgstr ""
+msgstr "為每個非合併提交產生一封包含該提交及其修補檔的郵件，採用類似 UNIX 信箱的格式。輸出適合透過電子郵件提交，也可交給 `git am` 處理。"
 
 #. type: Plain text
 #: en/cmds-mainporcelain.adoc:51
@@ -40755,7 +40753,7 @@ msgstr "從最上面的 <n> 個提交中準備修補檔。"
 #. type: Plain text
 #: en/git-format-patch.adoc:113
 msgid "Prepare patches from the topmost _<n>_ commits."
-msgstr ""
+msgstr "為最頂端的 _<n>_ 個提交產生修補檔。"
 
 #. type: Plain text
 #: en/git-merge.adoc:85
@@ -40805,7 +40803,7 @@ msgstr "在資訊性訊息（例如「抓取子模組 foo」）中印出的路�
 #. type: Plain text
 #: en/git-apply.adoc:252
 msgid "Prepend _<root>_ to all filenames. If a `-p` argument was also passed, it is applied before prepending the new root."
-msgstr ""
+msgstr "給所有檔名加上 _<根目錄>_ 前綴。若同時指定了 `-p`，則先按該引數移除路徑元件，再加上新的根目錄。"
 
 #. type: Plain text
 #: en/diff-options.adoc:887
@@ -41155,7 +41153,7 @@ msgstr "印出版本資訊並退出"
 #. type: Plain text
 #: en/git-var.adoc:22
 msgid "Prints Git logical variables. When a single variable is requested, its bare value is printed, and the command exits with code 1 if it has no value. When multiple variables are requested, they are printed as `VARIABLE=value` pairs, separated by newlines; a variable that has no value is omitted from the output, which is not by itself an error."
-msgstr ""
+msgstr "輸出 Git 邏輯變數。只查詢一個變數時，僅輸出它的值。如果該變數沒有值，命令以狀態碼 1 結束。查詢多個變數時，以 `VARIABLE=value` 鍵值組的形式逐行輸出。沒有值的變數會被略過，這本身不會造成錯誤。"
 
 #. type: Plain text
 #: en/git-var.adoc:18
@@ -41300,7 +41298,7 @@ msgstr "Promisor 封裝檔將單獨重新打包：若有包含相關 \".promisor
 #. type: Plain text
 #: en/config/difftool.adoc:39
 msgid "Prompt before each invocation of the diff tool."
-msgstr ""
+msgstr "每次啟動差異比較工具前都詢問使用者。"
 
 #. type: Plain text
 #: en/git-difftool.adoc:36
@@ -41751,7 +41749,7 @@ msgstr "從 <檔案> 中讀取模式，每行一個。"
 #. type: Plain text
 #: en/git-grep.adoc:265
 msgid "Read patterns from _<file>_, one per line."
-msgstr ""
+msgstr "從 _<檔案>_ 讀取模式，每行一個。"
 
 #. type: Plain text
 #: en/git-fetch.adoc:54
@@ -41905,7 +41903,7 @@ msgstr "互動式重定基底意味著您有機會編輯被重定基底的提交
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:449
 msgid "Recall that a trailer key has to consist of only ASCII alphanumeric characters and hyphens, and this does not hold for the two first supposed trailer keys. And now none are recognized as trailers because the candidate trailer block has at least one non-trailer line, even though `Reviewed-by` is a valid trailer key. Recall that a trailer block has to either (i) be all trailers, or (ii) consist of at least one Git-generated or user-configured trailer (and some other conditions). And (ii) is not satisfied since we have not configured any trailer keys."
-msgstr ""
+msgstr "結尾資訊鍵只能由 ASCII 字母、數字和連字號組成，範例中的前兩個鍵都不符合這一要求。雖然 `Reviewed-by` 是有效的結尾資訊鍵，但候選結尾資訊區塊中含有非結尾資訊行，最終沒有辨識出任何結尾資訊。這是因為結尾資訊區塊要麼全部由結尾資訊構成，要麼至少含有一條由 Git 產生或由使用者設定的結尾資訊，並滿足其他條件。本例沒有設定任何結尾資訊鍵，因此也不符合後一種情況。"
 
 #. type: Plain text
 #: en/config/hook.adoc:96
@@ -41950,7 +41948,7 @@ msgstr "在不建立任何新物件的情況下，記錄一個標記指向一個
 #. type: Plain text
 #: en/git-format-patch.adoc:449
 msgid "Record the base tree information to identify the state the patch series applies to. See the <<BASE_TREE_INFORMATION,BASE TREE INFORMATION>> section below for details. If _<commit>_ is `auto`, a base commit is automatically chosen. The `--no-base` option overrides a `format.useAutoBase` configuration."
-msgstr ""
+msgstr "記錄基準樹資訊，指明修補檔系列適用於哪個狀態。詳見下文的<<BASE_TREE_INFORMATION,基準樹資訊>>一節。若 _<提交>_ 為 `auto`，則自動選取基準提交。`--no-base` 可覆寫 `format.useAutoBase` 設定。"
 
 #. type: Plain text
 #: en/git-format-patch.adoc:424
@@ -42165,7 +42163,7 @@ msgstr "從遠端儲存庫中刪除 <參照>。指定的分支不能是遠端的
 #. type: Plain text
 #: en/git-apply.adoc:137
 msgid "Remove _<n>_ leading path components (separated by slashes) from traditional diff paths. E.g., with `-p2`, a patch against `a/dir/file` will be applied directly to `file`. The default is 1."
-msgstr ""
+msgstr "從傳統 diff 格式的路徑開頭移除 _<n>_ 個用斜線分隔的路徑元件。例如，使用 `-p2` 時，原本針對 `a/dir/file` 的修補檔將直接套用到 `file`。預設移除一個元件。"
 
 #. type: Plain text
 #: en/git-stash.adoc:140
@@ -42988,7 +42986,7 @@ msgstr "執行 IMAP LIST 命令以輸出所有現有資料夾的清單。"
 #. type: Plain text
 #: en/git-am.adoc:158
 msgid "Run the `pre-applypatch` and `applypatch-msg` hooks. This is the default. Skip these hooks with `-n` or `--no-verify`. See also linkgit:githooks[5]."
-msgstr ""
+msgstr "執行 `pre-applypatch` 和 `applypatch-msg` 掛鉤。這是預設行為。使用 `-n` 或 `--no-verify` 可跳過這兩個掛鉤。另見 linkgit:githooks[5]。"
 
 #. type: Plain text
 #: en/config/guitool.adoc:17
@@ -43504,7 +43502,7 @@ msgstr "在目前目錄中搜尋不由 Git 管理的檔案，或者忽略目前�
 #. type: Plain text
 #: en/git-grep.adoc:59
 msgid "Search files in the current directory that is not managed by Git, or by ignoring that the current directory is managed by Git. This is rather similar to running the regular `grep`(1) utility with its `-r` option specified, but with some additional benefits, such as using pathspec patterns to limit paths; see the `pathspec` entry in linkgit:gitglossary[7] for more information."
-msgstr ""
+msgstr "搜尋目前目錄中的檔案，無論 Git 是否管理這個目錄，都當作一般目錄處理。效果類似於給一般的 `grep`(1) 工具加上 `-r` 選項，另外還可以用路徑規格模式限制搜尋範圍等。詳情請參閱 linkgit:gitglossary[7] 的 `pathspec` 項目。"
 
 #. type: Plain text
 #: en/git-credential-store.adoc:59
@@ -43860,7 +43858,7 @@ msgstr ""
 #. type: Plain text
 #: en/format-patch-caveats.adoc:7
 msgid "See the <<discussion,DISCUSSION>> section above for the syntactic rules."
-msgstr ""
+msgstr "具體的語法規則見上文的<<discussion,討論>>一節。"
 
 #. type: Plain text
 #: en/git-send-email.adoc:82
@@ -43884,20 +43882,18 @@ msgstr "請參閱 linkgit:git-fetch[1] 的「剪枝」章節，以了解其會�
 
 #. type: Plain text
 #: en/config/difftool.adoc:27
-#, fuzzy
 msgid "See the `--tool=<tool>` option in linkgit:git-difftool[1] for more details."
-msgstr "另請參見 linkgit:git-commit[1] 的 `--amend` 選項。"
+msgstr "詳情見 linkgit:git-difftool[1] 的 `--tool=<工具>` 選項。"
 
 #. type: Plain text
 #: en/config/difftool.adoc:36
-#, fuzzy
 msgid "See the `--trust-exit-code` option in linkgit:git-difftool[1] for more details."
-msgstr "另請參見 linkgit:git-commit[1] 的 `--amend` 選項。"
+msgstr "詳情見 linkgit:git-difftool[1] 的 `--trust-exit-code` 選項。"
 
 #. type: Plain text
 #: en/git-am.adoc:301
 msgid "See the `--verify`/`-n`/`--no-verify` options."
-msgstr ""
+msgstr "參見 `--verify`、`-n` 和 `--no-verify` 選項。"
 
 #. type: Plain text
 #: en/config/fsck.adoc:41
@@ -44040,7 +44036,7 @@ msgstr "將修補檔傳送給自己，完全按照您的方式，只是在 To: �
 #. type: Plain text
 #: en/git-format-patch.adoc:556
 msgid "Send the patch to yourself, exactly the way you would, except with `To:` and `Cc:` lines that do not contain the list and maintainer address."
-msgstr ""
+msgstr "按照實際投稿的方式給自己寄送修補檔，只是不要在 `To:` 和 `Cc:` 行中填寫郵遞清單或維護者的地址。"
 
 #. type: Title ~
 #: en/git-send-email.adoc:177
@@ -44096,7 +44092,7 @@ msgstr ""
 #. type: Plain text
 #: en/config/difftool.adoc:45
 msgid "Set `true` to use the `diff.guitool` by default (equivalent to specifying the `--gui` argument), or `auto` to select `diff.guitool` or `diff.tool` depending on the presence of a `DISPLAY` environment variable value. The default is `false`, where the `--gui` argument must be provided explicitly for the `diff.guitool` to be used."
-msgstr ""
+msgstr "設為 `true` 時預設使用 `diff.guitool`，相當於指定 `--gui` 引數。設為 `auto` 時，根據環境變數 `DISPLAY` 是否有值來選擇 `diff.guitool` 或 `diff.tool`。預設值為 `false`，此時只有明確指定 `--gui` 引數才會使用 `diff.guitool`。"
 
 #. type: Plain text
 #: en/config/mergetool.adoc:101
@@ -44614,17 +44610,17 @@ msgstr "顯示 <num> 尾行，並在連續的比對組之間放置一個包含 `
 #. type: Plain text
 #: en/git-grep.adoc:230
 msgid "Show _<num>_ leading and trailing lines, and place a line containing `--` between contiguous groups of matches."
-msgstr ""
+msgstr "顯示相符的行前後各 _<數量>_ 行上下文。各組連續的相符的行之間插入只含 `--` 的一行。"
 
 #. type: Plain text
 #: en/git-grep.adoc:240
 msgid "Show _<num>_ leading lines, and place a line containing `--` between contiguous groups of matches."
-msgstr ""
+msgstr "顯示相符的行之前的 _<數量>_ 行上下文。各組連續的相符的行之間插入只含 `--` 的一行。"
 
 #. type: Plain text
 #: en/git-grep.adoc:235
 msgid "Show _<num>_ trailing lines, and place a line containing `--` between contiguous groups of matches."
-msgstr ""
+msgstr "顯示相符的行之後的 _<數量>_ 行上下文。各組連續的相符的行之間插入只含 `--` 的一行。"
 
 #. type: Plain text
 #: en/git-rev-parse.adoc:269
@@ -44688,9 +44684,9 @@ msgstr "分別顯示所有分支、標籤或遠端追蹤分支（即分別在 `r
 
 #. type: Labeled list
 #: en/git-diff.adoc:179
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "Show all changes since the latest commit"
-msgstr "顯示分支和它們的送交。"
+msgstr "顯示自上次提交以來的所有變更"
 
 #. type: Plain text
 #: en/rev-list-options.adoc:36
@@ -44756,7 +44752,7 @@ msgstr "顯示聯絡人的規範名稱和電子郵件地址。"
 #: en/git-diff.adoc:210
 #, no-wrap
 msgid "Show changes between commit `ff11cc` and `HEAD`"
-msgstr ""
+msgstr "顯示提交 `ff11cc` 與 `HEAD` 之間的差異"
 
 #. type: Plain text
 #: en/git-difftool.adoc:133
@@ -44772,7 +44768,7 @@ msgstr "顯示提交之間的變更、提交與工作樹的變更等。"
 #: en/git-diff.adoc:207
 #, no-wrap
 msgid "Show changes between the `topic` branch and the `main` branch"
-msgstr ""
+msgstr "顯示 `topic` 分支與 `main` 分支之間的差異"
 
 #. type: Plain text
 #: en/git-diff.adoc:25
@@ -44783,13 +44779,13 @@ msgstr "顯示工作樹與索引或樹之間的差異、索引與樹之間的差
 #: en/git-diff.adoc:182
 #, no-wrap
 msgid "Show changes made to resolve a merge conflict"
-msgstr ""
+msgstr "顯示為解決合併衝突而做的變更"
 
 #. type: Labeled list
 #: en/git-diff.adoc:204
 #, no-wrap
 msgid "Show changes on the `topic` branch since it branched off `main`"
-msgstr ""
+msgstr "顯示 `topic` 分支自從 `main` 分出以來的變更"
 
 #. type: Plain text
 #: en/cmds-ancillaryinterrogators.adoc:18
@@ -44804,7 +44800,7 @@ msgstr "顯示有顏色的差異。`--color`（即不含 '=<何時>'）與 `--co
 #. type: Plain text
 #: en/git-grep.adoc:204
 msgid "Show colored matches. The value must be `always` (the default), `never`, or `auto`."
-msgstr ""
+msgstr "以顏色標出相符項目。可用值為 `always`（預設值）、`never` 和 `auto`。"
 
 #. type: Plain text
 #: en/git-grep.adoc:204
@@ -44928,13 +44924,13 @@ msgstr "顯示說明訊息。"
 #: en/git-diff.adoc:192
 #, no-wrap
 msgid "Show how `file.txt` has changed since `main`"
-msgstr ""
+msgstr "顯示 `file.txt` 自 `main` 以來發生的變更"
 
 #. type: Labeled list
 #: en/git-diff.adoc:216
 #, no-wrap
 msgid "Show how many lines in each file were changed"
-msgstr ""
+msgstr "顯示每個檔案變更了多少行"
 
 #. type: Plain text
 #: en/git-status.adoc:123
@@ -45123,9 +45119,9 @@ msgstr "顯示與一個或多個模式相符的參照。模式從全名末尾開
 
 #. type: Labeled list
 #: en/git-diff.adoc:176
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "Show staged changes"
-msgstr "顯示未追蹤的檔案。"
+msgstr "顯示已暫存的變更"
 
 #. type: Plain text
 #: en/git-ls-files.adoc:71
@@ -45285,7 +45281,7 @@ msgstr "顯示 `git am` 因衝突而停止的訊息。若指定了 `raw`，顯�
 #. type: Plain text
 #: en/git-am.adoc:233
 msgid "Show the message at which linkgit:git-am[1] has stopped due to conflicts. If `raw` is specified, show the raw contents of the e-mail message; if `diff`, show the diff portion only. Defaults to `raw`."
-msgstr ""
+msgstr "顯示 linkgit:git-am[1] 因衝突而停下時正在處理的郵件。指定 `raw` 會顯示原始郵件內容，指定 `diff` 則只顯示差異部分。預設為 `raw`。"
 
 #. type: Plain text
 #: en/pretty-options.adoc:65
@@ -45399,21 +45395,21 @@ msgstr "顯示唯一縮寫的提交物件作為後備。"
 
 #. type: Labeled list
 #: en/git-diff.adoc:173
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "Show unstaged changes"
-msgstr "顯示未追蹤的檔案。"
+msgstr "顯示尚未暫存的變更"
 
 #. type: Labeled list
 #: en/git-diff.adoc:195
 #, no-wrap
 msgid "Show unstaged changes for `file.txt`"
-msgstr ""
+msgstr "顯示 `file.txt` 中尚未暫存的變更"
 
 #. type: Labeled list
 #: en/git-diff.adoc:198
 #, no-wrap
 msgid "Show unstaged changes in `dir/`"
-msgstr ""
+msgstr "顯示 `dir/` 中尚未暫存的變更"
 
 #. type: Plain text
 #: en/git-status.adoc:72
@@ -45459,7 +45455,7 @@ msgstr "顯示會做什麼，而不做任何改變。"
 #: en/git-diff.adoc:231
 #, no-wrap
 msgid "Show which individual words changed instead of the whole line"
-msgstr ""
+msgstr "顯示哪些詞有所變動，而非整行"
 
 #. type: Plain text
 #: en/diff-options.adoc:812
@@ -46064,7 +46060,7 @@ msgstr "旗標著選項的結束；其餘的引數是 <路徑規格> 限制器�
 #. type: Plain text
 #: en/git-grep.adoc:315
 msgid "Signals the end of options; the rest of the parameters are _<pathspec>_ limiters."
-msgstr ""
+msgstr "表示選項結束，餘下的引數都是限制搜尋範圍的 _<路徑規格>_。"
 
 #. type: Plain text
 #: en/git-fast-import.adoc:585
@@ -46316,6 +46312,11 @@ msgid ""
 "$ git interpret-trailers --only-trailers <msg.txt\n"
 "$\n"
 msgstr ""
+"Skapad-på: some-branch\n"
+"Hash-in-v6.11: 45c12d3269fe48f22834320c782ffe86c3560f2c\n"
+"Reviewed-by: Alice <alice@example.com>\n"
+"$ git interpret-trailers --only-trailers <msg.txt\n"
+"$\n"
 
 #. type: Labeled list
 #: en/git-svn.adoc:179
@@ -46955,7 +46956,7 @@ msgstr "指定一個應作為結尾資訊套用到輸入的（<鍵>, <值>）配
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:156
 msgid "Specify a (_<key>_, _<value>_) pair that should be applied as a trailer to the inputs. See the description of this command. Can be given multiple times."
-msgstr ""
+msgstr "指定要作為結尾資訊新增到輸入中的鍵值組（_<鍵>_、_<值>_）。參見本命令的描述。可以多次指定。"
 
 #. type: Plain text
 #: en/git-commit.adoc:217
@@ -47005,7 +47006,7 @@ msgstr "指定用於檢視差異的自訂命令。當指定此選項時，'git-d
 #. type: Plain text
 #: en/git-difftool.adoc:96
 msgid "Specify a custom command for viewing diffs. `git-difftool` ignores the configured defaults and runs `<command> $LOCAL $REMOTE` when this option is specified. Additionally, `$BASE` is set in the environment."
-msgstr ""
+msgstr "指定用於檢視差異的自訂命令。指定此選項時，`git-difftool` 會忽略設定的預設工具，改為執行 `<命令> $LOCAL $REMOTE`，並在環境中設定 `$BASE`。"
 
 #. type: Plain text
 #: en/git-clone.adoc:253
@@ -47200,7 +47201,7 @@ msgstr "指定啟動該瀏覽器的命令。shell 執行這個命令時會將 UR
 #. type: Plain text
 #: en/config/difftool.adoc:25
 msgid "Specify the command to invoke the specified diff tool. The specified command is evaluated in shell with the following variables available: `LOCAL` is set to the name of the temporary file containing the contents of the diff pre-image and `REMOTE` is set to the name of the temporary file containing the contents of the diff post-image."
-msgstr ""
+msgstr "指定啟動該差異比較工具的命令。命令由 shell 執行，可以使用兩個變數。`LOCAL` 是儲存變更前內容的暫存檔名，`REMOTE` 是儲存變更後內容的暫存檔名。"
 
 #. type: Plain text
 #: en/config/man.adoc:9
@@ -47265,7 +47266,7 @@ msgstr "指定子模組差異的顯示格式。`short` 格式只顯示範圍開�
 #. type: Plain text
 #: en/git-format-patch.adoc:336
 msgid "Specify the format in which to generate the commit list of the patch series. The accepted values for format-spec are `shortlog`, `modern` or a format-string prefixed with `log:`. E.g. `log: %s (%an)`. `modern` is the same as `log:%w(72)[%(count)/%(total)] %s`. The `log:` prefix can be omitted if the format-string has a `%` in it (expecting that it is part of `%<placeholder>`). Defaults to the `format.commitListFormat` configuration variable, if set, or `shortlog`. This option given from the command-line implies the use of `--cover-letter` unless `--no-cover-letter` is given."
-msgstr ""
+msgstr "指定修補檔系列中提交清單的格式。format-spec 可以是 `shortlog`、`modern`，或以 `log:` 開頭的格式字串，例如 `log: %s (%an)`。`modern` 等同於 `log:%w(72)[%(count)/%(total)] %s`。若格式字串中含有 `%`（視為 `%<佔位符>` 的一部分），即可省略 `log:` 前綴。預設使用組態變數 `format.commitListFormat` 的值，未設定時使用 `shortlog`。在命令列指定此選項意味著啟用 `--cover-letter`，除非同時指定 `--no-cover-letter`。"
 
 #. type: Plain text
 #: en/blame-options.adoc:78
@@ -47452,7 +47453,7 @@ msgstr "指定當輸入中已經存在至少一個具有相同 <鍵> 的結尾�
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:180
 msgid "Specify what action will be performed when there is already at least one trailer with the same _<key>_ in the input. A setting provided with `--if-exists` overrides the `trailer.ifExists` and any applicable `trailer.<key-alias>.ifExists` configuration variables and applies to all `--trailer` options until the next occurrence of `--if-exists` or `--no-if-exists`. Possible actions are `addIfDifferent`, `addIfDifferentNeighbor`, `add`, `replace` and `doNothing`."
-msgstr ""
+msgstr "指定輸入中已存在至少一條具有相同 _<鍵>_ 的結尾資訊時要執行的操作。`--if-exists` 會覆寫 `trailer.ifExists` 以及適用的 `trailer.<key-alias>.ifExists` 組態變數。此設定影響隨後所有的 `--trailer` 選項，直到再次遇到 `--if-exists` 或 `--no-if-exists`。可用操作為 `addIfDifferent`、`addIfDifferentNeighbor`、`add`、`replace` 和 `doNothing`。"
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:161
@@ -47462,7 +47463,7 @@ msgstr "指定當輸入中沒有與 <鍵> 相同的其他結尾資訊時將執�
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:194
 msgid "Specify what action will be performed when there is no other trailer with the same _<key>_ in the input. A setting provided with `--if-missing` overrides the `trailer.ifMissing` and any applicable `trailer.<key-alias>.ifMissing` configuration variables and applies to all `--trailer` options until the next occurrence of `--if-missing` or `--no-if-missing`. Possible actions are `doNothing` or `add`."
-msgstr ""
+msgstr "指定輸入中沒有其他結尾資訊具有相同 _<鍵>_ 時要執行的操作。`--if-missing` 會覆寫 `trailer.ifMissing` 以及適用的 `trailer.<key-alias>.ifMissing` 組態變數。此設定影響隨後所有的 `--trailer` 選項，直到再次遇到 `--if-missing` 或 `--no-if-missing`。可用操作為 `doNothing` 和 `add`。"
 
 #. type: Plain text
 #: en/git-push.adoc:76
@@ -47477,7 +47478,7 @@ msgstr "指定所有新增結尾資訊的置放位置。帶有 `--where` 的設�
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:167
 msgid "Specify where all new trailers will be added. A setting provided with `--where` overrides the `trailer.where` and any applicable `trailer.<key-alias>.where` configuration variables and applies to all `--trailer` options until the next occurrence of `--where` or `--no-where`. Possible placements are `after`, `before`, `end` or `start`."
-msgstr ""
+msgstr "指定加入新的結尾資訊的位置。`--where` 會覆寫 `trailer.where` 以及適用的 `trailer.<key-alias>.where` 組態變數。此設定影響隨後所有的 `--trailer` 選項，直到再次遇到 `--where` 或 `--no-where`。可用位置為 `after`、`before`、`end` 或 `start`。"
 
 #. type: Plain text
 #: en/config/column.adoc:5
@@ -47537,7 +47538,7 @@ msgstr "指定 `--no-symlinks` 會指示 'git difftool' 建立複本。`--no-sym
 #. type: Plain text
 #: en/git-difftool.adoc:89
 msgid "Specifying `--no-symlinks` instructs `git difftool` to create copies instead. `--no-symlinks` is the default on Windows."
-msgstr ""
+msgstr "指定 `--no-symlinks` 會讓 `git difftool` 改為建立檔案複本。Windows 上預設使用 `--no-symlinks`。"
 
 #. type: Plain text
 #: en/git-merge-tree.adoc:90
@@ -47651,17 +47652,17 @@ msgstr "將修補檔的編號從 1 改為 <n>。"
 #. type: Plain text
 #: en/git-format-patch.adoc:129
 msgid "Start numbering the patches at _<n>_ instead of 1."
-msgstr ""
+msgstr "從 _<n>_ 開始為修補檔編號，預設從 1 開始。"
 
 #. type: Plain text
 #: en/git-difftool.adoc:44
 msgid "Start showing the diff for _<file>_, skipping all the paths before it."
-msgstr ""
+msgstr "從 _<檔案>_ 開始顯示差異。排在它之前的路徑全部跳過。"
 
 #. type: Plain text
 #: en/git-difftool.adoc:40
 msgid "Start showing the diff for _<file>_, the paths before it will move to the end and output."
-msgstr ""
+msgstr "從 _<檔案>_ 開始顯示差異。排在它之前的路徑移到末端顯示。"
 
 #. type: Plain text
 #: en/git-difftool.adoc:44
@@ -48390,7 +48391,7 @@ msgstr "當 `--porcelain` 與 `list` 一起指定時，用 _NUL_ 而不是換行
 #. type: Plain text
 #: en/git-var.adoc:43
 msgid "Terminate entries with NUL instead of newline. When used with `-l` or when multiple variables are requested, the variable name and its value are separated by a newline, and each entry is terminated with a NUL byte."
-msgstr ""
+msgstr "以 NUL 位元組代替換行字元作為項目結束字元。使用 `-l` 或查詢多個變數時，變數名稱和值以換行字元分隔，每個項目以一個 NUL 位元組結尾。"
 
 #. type: Plain text
 #: en/git-status.adoc:134
@@ -48487,7 +48488,7 @@ msgstr "這就是\"git replace\"命令出現的原因。技術層面，它在 \"
 #. type: Plain text
 #: en/git-format-patch.adoc:734
 msgid "The \"base commit\" is shown as \"`base-commit:` \" followed by the 40-hex of the commit object name. A \"prerequisite patch\" is shown as \"`prerequisite-patch-id:` \" followed by the 40-hex \"patch id\", which can be obtained by passing the patch through the `git patch-id --stable` command."
-msgstr ""
+msgstr "「基準提交」寫作「`base-commit:` 」，後接用 40 位十六進位數表示的提交物件名稱。「前置修補檔」寫作「`prerequisite-patch-id:` 」，後接 40 位十六進位的修補檔 ID。將修補檔傳給 `git patch-id --stable` 即可取得該 ID。"
 
 #. type: Plain text
 #: en/glossary-content.adoc:92
@@ -48547,7 +48548,7 @@ msgstr "「修補檔」，也就是該提交與其父提交之間的 `diff -p --
 #. type: Plain text
 #: en/git-format-patch.adoc:58
 msgid "The \"patch\", which is the `diff -p --stat` output (see linkgit:git-diff[1]) between the commit and its parent."
-msgstr ""
+msgstr "「修補檔」是該提交與其父提交之間的 `diff -p --stat` 輸出（參見 linkgit:git-diff[1]）。"
 
 #. type: Plain text
 #: en/git-push.adoc:73
@@ -48721,7 +48722,7 @@ msgstr ".git 位置可能是自動發現的，或是來自 `$GIT_DIR` 環境變�
 #. type: Plain text
 #: en/git-diff.adoc:28
 msgid "The <<EXAMPLES,EXAMPLES>> section has examples of the most common ways to diff."
-msgstr ""
+msgstr "<<EXAMPLES,範例>>一節列出了最常用的差異比較方法。"
 
 #. type: Plain text
 #: en/glossary-content.adoc:743
@@ -48837,7 +48838,7 @@ msgstr "郵件用戶端（MUA）損壞了修補檔，am 因此會回報無法套
 #. type: Plain text
 #: en/git-format-patch.adoc:576
 msgid "The MUA corrupted your patch; \"am\" would complain that the patch does not apply. Look in the `.git/rebase-apply/` subdirectory and"
-msgstr ""
+msgstr "如果郵件用戶端損壞了修補檔，am 會報告無法套用。此時請檢視 `.git/rebase-apply/` 子目錄，並進行以下檢查："
 
 #. type: Plain text
 #: en/config/transfer.adoc:49
@@ -49412,7 +49413,7 @@ msgstr "活動分支 LRU 與檔名字串池和子樹的懶載入相結合，使 
 #. type: Plain text
 #: en/git-format-patch.adoc:631
 msgid "The add-on requires a few tweaks of the advanced configuration (`about:config`). These are listed on the download page."
-msgstr ""
+msgstr "此擴充套件需要調整幾項進階設定（`about:config`）。具體設定見下載頁面。"
 
 #. type: Plain text
 #: en/git-format-patch.adoc:606
@@ -49463,7 +49464,7 @@ msgstr ""
 #. type: Plain text
 #: en/git-var.adoc:74
 msgid "The authorship information that would be recorded in the resulting commit object if you ran `git commit` right now. `GIT_AUTHOR_IDENT` consists of the author's name, e-mail address, and timestamp+timezone. These three pieces of information are available separately as `GIT_AUTHOR_NAME`, `GIT_AUTHOR_EMAIL`, and `GIT_AUTHOR_DATE`."
-msgstr ""
+msgstr "此刻執行 `git commit` 時，新提交物件所記錄的作者資訊。`GIT_AUTHOR_IDENT` 包含作者姓名、電子郵件地址和含時區的時間戳記。這三項資訊可以分別透過 `GIT_AUTHOR_NAME`、`GIT_AUTHOR_EMAIL` 和 `GIT_AUTHOR_DATE` 取得。"
 
 #. type: Plain text
 #: en/config/promisor.adoc:50
@@ -49479,7 +49480,7 @@ msgstr "後端程式會將 `GIT_COMMITTER_NAME` 設定為 `$REMOTE_USER`，並�
 #. type: Plain text
 #: en/git-format-patch.adoc:728
 msgid "The base tree information block is used for maintainers or third party testers to know the exact state the patch series applies to. It consists of the \"base commit\", which is a well-known commit that is part of the stable part of the project history everybody else works off of, and zero or more \"prerequisite patches\", which are well-known patches in flight that is not yet part of the \"base commit\" that need to be applied on top of \"base commit\" in topological order before the patches can be applied."
-msgstr ""
+msgstr "基準樹資訊區塊可讓維護者或第三方測試人員找出套用此修補檔系列時所需的確切狀態。它包含一個「基準提交」，也就是大家進行開發時所依據的穩定專案歷史中，一個公認的提交。此外，還可包含零個或多個「前置修補檔」。這些修補檔已為各方所知，但仍在傳遞中，尚未納入基準提交。套用本系列前，必須先依拓撲順序將前置修補檔套用到基準提交之上。"
 
 #. type: Plain text
 #: en/git-format-patch.adoc:702
@@ -49769,7 +49770,7 @@ msgstr "標有 `*` 的提交涉及同一檔案中的同一區域；您需要在�
 #. type: Plain text
 #: en/git-var.adoc:85
 msgid "The committer information that would be recorded in the resulting commit object if you ran `git commit` right now. `GIT_COMMITTER_IDENT` consists of the committer's name, e-mail address, and timestamp+timezone. These three pieces of information are available separately as `GIT_COMMITTER_NAME`, `GIT_COMMITTER_EMAIL`, and `GIT_COMMITTER_DATE`."
-msgstr ""
+msgstr "此刻執行 `git commit` 時，新提交物件所記錄的提交者資訊。`GIT_COMMITTER_IDENT` 包含提交者姓名、電子郵件地址和含時區的時間戳記。這三項資訊可以分別透過 `GIT_COMMITTER_NAME`、`GIT_COMMITTER_EMAIL` 和 `GIT_COMMITTER_DATE` 取得。"
 
 #. type: Plain text
 #: en/config.adoc:115
@@ -49984,7 +49985,7 @@ msgstr "可以透過 `checkout.guess` 組態變數設定預設行為。"
 #. type: Plain text
 #: en/git-format-patch.adoc:391
 msgid "The default behavior is to display the same notes in the range diff as on the patches; see `--notes`. Use `--range-diff-notes=<ref>` to use _<ref>_ for the range diff instead. This option can be given multiple times to show notes from multiple refs. Use `--no-range-diff-notes` to disable notes in the range diff."
-msgstr ""
+msgstr "範圍差異預設顯示與修補檔相同的提交註解，參見 `--notes`。可以用 `--range-diff-notes=<參照>` 讓範圍差異改用 _<參照>_。可多次指定，以顯示多個參照中的註解。使用 `--no-range-diff-notes` 可停用範圍差異中的註解。"
 
 #. type: Plain text
 #: en/git-push.adoc:714
@@ -50059,7 +50060,7 @@ msgstr "預設是 `--no-thread`，除非設定了 `format.thread` 設定。沒�
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:150
 msgid "The default is `--no-trim-empty`."
-msgstr ""
+msgstr "預設選項為 `--no-trim-empty`。"
 
 #. type: Plain text
 #: en/config/sparse.adoc:16
@@ -50405,7 +50406,7 @@ msgstr "要讀取修補檔的檔案。可使用「-」從標準輸入讀取。"
 #. type: Plain text
 #: en/git-apply.adoc:41
 msgid "The files to read the patch from. `-` can be used to read from the standard input."
-msgstr ""
+msgstr "指定要從哪些檔案讀取修補檔。可以用 `-` 表示從標準輸入讀取。"
 
 #. type: Plain text
 #: en/config/remote.adoc:108
@@ -50445,7 +50446,7 @@ msgstr "資訊的前 `N` 行。"
 #. type: Plain text
 #: en/config/trailer.adoc:10
 msgid "The first character given by this option will be the default character used when another separator is not specified in the config for this trailer."
-msgstr ""
+msgstr "如果此結尾資訊的設定沒有另行指定分隔字元，就使用本選項指定的第一個字元。"
 
 #. type: Plain text
 #: en/git-fetch.adoc:294
@@ -50485,7 +50486,7 @@ msgstr "在只有一個 <提交> 的情況下，第一條規則具有優先權�
 #. type: Plain text
 #: en/git-format-patch.adoc:77
 msgid "The first rule takes precedence in the case of a single _<commit>_. To apply the second rule, i.e., format everything since the beginning of history up until _<commit>_, use the `--root` option: `git format-patch --root <commit>`. If you want to format only _<commit>_ itself, you can do this with `git format-patch -1 <commit>`."
-msgstr ""
+msgstr "如果只指定一個 _<提交>_，第一條規則優先。要使用第二條規則，輸出從歷史起點一直到 _<提交>_ 的所有提交，請指定 `--root`，如 `git format-patch --root <提交>`。如果只想輸出 _<提交>_ 本身，可以使用 `git format-patch -1 <提交>`。"
 
 #. type: Plain text
 #: en/git-blame.adoc:224
@@ -50877,7 +50878,7 @@ msgstr "歷史 A---Q 的橫線被視為每次合併的第一個親代。這些�
 #. type: Plain text
 #: en/git-var.adoc:137
 msgid "The hostname of the machine, as reported by the operating system. This is the hostname matched by `includeIf \"hostname:...\"` (see linkgit:git-config[1])."
-msgstr ""
+msgstr "作業系統報告的主機名稱。`includeIf \"hostname:...\"` 相符的就是這個主機名稱（參見 linkgit:git-config[1]）。"
 
 #. type: Plain text
 #: en/git-filter-branch.adoc:541
@@ -51447,7 +51448,7 @@ msgstr "下一個引數是模式。這個選項必須用於以 `-` 開頭的模�
 #. type: Plain text
 #: en/git-grep.adoc:288
 msgid "The next parameter is the pattern. This option has to be used for patterns starting with `-` and should be used in scripts passing user input to grep. Multiple patterns are combined by `or`."
-msgstr ""
+msgstr "下一個引數是模式。以 `-` 開頭的模式必須使用此選項。指令稿將使用者輸入作為模式傳給 grep 時也應使用它。多個模式透過 `or` 組合。"
 
 #. type: Plain text
 #: en/git-receive-pack.adoc:101
@@ -51648,7 +51649,7 @@ msgstr "tag的可選GPG簽名。"
 #. type: Plain text
 #: en/git-format-patch.adoc:175
 msgid "The optional _<style>_ argument can be either `shallow` or `deep`. `shallow` threading makes every mail a reply to the head of the series, where the head is chosen from the cover letter, the `--in-reply-to`, and the first patch mail, in this order. `deep` threading makes every mail a reply to the previous one."
-msgstr ""
+msgstr "可選引數 _<樣式>_ 可以是 `shallow` 或 `deep`。在 `shallow` 模式下，每封郵件都回覆這個系列的起始郵件。起始郵件依序選用說明信、`--in-reply-to` 指定的郵件、第一封修補檔郵件。在 `deep` 模式下，每封郵件都回覆它的上一封郵件。"
 
 #. type: Plain text
 #: en/git-fast-import.adoc:594
@@ -51768,7 +51769,7 @@ msgstr "`ls-tree` 的輸出格式由 `--format` 選項，或其他可改變格�
 #. type: Plain text
 #: en/format-patch-caveats.adoc:5
 msgid "The output from linkgit:git-format-patch[1] can lead to a different commit message when applied with linkgit:git-am[1]. The patch that is applied may also be different from the one that was generated, or patch application may fail outright."
-msgstr ""
+msgstr "用 linkgit:git-am[1] 套用 linkgit:git-format-patch[1] 的輸出時，得到的提交訊息可能與原文不同。實際套用的修補檔也可能與產生的修補檔不同，甚至可能完全無法套用。"
 
 #. type: Plain text
 #: en/git-status.adoc:167
@@ -51848,7 +51849,7 @@ msgstr "從電子郵件中提取的修補檔。"
 #. type: Plain text
 #: en/git-am.adoc:260
 msgid "The patch is expected to be inline, directly following the message."
-msgstr ""
+msgstr "修補檔應直接寫在郵件本文中，緊接在提交訊息之後。"
 
 #. type: Plain text
 #: en/git-am.adoc:256
@@ -51868,7 +51869,7 @@ msgstr "由 'git format-patch' 產生的修補檔是 UNIX 郵箱格式，有一�
 #. type: Plain text
 #: en/git-format-patch.adoc:490
 msgid "The patch produced by `git format-patch` is in UNIX mailbox format, with a fixed \"magic\" time stamp to indicate that the file is output from format-patch rather than a real mailbox, like so:"
-msgstr ""
+msgstr "`git format-patch` 產生的修補檔採用 UNIX 信箱格式，帶有一個固定的「魔數」時間戳記，用來辨識檔案是 format-patch 的輸出，以區別於真正的信箱檔案。例如："
 
 #. type: Plain text
 #: en/config/core.adoc:529
@@ -51898,7 +51899,7 @@ msgstr "全域性（按使用者）組態檔的路徑（如果有）。"
 #. type: Plain text
 #: en/git-var.adoc:132
 msgid "The path to the global (per-user) configuration files, if any. This variable can have multiple values."
-msgstr ""
+msgstr "若有全域組態檔（目前使用者的組態檔），此變數會給出該檔案的路徑。此變數可以有多個值。"
 
 #. type: Plain text
 #: en/git-var.adoc:80
@@ -52571,7 +52572,7 @@ msgstr "您的提交中的改動越小，「git bisect」就越有效。而且�
 #. type: Plain text
 #: en/format-patch-caveats.adoc:21
 msgid "The solution for this is to indent the diff or other text that could cause problems."
-msgstr ""
+msgstr "解決辦法是為差異文字或其他可能引起問題的文字加上縮排。"
 
 #. type: Plain text
 #: en/git-fast-import.adoc:642
@@ -52786,7 +52787,7 @@ msgstr "上游資訊儲存在 `.git/config` 的 \"`remote`\" 和 \"`merge`\" 欄
 #. type: Plain text
 #: en/git-request-pull.adoc:25
 msgid "The upstream project is expected to have the commit named by _<start>_ and the output asks it to integrate the changes you made since that commit, up to the commit named by _<end>_, by visiting the repository named by _<URL>_."
-msgstr ""
+msgstr "上游專案應已經有 _<起始位置>_ 指定的提交。輸出的請求會請上游從 _<URL>_ 指定的儲存庫拉取變更，範圍從該提交之後到 _<結束位置>_ 指定的提交為止。"
 
 #. type: Plain text
 #: en/git-request-pull.adoc:25
@@ -52836,12 +52837,12 @@ msgstr "有效的動作是："
 #. type: Plain text
 #: en/config/trailer.adoc:42
 msgid "The valid values for this option are: `addIfDifferentNeighbor` (this is the default), `addIfDifferent`, `add`, `replace` or `doNothing`."
-msgstr ""
+msgstr "可選值為 `addIfDifferentNeighbor`（預設值）、`addIfDifferent`、`add`、`replace` 或 `doNothing`。"
 
 #. type: Plain text
 #: en/config/trailer.adoc:68
 msgid "The valid values for this option are: `add` (this is the default) and `doNothing`."
-msgstr ""
+msgstr "可選值為 `add`（預設值）和 `doNothing`。"
 
 #. type: Plain text
 #: en/config.adoc:300
@@ -53206,7 +53207,7 @@ msgstr "分割演算法中還有一個調整，在上面的 \"二分演算法 \"
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:223
 msgid "There is no convenience alias to negate this alias."
-msgstr ""
+msgstr "沒有與此簡寫相對應的反向選項。"
 
 #. type: Plain text
 #: en/git-rm.adoc:106
@@ -53321,7 +53322,7 @@ msgstr "這些旗標會傳遞給套用修補檔的 \"git apply\"（見 linkgit:g
 #. type: Plain text
 #: en/git-am.adoc:137
 msgid "These flags are passed to the linkgit:git-apply[1] program that applies the patch."
-msgstr ""
+msgstr "這些旗標會傳給負責套用修補檔的 linkgit:git-apply[1] 程式。"
 
 #. type: Plain text
 #: en/git-bisect-lk2009.adoc:980
@@ -53681,7 +53682,7 @@ msgstr "這也可以透過使用 `worktree.guessRemote` 組態選項設為預設
 #. type: Plain text
 #: en/config/trailer.adoc:22
 msgid "This can be `end`, which is the default, `start`, `after` or `before`."
-msgstr ""
+msgstr "可選值為 `end`（預設值）、`start`、`after` 或 `before`。"
 
 #. type: Plain text
 #: en/git-pull.adoc:65
@@ -53761,7 +53762,7 @@ msgstr "這條命令也可以處理 linkgit:git-format-patch[1] 的輸出，它�
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:57
 msgid "This command can also operate on the output of linkgit:git-format-patch[1], which is more elaborate than a plain commit message. Namely, such output includes a commit message (as above), a `---` divider line, and a patch part. For these inputs, the divider and patch parts are not modified by this command and are emitted as is on the output, unless `--no-divider` is specified."
-msgstr ""
+msgstr "此命令也能處理 linkgit:git-format-patch[1] 的輸出。這種輸入比單純的提交訊息多了幾個部分：提交訊息之後是 `---` 分隔行，隨後是修補檔。除非指定 `--no-divider`，命令會原樣輸出分隔行和修補檔。"
 
 #. type: Plain text
 #: en/git-add.adoc:36
@@ -53821,7 +53822,7 @@ msgstr "該命令有現代的 `--write-tree` 模式和過時的 `--trivial-merge
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:130
 msgid "This command ignores comment lines (see `core.commentString` in linkgit:git-config[1]). This is for use with the `prepare-commit-msg` and `commit-msg` hooks."
-msgstr ""
+msgstr "此命令會忽略註解行（見 linkgit:git-config[1] 中的 `core.commentString`），以便與 `prepare-commit-msg` 和 `commit-msg` 掛鉤配合使用。"
 
 #. type: Plain text
 #: en/git-fast-import.adoc:831
@@ -53906,7 +53907,7 @@ msgstr "這條命令從 <檔案> 引數或標準輸入（若未指定 <檔案> �
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:43
 msgid "This command reads commit messages from either the _<file>_ arguments or the standard input if no _<file>_ is specified. If `--parse` is specified, the output consists of the parsed trailers coming from the input, without influencing them with any command line options or configuration variables."
-msgstr ""
+msgstr "命令從 _<檔案>_ 引數指定的檔案讀取提交訊息。未指定 _<檔案>_ 時，從標準輸入讀取。指定 `--parse` 時，只輸出從輸入中解析出的結尾資訊，命令列選項和組態變數都不會改變這些結尾資訊。"
 
 #. type: Plain text
 #: en/git-range-diff.adoc:23
@@ -54240,9 +54241,8 @@ msgstr "這個旗標將被傳遞給 'git mailinfo'（見 linkgit:git-mailinfo[1]
 
 #. type: Plain text
 #: en/git-am.adoc:70
-#, fuzzy
 msgid "This flag will be passed down to linkgit:git-mailinfo[1]."
-msgstr "傳遞 `-k` 旗標給 'git mailinfo'（請參見 linkgit:git-mailinfo[1]）。"
+msgstr "此旗標會傳給 linkgit:git-mailinfo[1]。"
 
 #. type: Plain text
 #: en/git-fast-import.adoc:1189
@@ -54607,7 +54607,7 @@ msgstr "這是一項高度實驗性的功能，資料流格式將來可能會在
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:77
 msgid "This is how the new trailer is added: a `<key>=<value>` or `<key>:<value>` argument given using `--trailer` will be appended after the existing trailers. The _<key>_ and _<value>_ parts will be trimmed to remove starting and trailing whitespace, and the resulting trimmed _<key>_ and _<value>_ will appear in the output like this:"
-msgstr ""
+msgstr "透過 `--trailer` 傳入的 `<鍵>=<值>` 或 `<鍵>:<值>` 會接在已有結尾資訊之後。Git 會移除 _<鍵>_ 和 _<值>_ 兩端的空白字元，處理後的 _<鍵>_ 和 _<值>_ 按以下格式輸出："
 
 #. type: Plain text
 #: en/git-daemon.adoc:44
@@ -54977,7 +54977,7 @@ msgstr "它會尋找索引中的 <檔案> 檔案，如果有合併項目，則�
 #. type: Plain text
 #: en/format-patch-caveats.adoc:29
 msgid "This loss of fidelity might be simple to notice if you are applying patches directly from a mailbox. However, changes originating from Git could be applied in bulk, in which case this would be much harder to notice. This could for example be a Linux distribution which uses patch files to apply changes on top of the commits from the upstream repositories. This goes to show that this behavior does not only impact email workflows."
-msgstr ""
+msgstr "直接從信箱套用修補檔時，這種內容偏差可能很容易發現。來自 Git 的改動也可能成批套用，那時就難以察覺了。例如，Linux 發行版可能透過修補檔，在上游儲存庫的提交之上疊加自己的變更。可見，此行為也會影響郵件工作流程以外的使用情境。"
 
 #. type: Plain text
 #: en/git-commit.adoc:469
@@ -55027,7 +55027,7 @@ msgstr "這意味著最好的二分提交是以下函式最大的提交："
 #. type: Plain text
 #: en/git-am.adoc:264
 msgid "This means that the contents of the commit message can inadvertently interrupt the processing (see the <<caveats,CAVEATS>> section below)."
-msgstr ""
+msgstr "這意味著提交訊息中的某些內容可能會意外中斷處理過程（見下文的<<caveats,注意事項>>一節）。"
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:69
@@ -55037,7 +55037,7 @@ msgstr "這意味著修剪後的 <鍵> 和 <值> 將用 `':'`（一個冒號後�
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:84
 msgid "This means that the trimmed _<key>_ and _<value>_ will be separated by \"`:`{nbsp}\" (one colon followed by one space)."
-msgstr ""
+msgstr "也就是說，去除兩端空白後的 _<鍵>_ 和 _<值>_ 之間以「`:`{nbsp}」分隔，即一個冒號後接一個空格。"
 
 #. type: Plain text
 #: en/git-bisect-lk2009.adoc:427
@@ -55172,7 +55172,7 @@ msgstr "此選項可用於分離命令列選項和檔案清單（當檔名可能
 #. type: Plain text
 #: en/config/trailer.adoc:123
 msgid "This option can be used to specify a shell command that will be called once to automatically add a trailer with the specified _<key-alias>_, and then called each time a `--trailer <key-alias>=<value>` argument is specified to modify the _<value>_ of the trailer that this option would produce."
-msgstr ""
+msgstr "此選項可指定一個 shell 命令。先呼叫一次該命令，自動新增一條具有指定 _<鍵的別名>_ 的結尾資訊。此後每指定一次 `--trailer <鍵的別名>=<值>` 引數，就再呼叫一次，以修改本選項所產生結尾資訊的 _<值>_。"
 
 #. type: Plain text
 #: en/git-svn.adoc:765
@@ -55197,7 +55197,7 @@ msgstr "此選項不能與 `--cached` 或 `--untracked` 一起使用。另請參
 #. type: Plain text
 #: en/git-grep.adoc:62
 msgid "This option cannot be used together with `--cached` or `--untracked`. See also `grep.fallbackToNoIndex` in <<CONFIGURATION,'CONFIGURATION'>> below."
-msgstr ""
+msgstr "此選項不能與 `--cached` 或 `--untracked` 同時使用。另見下文<<CONFIGURATION,'組態'>>一節中的 `grep.fallbackToNoIndex`。"
 
 #. type: Plain text
 #: en/git-index-pack.adoc:133
@@ -55379,12 +55379,12 @@ msgstr "該選項適用於在上游分支上開發功能的情況。在開發功
 #. type: Plain text
 #: en/config/trailer.adoc:39
 msgid "This option makes it possible to choose what action will be performed when there is already at least one trailer with the same _<key>_ in the input."
-msgstr ""
+msgstr "指定輸入中已經有至少一條具有相同 _<鍵>_ 的結尾資訊時要執行的操作。"
 
 #. type: Plain text
 #: en/config/trailer.adoc:65
 msgid "This option makes it possible to choose what action will be performed when there is not yet any trailer with the same _<key>_ in the input."
-msgstr ""
+msgstr "指定輸入中還沒有任何結尾資訊具有相同 _<鍵>_ 時要執行的操作。"
 
 #. type: Plain text
 #: en/git-bisect.adoc:397
@@ -55465,27 +55465,27 @@ msgstr ""
 #. type: Plain text
 #: en/config/trailer.adoc:98
 msgid "This option takes the same values as the `trailer.ifexists` configuration variable and it overrides what is specified by that option for trailers with the specified _<key-alias>_."
-msgstr ""
+msgstr "此選項與組態變數 `trailer.ifexists` 的可用值相同。對於具有指定 _<鍵的別名>_ 的結尾資訊，以本選項的設定為準。"
 
 #. type: Plain text
 #: en/config/trailer.adoc:103
 msgid "This option takes the same values as the `trailer.ifmissing` configuration variable and it overrides what is specified by that option for trailers with the specified _<key-alias>_."
-msgstr ""
+msgstr "此選項與組態變數 `trailer.ifmissing` 的可用值相同。對於具有指定 _<鍵的別名>_ 的結尾資訊，以本選項的設定為準。"
 
 #. type: Plain text
 #: en/config/trailer.adoc:93
 msgid "This option takes the same values as the `trailer.where` configuration variable and it overrides what is specified by that option for trailers with the specified _<key-alias>_."
-msgstr ""
+msgstr "此選項與組態變數 `trailer.where` 的可用值相同。對於具有指定 _<鍵的別名>_ 的結尾資訊，以本選項的設定為準。"
 
 #. type: Plain text
 #: en/config/trailer.adoc:20
 msgid "This option tells where a new trailer will be added."
-msgstr ""
+msgstr "指定在哪個位置加入新的結尾資訊。"
 
 #. type: Plain text
 #: en/config/trailer.adoc:6
 msgid "This option tells which characters are recognized as trailer separators. By default only `:` is recognized as a trailer separator, except that `=` is always accepted on the command line for compatibility with other git commands."
-msgstr ""
+msgstr "指定哪些字元可作為結尾資訊分隔字元。預設只辨識 `:`。為相容其他 Git 命令，命令列上始終可以使用 `=`。"
 
 #. type: Plain text
 #: en/git-fast-export.adoc:147
@@ -56657,7 +56657,7 @@ msgstr "遞迴走訪子模組。此選項僅適用於 `foreach`、`update`、`st
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:230
 msgid "Treat `---` as the end of the commit message. This is the default. Use `--no-divider` when you know your input contains just the commit message itself (and not an email or the output of linkgit:git-format-patch[1])."
-msgstr ""
+msgstr "將 `---` 視為提交訊息的結束標記。這是預設行為。如果確定輸入只有提交訊息，並非郵件或 linkgit:git-format-patch[1] 的輸出，可以使用 `--no-divider`。"
 
 #. type: Plain text
 #: en/diff-options.adoc:772
@@ -56692,7 +56692,7 @@ msgstr "將修訂引數視為 <revision-range>，即使它僅為單一提交（�
 #. type: Plain text
 #: en/git-format-patch.adoc:456
 msgid "Treat the revision argument as a _<revision-range>_, even if it is just a single commit (that would normally be treated as a _<since>_). Note that root commits included in the specified range are always formatted as creation patches, independently of this flag."
-msgstr ""
+msgstr "將修訂版引數視為 _<修訂範圍>_，即使引數只有一個通常會被視作 _<起始提交>_ 的提交也是如此。無論是否使用此旗標，指定範圍內的根提交總是輸出為新建檔案的修補檔。"
 
 #. type: Plain text
 #: en/merge-strategies.adoc:57
@@ -56971,7 +56971,7 @@ msgstr "在某些情況下，某些版本的 'diff ' 不能正確檢測到檔案
 #. type: Plain text
 #: en/git-apply.adoc:232
 msgid "Under certain circumstances, some versions of `diff` do not correctly detect a missing new-line at the end of the file. As a result, patches created by such `diff` programs do not record incomplete lines correctly. This option adds support for applying such patches by working around this bug."
-msgstr ""
+msgstr "在特定情況下，某些版本的 `diff` 無法正確辨識檔案末端缺少換行字元。因此，這些 `diff` 程式產生的修補檔不能正確記錄不完整的最後一行。此選項可以繞開該問題，使這些修補檔也能套用。"
 
 #. type: Labeled list
 #: en/git-reset.adoc:168
@@ -57376,7 +57376,7 @@ msgstr "使用 '-o master' 繼續匯入最初由舊版 cvs2git 工具完成的�
 #. type: Plain text
 #: en/git-format-patch.adoc:227
 msgid "Use '[<subject-prefix>]' instead of the standard '[PATCH]' prefix in the subject line. This can be used to name a patch series, and can be combined with the `--numbered` option."
-msgstr ""
+msgstr "在主旨列中以「[<主旨前綴>]」取代標準的「[PATCH]」前綴。這可以用來替修補檔系列命名，也可以搭配 `--numbered` 選項使用。"
 
 #. type: Plain text
 #: en/git-rev-parse.adoc:45
@@ -57641,12 +57641,12 @@ msgstr "使用 `<branch>` 明確設定符號參照 `refs/remotes/<name>/HEAD`。
 #. type: Plain text
 #: en/git-format-patch.adoc:118
 msgid "Use _<dir>_ to store the resulting files, instead of the current working directory."
-msgstr ""
+msgstr "將輸出檔案儲存在 _<目錄>_ 中，取代預設的目前工作目錄。"
 
 #. type: Plain text
 #: en/git-format-patch.adoc:291
 msgid "Use _<ident>_ in the `From:` header of each email. In case of a commit email, if the author ident of the commit is not textually identical to the provided _<ident>_, place a `From:` header in the body of the message with the original author. If no _<ident>_ is given, or if the option is not passed at all, use the ident of the current committer."
-msgstr ""
+msgstr "在每封郵件的 `From:` 郵件標頭中使用 _<身分>_。對於包含提交的郵件，如果提交的作者身分與指定的 _<身分>_ 在文字上不完全一致，郵件本文中會另加一行 `From:`，保留原作者身分。如果未提供 _<身分>_ 或沒有使用此選項，則使用目前提交者的身分。"
 
 #. type: Plain text
 #: en/git-tag.adoc:181
@@ -57676,17 +57676,17 @@ msgstr "使用 `*` 表示此選項不應列於 `-h` 引數所產生的用法中�
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:184
 msgid "Use `--no-if-exists` to clear the effect of any previous use of `--if-exists`, such that the relevant configuration variables are no longer overridden."
-msgstr ""
+msgstr "使用 `--no-if-exists` 可清除先前 `--if-exists` 的效果，使相關組態變數重新生效。"
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:198
 msgid "Use `--no-if-missing` to clear the effect of any previous use of `--if-missing`, such that the relevant configuration variables are no longer overridden."
-msgstr ""
+msgstr "使用 `--no-if-missing` 可清除先前 `--if-missing` 的效果，使相關組態變數重新生效。"
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:158
 msgid "Use `--no-trailer` to reset the list."
-msgstr ""
+msgstr "使用 `--no-trailer` 可以清空此前指定的結尾資訊清單。"
 
 #. type: Plain text
 #: en/git-config.adoc:210
@@ -57696,7 +57696,7 @@ msgstr "使用 `--no-value` 來清除 _<pattern>_。"
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:170
 msgid "Use `--no-where` to clear the effect of any previous use of `--where`, such that the relevant configuration variables are no longer overridden."
-msgstr ""
+msgstr "使用 `--no-where` 可清除先前 `--where` 的效果，使相關組態變數重新生效。"
 
 #. type: Plain text
 #: en/git-branch.adoc:97
@@ -57966,7 +57966,7 @@ msgstr "使用 <檔案> 的內容而不是分支說明來產生附函。"
 #. type: Plain text
 #: en/git-format-patch.adoc:222
 msgid "Use the contents of _<file>_ instead of the branch's description for generating the cover letter."
-msgstr ""
+msgstr "使用 _<檔案>_ 的內容代替分支描述來產生說明信。"
 
 #. type: Plain text
 #: en/git-credential.adoc:91
@@ -57981,7 +57981,7 @@ msgstr "使用 `<tool>` 指定的差異工具。有效值包括 emerge、kompare
 #. type: Plain text
 #: en/git-difftool.adoc:50
 msgid "Use the diff tool specified by _<tool>_. Valid values include emerge, kompare, meld, and vimdiff. Run `git difftool --tool-help` for the list of valid _<tool>_ settings."
-msgstr ""
+msgstr "使用 _<工具>_ 指定的差異比較工具。可用值包括 emerge、kompare、meld 和 vimdiff。執行 `git difftool --tool-help` 可檢視 _<工具>_ 的所有可用值。"
 
 #. type: Plain text
 #: en/git-archimport.adoc:85
@@ -58191,7 +58191,7 @@ msgstr "與 `--range-diff` 一起使用，透過調整建立/刪除成本的模�
 #. type: Plain text
 #: en/git-format-patch.adoc:385
 msgid "Used with `--range-diff`, tweak what notes to display in the range diff."
-msgstr ""
+msgstr "與 `--range-diff` 一起使用，調整在範圍差異中顯示哪些提交註解。"
 
 #. type: Plain text
 #: en/git-svn.adoc:585
@@ -58499,7 +58499,7 @@ msgstr "`--whitespace` 選項的有效 <行為> 有：`nowarn`、`warn`、`fix`�
 #. type: Plain text
 #: en/git-am.adoc:140
 msgid "Valid _<action>_ for the `--whitespace` option are: `nowarn`, `warn`, `fix`, `error`, and `error-all`."
-msgstr ""
+msgstr "`--whitespace` 選項的 _<動作>_ 可以是 `nowarn`、`warn`、`fix`、`error` 或 `error-all`。"
 
 #. type: Plain text
 #: en/git-config.adoc:223
@@ -58850,7 +58850,7 @@ msgstr "`-p` 選項產生的輸出與傳統的 diff 格式略有不同："
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:125
 msgid "What was covered in the previous section are the rules that are relevant for regular use. The following points are included for completeness."
-msgstr ""
+msgstr "上一節介紹的是日常使用時需要了解的規則。以下列出其餘細節。"
 
 #. type: Plain text
 #: en/git-add.adoc:313
@@ -59055,7 +59055,7 @@ msgstr ""
 #. type: Plain text
 #: en/git-apply.adoc:266
 msgid "When `git apply` is used as a \"better GNU `patch`\", the user can pass the `--unsafe-paths` option to override this safety check. This option has no effect when `--index` or `--cached` is in use."
-msgstr ""
+msgstr "用 `git apply` 替代 GNU `patch` 時，可以使用 `--unsafe-paths` 允許修補檔涉及工作範圍以外的路徑。如果使用了 `--index` 或 `--cached`，此選項無效。"
 
 #. type: Plain text
 #: en/git-apply.adoc:266
@@ -59065,7 +59065,7 @@ msgstr "當 `git apply` 被用作「更好的 GNU 修補檔」時，使用者可
 #. type: Plain text
 #: en/git-difftool.adoc:76
 msgid "When `git difftool` is invoked with this tool (either through the `-t` or `--tool` option or the `diff.tool` configuration variable) the configured command line will be invoked with the following variables available: `$LOCAL` is set to the name of the temporary file containing the contents of the diff pre-image and `$REMOTE` is set to the name of the temporary file containing the contents of the diff post-image. `$MERGED` is the name of the file which is being compared. `$BASE` is provided for compatibility with custom merge tool commands and has the same value as `$MERGED`."
-msgstr ""
+msgstr "如果透過 `-t`、`--tool` 或組態變數 `diff.tool` 要求 `git difftool` 使用此工具，執行設定的命令列時可以存取下列變數。`$LOCAL` 是暫存變更前內容的檔名，`$REMOTE` 是暫存變更後內容的檔名。`$MERGED` 是正在比較的檔名。`$BASE` 提供給自訂合併工具命令以維持相容性，其值與 `$MERGED` 相同。"
 
 #. type: Plain text
 #: en/git-fetch.adoc:101
@@ -59095,7 +59095,7 @@ msgstr "當 `git mergetool` 透過此工具（透過 `-t` 或 `--tool` 選項，
 #. type: Plain text
 #: en/git-difftool.adoc:108
 msgid "When `git-difftool` is invoked with the `-g` or `--gui` option the default diff tool will be read from the configured `diff.guitool` variable instead of `diff.tool`. This may be selected automatically using the configuration variable `difftool.guiDefault`. The `--no-gui` option can be used to override these settings. If `diff.guitool` is not set, we will fallback in the order of `merge.guitool`, `diff.tool`, `merge.tool` until a tool is found."
-msgstr ""
+msgstr "使用 `-g` 或 `--gui` 呼叫 `git-difftool` 時，會從 `diff.guitool` 讀取預設工具設定，取代 `diff.tool`。也可以透過組態變數 `difftool.guiDefault` 自動選擇是否採用此行為。`--no-gui` 可覆寫上述設定。如果沒有設定 `diff.guitool`，則依序尋找 `merge.guitool`、`diff.tool` 和 `merge.tool`，直到找到工具為止。"
 
 #. type: Plain text
 #: en/git-mergetool.adoc:90
@@ -59235,7 +59235,7 @@ msgstr "當發生修補檔失敗時，<msg> 會在退出前印出到螢幕上。
 #. type: Plain text
 #: en/git-am.adoc:212
 msgid "When a patch failure occurs, _<msg>_ will be printed to the screen before exiting. This overrides the standard message informing you to use `--continue` or `--skip` to handle the failure. This is solely for internal use between linkgit:git-rebase[1] and linkgit:git-am[1]."
-msgstr ""
+msgstr "修補檔套用失敗時，在結束前顯示 _<訊息>_，取代提示你使用 `--continue` 或 `--skip` 處理失敗的標準訊息。此選項僅供 linkgit:git-rebase[1] 與 linkgit:git-am[1] 在內部配合使用。"
 
 #. type: Plain text
 #: en/git-format-patch.adoc:495
@@ -59245,7 +59245,7 @@ msgstr "當一個修補檔是持續討論的一部分時，由 'git format-patch
 #. type: Plain text
 #: en/git-format-patch.adoc:520
 msgid "When a patch is part of an ongoing discussion, the patch generated by `git format-patch` can be tweaked to take advantage of the `git am --scissors` feature. After your response to the discussion comes a line that consists solely of \"`-- >8 --`\" (scissors and perforation), followed by the patch with unnecessary header fields removed:"
-msgstr ""
+msgstr "在已有討論中回覆修補檔時，可以調整 `git format-patch` 的輸出，利用 `git am --scissors` 的裁切功能。先寫對討論的回覆，再單獨寫一行「`-- >8 --`」作為裁切線，接著附上已移除多餘郵件標頭的修補檔："
 
 #. type: Plain text
 #: en/git-status.adoc:202
@@ -59360,7 +59360,7 @@ msgstr "當應用一個修補檔時，忽略該修補檔所做的新增內容。
 #. type: Plain text
 #: en/git-apply.adoc:167
 msgid "When applying a patch, ignore additions made by the patch. This can be used to extract the common part between two files by first running `diff` on them and applying the result with this option, which would apply the deletion part but not the addition part."
-msgstr ""
+msgstr "套用修補檔時忽略其中的新增內容。例如，要擷取兩個檔案的共同部分，可以先對它們執行 `diff`，再使用此選項套用結果。這樣只會執行修補檔中的刪除操作。"
 
 #. type: Plain text
 #: en/git-apply.adoc:198
@@ -59395,7 +59395,7 @@ msgstr ""
 #. type: Plain text
 #: en/config/trailer.adoc:117
 msgid "When both `trailer.<key-alias>.cmd` and `trailer.<key-alias>.command` are given for the same _<key-alias>_, `trailer.<key-alias>.cmd` is used and `trailer.<key-alias>.command` is ignored."
-msgstr ""
+msgstr "如果對同一 _<鍵的別名>_ 同時設定了 `trailer.<key-alias>.cmd` 和 `trailer.<key-alias>.command`，則使用 `trailer.<key-alias>.cmd` 並忽略 `trailer.<key-alias>.command`。"
 
 #. type: Plain text
 #: en/git-blame.adoc:209
@@ -59710,7 +59710,7 @@ msgstr "初次執行 `git am` 時，您需指定要處理的信箱名稱。當�
 #. type: Plain text
 #: en/git-am.adoc:268
 msgid "When initially invoking linkgit:git-am[1], you give it the names of the mailboxes to process. Upon seeing the first patch that does not apply, it aborts in the middle. You can recover from this in one of two ways:"
-msgstr ""
+msgstr "首次執行 linkgit:git-am[1] 時，需要提供要處理的信箱檔案的名稱。遇到第一個無法套用的修補檔時，命令會中途停止。可以用以下兩種方式之一繼續處理："
 
 #. type: Plain text
 #: en/config/mergetool.adoc:86
@@ -59920,7 +59920,7 @@ msgstr "讀取結尾資訊時，<鍵> 前或 <鍵> 內不能有空白，但 <鍵
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:114
 msgid "When reading trailers, there can be no whitespace before or inside the _<key>_, but any number of regular space and tab characters are allowed between the _<key>_ and the separator. There can be whitespaces before, inside or after the _<value>_. The _<value>_ may be split over multiple lines with each subsequent line starting with at least one whitespace, like the \"folding\" in RFC 822. Example:"
-msgstr ""
+msgstr "讀取結尾資訊時，_<鍵>_ 前面和內部都不能有空白，但 _<鍵>_ 與分隔字元之間可以有任意多個普通空格或定位字元。_<值>_ 的開頭、中間和末端均可包含空白。_<值>_ 也可以跨行書寫，每個續行必須以至少一個空白字元開頭，類似 RFC 822 中的「折行」。例如："
 
 #. type: Plain text
 #: en/git-config.adoc:47
@@ -60317,7 +60317,7 @@ msgstr "當輸出至終端機時，預設會以顏色區分，就像一般 `git 
 #. type: Plain text
 #: en/git-am.adoc:123
 msgid "When the patch does not apply cleanly, fall back on 3-way merge if the patch records the identity of blobs it is supposed to apply to and we have those blobs available locally. `--no-3way` can be used to override `am.threeWay` configuration variable. For more information, see `am.threeWay` in linkgit:git-config[1]."
-msgstr ""
+msgstr "如果修補檔無法直接套用，但記錄了它所針對的原始資料物件識別碼，且本機可以取得這些物件，就嘗試三方合併。可以用 `--no-3way` 覆寫組態變數 `am.threeWay`。詳情請參閱 linkgit:git-config[1] 中的 `am.threeWay`。"
 
 #. type: Plain text
 #: en/git-am.adoc:123
@@ -60347,7 +60347,7 @@ msgstr "當儲存庫為淺拓製時，印出「true」；否則印出「false」
 #. type: Plain text
 #: en/git-request-pull.adoc:47
 msgid "When the repository named by _<URL>_ has the commit at a tip of a ref that is different from the ref you have locally, you can use the `<local>:<remote>` syntax, to have its local name, a colon `:`, and its remote name."
-msgstr ""
+msgstr "如果 _<URL>_ 指定的儲存庫中有一個參照指向該提交，但參照名稱與本機不同，可以使用 `<本機名稱>:<遠端名稱>` 語法：先寫本機名稱，再寫冒號 `:`，最後寫遠端名稱。"
 
 #. type: Plain text
 #: en/git-request-pull.adoc:47
@@ -60367,7 +60367,7 @@ msgstr "當要拓製的儲存庫位於本機電腦上時，不使用硬連結，
 #. type: Plain text
 #: en/config/trailer.adoc:130
 msgid "When the specified command is first called to add a trailer with the specified _<key-alias>_, the behavior is as if a special `--trailer <key-alias>=<value>` argument was added at the beginning of linkgit:git-interpret-trailers[1], where _<value>_ is taken to be the standard output of the command with any leading and trailing whitespace trimmed off."
-msgstr ""
+msgstr "首次呼叫該命令來新增具有指定 _<鍵的別名>_ 的結尾資訊時，其效果相當於在 linkgit:git-interpret-trailers[1] 的引數清單開頭加上一個特殊的 `--trailer <鍵的別名>=<值>` 引數。此處的 _<值>_ 取自該命令的標準輸出，並移除兩端的空白字元。"
 
 #. type: Plain text
 #: en/config/splitindex.adoc:24
@@ -61047,7 +61047,7 @@ msgstr "同時，還要檢查 'info' 和 'final-commit' 檔案。如果 'final-c
 #. type: Plain text
 #: en/git-format-patch.adoc:586
 msgid "While at it, check the `info` and `final-commit` files as well. If what is in `final-commit` is not exactly what you would want to see in the commit log message, it is very likely that the receiver would end up hand editing the log message when applying your patch. Things like \"Hi, this is my first patch.\\n\" in the patch e-mail should come after the three-dash line that signals the end of the commit message."
-msgstr ""
+msgstr "同時檢查 `info` 和 `final-commit` 檔案。如果 `final-commit` 的內容與預期的提交訊息不完全相同，收件者在套用修補檔時很可能需要手動編輯提交訊息。修補檔郵件中類似「你好，這是我的第一個修補檔。\\n」的話，應放在標記提交訊息結束的三個連字號行之後。"
 
 #. type: Plain text
 #: en/git-revert.adoc:154
@@ -61187,7 +61187,7 @@ msgstr "使用 `--keep-cr` 時，請呼叫 'git mailsplit'（見 linkgit:git-mai
 #. type: Plain text
 #: en/git-am.adoc:58
 msgid "With `--keep-cr`, call linkgit:git-mailsplit[1] with the same option, to prevent it from stripping CR at the end of lines. `am.keepcr` configuration variable can be used to specify the default behaviour. `--no-keep-cr` is useful to override `am.keepcr`."
-msgstr ""
+msgstr "指定 `--keep-cr` 時，呼叫 linkgit:git-mailsplit[1] 也會傳入相同選項，以保留行尾的 CR 字元。組態變數 `am.keepcr` 可以設定預設行為，用 `--no-keep-cr` 可覆寫 `am.keepcr`。"
 
 #. type: Plain text
 #: en/merge-options.adoc:12
@@ -61302,22 +61302,22 @@ msgstr "使用 `-t <branch>` 選項時，將建立僅追蹤 `<branch>` 的參照
 #. type: Plain text
 #: en/config/trailer.adoc:46
 msgid "With `addIfDifferentNeighbor`, a new trailer will be added only if no trailer with the same (_<key>_, _<value>_) pair is above or below the line where the new trailer will be added."
-msgstr ""
+msgstr "設為 `addIfDifferentNeighbor` 時，只有預定插入位置的上一行和下一行都沒有同一對 _<鍵>_ 和 _<值>_ 時，才會加入新的結尾資訊。"
 
 #. type: Plain text
 #: en/config/trailer.adoc:49
 msgid "With `addIfDifferent`, a new trailer will be added only if no trailer with the same (_<key>_, _<value>_) pair is already in the input."
-msgstr ""
+msgstr "設為 `addIfDifferent` 時，只有輸入中沒有使用同一對 _<鍵>_ 和 _<值>_ 的結尾資訊時，才會加入新的結尾資訊。"
 
 #. type: Plain text
 #: en/config/trailer.adoc:52
 msgid "With `add`, a new trailer will be added, even if some trailers with the same (_<key>_, _<value>_) pair are already in the input."
-msgstr ""
+msgstr "設為 `add` 時，即使輸入中已有使用同一對 _<鍵>_ 和 _<值>_ 的結尾資訊，仍會加入新的結尾資訊。"
 
 #. type: Plain text
 #: en/config/trailer.adoc:70
 msgid "With `add`, a new trailer will be added."
-msgstr ""
+msgstr "設為 `add` 時，新增一筆結尾資訊。"
 
 #. type: Plain text
 #: en/git-worktree.adoc:203
@@ -61342,12 +61342,12 @@ msgstr "使用 `add` 時，請抑制反饋訊息。"
 #. type: Plain text
 #: en/config/trailer.adoc:72
 msgid "With `doNothing`, nothing will be done."
-msgstr ""
+msgstr "設為 `doNothing` 時，不作任何變更。"
 
 #. type: Plain text
 #: en/config/trailer.adoc:60
 msgid "With `doNothing`, nothing will be done; that is no new trailer will be added if there is already one with the same _<key>_ in the input."
-msgstr ""
+msgstr "設為 `doNothing` 時，如果輸入中已有一條具有相同 _<鍵>_ 的結尾資訊，就不作任何變更。"
 
 #. type: Plain text
 #: en/git-config.adoc:208
@@ -61417,7 +61417,7 @@ msgstr "使用 `repair` 時，即便連結正確，只要絕對/相對形式不�
 #. type: Plain text
 #: en/config/trailer.adoc:57
 msgid "With `replace`, an existing trailer with the same _<key>_ will be deleted and the new trailer will be added. The deleted trailer will be the closest one (with the same _<key>_) to the place where the new one will be added."
-msgstr ""
+msgstr "設為 `replace` 時，刪除一條具有相同 _<鍵>_ 的已有結尾資訊，再加入新的結尾資訊。被刪除的是所有具有相同 _<鍵>_ 的結尾資訊中離新結尾資訊插入位置最近的一條。"
 
 #. type: Plain text
 #: en/git-worktree.adoc:225
@@ -61442,7 +61442,7 @@ msgstr "使用 `-m` 或 `-M` 選項，_<old-branch>_ 將被重新命名為 _<new
 #. type: Plain text
 #: en/git-var.adoc:26
 msgid "With a single variable, the bare value is terminated by a NUL byte."
-msgstr ""
+msgstr "只查詢一個變數時，僅輸出它的值，並以一個 NUL 位元組結尾。"
 
 #. type: Plain text
 #: en/config/alias.adoc:15
@@ -61468,6 +61468,8 @@ msgstr ""
 #: en/git-var.adoc:29
 msgid "With multiple variables or with `-l`, the variable name and value are separated by a newline, and each entry is terminated by a NUL byte (`VARIABLE\\nvalue\\0`), in the same way as `git config list -z`."
 msgstr ""
+"查詢多個變數或使用 `-l` 時，變數名稱和值之間用換行字元分隔，每個項目以一個 NUL 位元組結尾（`VARIABLE\\n"
+"value\\0`），與 `git config list -z` 的格式相同。"
 
 #. type: Plain text
 #: en/git-remote.adoc:48
@@ -61687,7 +61689,7 @@ msgstr "工作原理與 --signature 相同，只是簽名是從檔案中讀取�
 #. type: Plain text
 #: en/git-format-patch.adoc:417
 msgid "Works just like `--signature` except the signature is read from a file."
-msgstr ""
+msgstr "用法與 `--signature` 相同，但簽名內容取自檔案。"
 
 #. type: Plain text
 #: en/config/format.adoc:59
@@ -61961,7 +61963,7 @@ msgstr "您可以透過設定組態變數 `difftool.<工具>.path` 來明確提�
 #. type: Plain text
 #: en/git-difftool.adoc:61
 msgid "You can explicitly provide a full path to the tool by setting the configuration variable `difftool.<tool>.path`. For example, you can configure the absolute path to kdiff3 by setting `difftool.kdiff3.path`. Otherwise, `git difftool` assumes the tool is available in PATH."
-msgstr ""
+msgstr "可以透過組態變數 `difftool.<tool>.path` 指定工具的完整路徑。例如，可用 `difftool.kdiff3.path` 設定 kdiff3 的絕對路徑。否則，`git difftool` 假定可以透過 PATH 找到該工具。"
 
 #. type: Plain text
 #: en/git-mergetool.adoc:44
@@ -62152,7 +62154,7 @@ msgstr "您可以使用一個在兩者中都存在的標籤："
 #. type: Plain text
 #: en/git-apply.adoc:214
 msgid "You can use different _<action>_ values to control this behavior:"
-msgstr ""
+msgstr "可透過不同的 _<動作>_ 值控制這一行為："
 
 #. type: Plain text
 #: en/git-apply.adoc:214
@@ -62202,7 +62204,7 @@ msgstr "您可以使用提交的數量："
 #. type: Plain text
 #: en/git-diff.adoc:191
 msgid "You can usually put a filename or directory at the end to restrict the diff to that file/directory. You don't always need to put a `--`, but it makes it unambiguous."
-msgstr ""
+msgstr "通常可以在命令末端加上檔名或目錄，把差異比較限制在該檔案或目錄內。`--` 有時可省略，但使用它可以避免歧義。"
 
 #. type: Plain text
 #: en/git-bisect-lk2009.adoc:904
@@ -63107,6 +63109,19 @@ msgid ""
 "\tcommitListFormat = shortlog\n"
 "\tcoverFromDescription = auto\n"
 msgstr ""
+"[format]\n"
+"\theaders = \"Organization: git-foo\\n\"\n"
+"\tsubjectPrefix = CHANGE\n"
+"\tsuffix = .txt\n"
+"\tnumbered = auto\n"
+"\tto = <email>\n"
+"\tcc = <email>\n"
+"\tattach [ = mime-boundary-string ]\n"
+"\tsignOff = true\n"
+"\toutputDirectory = <directory>\n"
+"\tcoverLetter = auto\n"
+"\tcommitListFormat = shortlog\n"
+"\tcoverFromDescription = auto\n"
 
 #. type: delimited block -
 #: en/git-format-patch.adoc:456
@@ -63563,7 +63578,7 @@ msgstr "輸出時以 \\0 行結束，檔名不加引號。如需詳細資訊，�
 #: en/git-request-pull.adoc:36
 #, no-wrap
 msgid "_<URL>_"
-msgstr ""
+msgstr "_<URL>_"
 
 #. type: Plain text
 #: en/urls-remotes.adoc:76
@@ -63610,7 +63625,7 @@ msgstr "_<目錄>_"
 #: en/git-request-pull.adoc:39
 #, no-wrap
 msgid "_<end>_"
-msgstr ""
+msgstr "_<結束位置>_"
 
 #. type: Labeled list
 #: en/git-push.adoc:520
@@ -63699,7 +63714,7 @@ msgstr "_<mW>_"
 #. type: Plain text
 #: en/git-format-patch.adoc:204
 msgid "_<mode>_ can have the following values:"
-msgstr ""
+msgstr "_<模式>_ 可以取以下值："
 
 #. type: Labeled list
 #: en/git-branch.adoc:387 en/git-switch.adoc:37 en/git-checkout.adoc:348
@@ -63815,9 +63830,9 @@ msgstr "<start-point>"
 
 #. type: Labeled list
 #: en/git-request-pull.adoc:32
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "_<start>_"
-msgstr "--source=<tree-ish>"
+msgstr "_<起始位置>_"
 
 #. type: Plain text
 #: en/blame-options.adoc:20
@@ -63953,13 +63968,13 @@ msgstr "`$toplevel`"
 #: en/git-grep.adoc:292
 #, no-wrap
 msgid "`( ... )`"
-msgstr ""
+msgstr "`( ... )`"
 
 #. type: Labeled list
 #: en/git-am.adoc:33
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`(<mbox>|<Maildir>)...`"
-msgstr "(<mbox>|<Maildir>)..."
+msgstr "`(<mbox>|<Maildir>)...`"
 
 #. type: Labeled list
 #: en/git-push.adoc:526 en/git-fetch.adoc:231 en/git-push.adoc:525
@@ -64049,15 +64064,15 @@ msgstr "`--access-hook=<路徑>`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:311
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--add-header=<header>`"
-msgstr "--after=datestring"
+msgstr "`--add-header=<郵件標頭>`"
 
 #. type: Labeled list
 #: en/git-grep.adoc:232
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--after-context <num>`"
-msgstr "diff.interHunkContext"
+msgstr "`--after-context <數量>`"
 
 #. type: Labeled list
 #: en/rev-list-options.adoc:28
@@ -64187,9 +64202,9 @@ msgstr "`--atomic`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:149
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--attach[=<boundary>]`"
-msgstr "`--boundary`"
+msgstr "`--attach[=<邊界>]`"
 
 #. type: Labeled list
 #: en/rev-list-options.adoc:897 en/rev-list-options.adoc:893
@@ -64253,9 +64268,9 @@ msgstr "`--base-path=<路徑>`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:442
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--base[=<commit>]`"
-msgstr "--no-commit"
+msgstr "`--base[=<提交>]`"
 
 #. type: Labeled list
 #: en/git-diff.adoc:136 en/git-diff.adoc:133
@@ -64288,9 +64303,9 @@ msgstr ""
 
 #. type: Labeled list
 #: en/git-grep.adoc:237
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--before-context <num>`"
-msgstr "diff.interHunkContext"
+msgstr "`--before-context <數量>`"
 
 #. type: Labeled list
 #: en/rev-list-options.adoc:38
@@ -64379,9 +64394,9 @@ msgstr "`--broken[=<標記>]`"
 
 #. type: Labeled list
 #: en/git-apply.adoc:103
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--build-fake-ancestor=<file>`"
-msgstr "--ignore-removal"
+msgstr "`--build-fake-ancestor=<檔案>`"
 
 #. type: Labeled list
 #: en/git-clone.adoc:374
@@ -64427,9 +64442,9 @@ msgstr ""
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:277
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--cc=<email>`"
-msgstr "`--email`"
+msgstr "`--cc=<電子郵件地址>`"
 
 #. type: Labeled list
 #: en/diff-options.adoc:49
@@ -64560,9 +64575,9 @@ msgstr "`--commit-header`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:325
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--commit-list-format=<format-spec>`"
-msgstr "--object-format=<格式>"
+msgstr "`--commit-list-format=<格式規格>`"
 
 #. type: Labeled list
 #: en/git-notes.adoc:235 en/merge-options.adoc:1 en/git-notes.adoc:231
@@ -64661,9 +64676,9 @@ msgstr "--ignore-removal"
 
 #. type: Labeled list
 #: en/git-grep.adoc:227
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--context <num>`"
-msgstr "行號"
+msgstr "`--context <數量>`"
 
 #. type: Labeled list
 #: en/git-merge.adoc:123 en/git-am.adoc:195 en/git-merge.adoc:122
@@ -64692,9 +64707,9 @@ msgstr "`--count`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:199
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--cover-from-description=<mode>`"
-msgstr "--edit-description"
+msgstr "`--cover-from-description=<模式>`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:319
@@ -64716,9 +64731,9 @@ msgstr "`--create-reflog`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:370 en/git-range-diff.adoc:69
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--creation-factor=<percent>`"
-msgstr "--author-date-order"
+msgstr "`--creation-factor=<百分比>`"
 
 #. type: Labeled list
 #: en/diff-options.adoc:288
@@ -64881,9 +64896,9 @@ msgstr "`--depth=<深度>`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:219
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--description-file=<file>`"
-msgstr "--ignore-removal"
+msgstr "`--description-file=<檔案>`"
 
 #. type: Labeled list
 #: en/git-switch.adoc:85 en/git-daemon.adoc:156 en/git-worktree.adoc:205
@@ -64918,15 +64933,15 @@ msgstr "`--dir-diff`"
 
 #. type: Labeled list
 #: en/git-am.adoc:131
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--directory=<dir>`"
-msgstr "--directory"
+msgstr "`--directory=<目錄>`"
 
 #. type: Labeled list
 #: en/git-apply.adoc:249
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--directory=<root>`"
-msgstr "--directory"
+msgstr "`--directory=<根目錄>`"
 
 #. type: Labeled list
 #: en/diff-options.adoc:291
@@ -65115,15 +65130,15 @@ msgstr "`--exclude=<萬用字元模式>`"
 
 #. type: Labeled list
 #: en/git-apply.adoc:175
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--exclude=<path-pattern>`"
-msgstr "<檔案路徑>..."
+msgstr "`--exclude=<路徑模式>`"
 
 #. type: Labeled list
 #: en/git-am.adoc:132
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--exclude=<path>`"
-msgstr "<檔案路徑>..."
+msgstr "`--exclude=<路徑>`"
 
 #. type: Labeled list
 #: en/git-push.adoc:224
@@ -65181,9 +65196,9 @@ msgstr "`--ext-diff`"
 
 #. type: Labeled list
 #: en/git-difftool.adoc:91
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--extcmd=<command>`"
-msgstr "--batch-command"
+msgstr "`--extcmd=<命令>`"
 
 #. type: Labeled list
 #: en/rev-list-options.adoc:92 en/git-grep.adoc:137
@@ -65212,9 +65227,9 @@ msgstr "`--file=<檔案>`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:234
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--filename-max-length=<n>`"
-msgstr "find-renames[=<n>]"
+msgstr "`--filename-max-length=<n>`"
 
 #. type: Labeled list
 #: en/git-grep.adoc:165
@@ -65442,9 +65457,9 @@ msgstr "`--progress`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:284
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--from=<ident>`"
-msgstr "--ignore-removal"
+msgstr "`--from=<身分>`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:283
@@ -65609,15 +65624,15 @@ msgstr "--no-identity"
 
 #. type: Labeled list
 #: en/git-interpret-trailers.adoc:171
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--if-exists=<action>`"
-msgstr "--message"
+msgstr "`--if-exists=<動作>`"
 
 #. type: Labeled list
 #: en/git-interpret-trailers.adoc:185
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--if-missing=<action>`"
-msgstr "--message"
+msgstr "`--if-missing=<動作>`"
 
 #. type: Labeled list
 #: en/diff-options.adoc:786
@@ -65786,9 +65801,9 @@ msgstr "--no-message-id"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:183
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--in-reply-to=<message-id>`"
-msgstr "--no-message-id"
+msgstr "`--in-reply-to=<郵件識別碼>`"
 
 #. type: Labeled list
 #: en/git-apply.adoc:226
@@ -65816,15 +65831,15 @@ msgstr "`--include-untracked`"
 
 #. type: Labeled list
 #: en/git-apply.adoc:180
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--include=<path-pattern>`"
-msgstr "--include"
+msgstr "`--include=<路徑模式>`"
 
 #. type: Labeled list
 #: en/git-am.adoc:133
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--include=<path>`"
-msgstr "`--include`"
+msgstr "`--include=<路徑>`"
 
 #. type: Labeled list
 #: en/git-commit.adoc:305
@@ -65898,9 +65913,9 @@ msgstr "`--initial-branch=<分支名稱>`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:158
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--inline[=<boundary>]`"
-msgstr "`--boundary`"
+msgstr "`--inline[=<邊界>]`"
 
 #. type: Labeled list
 #: en/git-add.adoc:158 en/git-apply.adoc:79
@@ -65930,7 +65945,7 @@ msgstr "`--interactive`"
 #: en/git-format-patch.adoc:344
 #, no-wrap
 msgid "`--interdiff=<previous>`"
-msgstr ""
+msgstr "`--interdiff=<上一版>`"
 
 #. type: Labeled list
 #: en/git-daemon.adoc:68
@@ -66145,9 +66160,9 @@ msgstr "`--max-connections=<n>`"
 
 #. type: Labeled list
 #: en/git-grep.adoc:251
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--max-count <num>`"
-msgstr "--max-connections=<n>"
+msgstr "`--max-count <數量>`"
 
 #. type: Labeled list
 #: en/rev-list-options.adoc:21
@@ -66163,9 +66178,9 @@ msgstr "`--max-count=<數字>`"
 
 #. type: Labeled list
 #: en/git-grep.adoc:98
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--max-depth <depth>`"
-msgstr "--depth=<深度>"
+msgstr "`--max-depth <深度>`"
 
 #. type: Plain text
 #: en/diff-options.adoc:905
@@ -67373,7 +67388,7 @@ msgstr "`--only`"
 #: en/git-grep.adoc:175
 #, no-wrap
 msgid "`--open-files-in-pager[=<pager>]`"
-msgstr ""
+msgstr "`--open-files-in-pager[=<分頁程式>]`"
 
 #. type: Labeled list
 #: en/git-grep.adoc:290
@@ -67414,9 +67429,9 @@ msgstr "`--outlook-id-fix`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:115
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--output-directory=<dir>`"
-msgstr "--no-empty-directory"
+msgstr "`--output-directory=<目錄>`"
 
 #. type: Labeled list
 #: en/diff-options.adoc:143
@@ -67676,21 +67691,21 @@ msgstr "`--quit`"
 
 #. type: Labeled list
 #: en/git-am.adoc:68
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--quoted-cr=<action>`"
-msgstr "--quoted-cr=<action>"
+msgstr "`--quoted-cr=<動作>`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:381
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--range-diff-notes=<ref>`"
-msgstr "--show-signature"
+msgstr "`--range-diff-notes=<參照>`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:353
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--range-diff=<previous>`"
-msgstr "`--refresh`"
+msgstr "`--range-diff=<上一版>`"
 
 #. type: Labeled list
 #: en/git-verify-commit.adoc:20 en/git-verify-tag.adoc:20
@@ -67971,9 +67986,9 @@ msgstr "`--rerere-autoupdate`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:258
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--reroll-count=<n>`"
-msgstr "--reroll-count=<n>"
+msgstr "`--reroll-count=<n>`"
 
 #. type: Labeled list
 #: en/git-commit.adoc:138
@@ -67995,9 +68010,9 @@ msgstr "`--resolved`"
 
 #. type: Labeled list
 #: en/git-am.adoc:205
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--resolvemsg=<msg>`"
-msgstr "--message"
+msgstr "`--resolvemsg=<訊息>`"
 
 #. type: Labeled list
 #: en/git-am.adoc:222
@@ -68050,9 +68065,9 @@ msgstr "`--rewrite`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:241
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--rfc[=<rfc>]`"
-msgstr "`--refresh`"
+msgstr "`--rfc[=<RFC標記>]`"
 
 #. type: Labeled list
 #: en/rev-list-options.adoc:302 en/git-range-diff.adoc:81
@@ -68275,15 +68290,15 @@ msgstr "`--sign`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:415
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--signature-file=<file>`"
-msgstr "--ignore-removal"
+msgstr "`--signature-file=<檔案>`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:408
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--signature=<signature>`"
-msgstr "--shallow-since=<日期>"
+msgstr "`--signature=<簽名>`"
 
 #. type: Labeled list
 #: en/git-fast-import.adoc:81
@@ -68538,9 +68553,9 @@ msgstr "`--start-after=<標記>`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:127
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--start-number <n>`"
-msgstr "--start-number <n>"
+msgstr "`--start-number <n>`"
 
 #. type: Labeled list
 #: en/git-verify-pack.adoc:28
@@ -68622,9 +68637,9 @@ msgstr "除了 `-C`/`--reuse-message` 之外，預設使用 `--stripspace`。不
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:223
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--subject-prefix=<subject-prefix>`"
-msgstr "`--default-prefix`"
+msgstr "`--subject-prefix=<主旨前綴>`"
 
 #. type: Labeled list
 #: en/git-send-email.adoc:132
@@ -68646,9 +68661,9 @@ msgstr "`--submodule[=<格式>]`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:418
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--suffix=.<sfx>`"
-msgstr "`--default-prefix`"
+msgstr "`--suffix=.<後綴>`"
 
 #. type: Labeled list
 #: en/git-submodule.adoc:340
@@ -68745,9 +68760,9 @@ msgstr "`--thin`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:163
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--thread[=<style>]`"
-msgstr "merge.conflictStyle"
+msgstr "`--thread[=<樣式>]`"
 
 #. type: Labeled list
 #: en/git-send-email.adoc:465
@@ -68757,9 +68772,9 @@ msgstr "`--thread`"
 
 #. type: Labeled list
 #: en/git-grep.adoc:258
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--threads <num>`"
-msgstr "--thread"
+msgstr "`--threads <數量>`"
 
 #. type: Labeled list
 #: en/git-daemon.adoc:105
@@ -68799,9 +68814,9 @@ msgstr ""
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:271
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--to=<email>`"
-msgstr "`--email`"
+msgstr "`--to=<電子郵件地址>`"
 
 #. type: Labeled list
 #: en/git-mergetool.adoc:67 en/git-difftool.adoc:77
@@ -68857,9 +68872,9 @@ msgstr "`--trailer <關鍵字>[(=|:)<值>]`"
 
 #. type: Labeled list
 #: en/git-interpret-trailers.adoc:151
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--trailer=<key>[(=|:)<value>]`"
-msgstr "merge.conflictStyle"
+msgstr "`--trailer=<鍵>[(=|:)<值>]`"
 
 #. type: Labeled list
 #: en/git-send-email.adoc:158
@@ -69087,15 +69102,15 @@ msgstr "`--walk-reflogs`"
 
 #. type: Labeled list
 #: en/git-interpret-trailers.adoc:159
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--where=<placement>`"
-msgstr "--timestamp"
+msgstr "`--where=<位置>`"
 
 #. type: Labeled list
 #: en/git-apply.adoc:199 en/git-am.adoc:128
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`--whitespace=<action>`"
-msgstr "--whitespace"
+msgstr "`--whitespace=<動作>`"
 
 #. type: Labeled list
 #: en/diff-options.adoc:469
@@ -69196,15 +69211,15 @@ msgstr "`-6`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:111
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`-<n>`"
-msgstr "--depth=<n>"
+msgstr "`-<n>`"
 
 #. type: Labeled list
 #: en/git-grep.adoc:225
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`-<num>`"
-msgstr "行號"
+msgstr "`-<數量>`"
 
 #. type: Labeled list
 #: en/rev-list-options.adoc:16
@@ -69214,9 +69229,9 @@ msgstr "-<數>"
 
 #. type: Labeled list
 #: en/git-grep.adoc:231
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`-A <num>`"
-msgstr "行號"
+msgstr "`-A <數量>`"
 
 #. type: Labeled list
 #: en/git-add.adoc:133
@@ -69232,9 +69247,9 @@ msgstr "-B <新分支>"
 
 #. type: Labeled list
 #: en/git-grep.adoc:236
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`-B <num>`"
-msgstr "行號"
+msgstr "`-B <數量>`"
 
 #. type: Labeled list
 #: en/diff-options.adoc:548
@@ -69256,9 +69271,9 @@ msgstr "-C <新分支>"
 
 #. type: Labeled list
 #: en/git-grep.adoc:226
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`-C <num>`"
-msgstr "行號"
+msgstr "`-C <數量>`"
 
 #. type: Labeled list
 #: en/git-notes.adoc:160
@@ -69268,9 +69283,9 @@ msgstr "-C <物件>"
 
 #. type: Labeled list
 #: en/git-apply.adoc:138 en/git-am.adoc:129
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`-C<n>`"
-msgstr "--depth=<n>"
+msgstr "`-C<n>`"
 
 #. type: Labeled list
 #: en/diff-options.adoc:591
@@ -69410,7 +69425,7 @@ msgstr "-O<順序控制檔案>"
 #: en/git-grep.adoc:174
 #, no-wrap
 msgid "`-O[<pager>]`"
-msgstr ""
+msgstr "`-O[<分頁程式>]`"
 
 #. type: Labeled list
 #: en/rev-list-options.adoc:101 en/git-grep.adoc:143 en/fetch-options.adoc:204
@@ -69566,9 +69581,9 @@ msgstr "`-e`"
 
 #. type: Labeled list
 #: en/git-grep.adoc:263
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`-f <file>`"
-msgstr "`files`"
+msgstr "`-f <檔案>`"
 
 #. type: Labeled list
 #: en/git-imap-send.adoc:43
@@ -69650,9 +69665,9 @@ msgstr "`-m <訊息>`"
 
 #. type: Labeled list
 #: en/git-grep.adoc:250
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`-m <num>`"
-msgstr "行號"
+msgstr "`-m <數量>`"
 
 #. type: Labeled list
 #: en/git-branch.adoc:134 en/git-restore.adoc:85 en/git-switch.adoc:124
@@ -69693,9 +69708,9 @@ msgstr "`-n`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:114
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`-o <dir>`"
-msgstr "`option`"
+msgstr "`-o <目錄>`"
 
 #. type: Labeled list
 #: en/git-push.adoc:211 en/fetch-options.adoc:354
@@ -69717,9 +69732,9 @@ msgstr "`-o`"
 
 #. type: Labeled list
 #: en/git-apply.adoc:132 en/git-am.adoc:130
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`-p<n>`"
-msgstr "--depth=<n>"
+msgstr "`-p<n>`"
 
 #. type: Labeled list
 #: en/git-commit.adoc:73 en/git-stash.adoc:212 en/git-restore.adoc:46
@@ -69828,9 +69843,9 @@ msgstr "`-u`"
 
 #. type: Labeled list
 #: en/git-format-patch.adoc:257
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`-v <n>`"
-msgstr "--depth=<n>"
+msgstr "`-v <n>`"
 
 #. type: Labeled list
 #: en/git-push.adoc:395 en/git-notes.adoc:253 en/git-branch.adoc:244
@@ -69865,9 +69880,9 @@ msgstr "`-w`"
 
 #. type: Labeled list
 #: en/git-difftool.adoc:90
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`-x <command>`"
-msgstr "-C <commit>"
+msgstr "`-x <命令>`"
 
 #. type: Labeled list
 #: en/git-mergetool.adoc:70 en/git-difftool.adoc:28
@@ -70034,9 +70049,9 @@ msgstr "`<opt-spec>`"
 
 #. type: Labeled list
 #: en/git-apply.adoc:38
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`<patch>...`"
-msgstr "<檔案路徑>..."
+msgstr "`<修補檔>...`"
 
 #. type: Labeled list
 #: en/git-submodule.adoc:466 en/git-diff.adoc:155
@@ -70120,9 +70135,9 @@ msgstr "`<傳輸方式>::<位址>`"
 
 #. type: Labeled list
 #: en/git-grep.adoc:308
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`<tree>...`"
-msgstr "<檔案路徑>..."
+msgstr "`<樹>...`"
 
 #. type: Plain text
 #: en/mergetools/vimdiff.adoc:199
@@ -72328,15 +72343,15 @@ msgstr "`diffmerge`"
 
 #. type: Labeled list
 #: en/config/difftool.adoc:18
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`difftool.<tool>.cmd`"
-msgstr "merge.tool"
+msgstr "`difftool.<tool>.cmd`"
 
 #. type: Labeled list
 #: en/config/difftool.adoc:28
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`difftool.<tool>.path`"
-msgstr "merge.tool"
+msgstr "`difftool.<tool>.path`"
 
 #. type: Labeled list
 #: en/config/difftool.adoc:40
@@ -73025,15 +73040,13 @@ msgstr "`git daemon` 將把 `REMOTE_ADDR` 設為連線到它的用戶端的 IP �
 
 #. type: Plain text
 #: en/git-diff.adoc:200
-#, fuzzy
 msgid "`git diff -- ./dir`"
-msgstr "\tgit diff-index --cached HEAD\n"
+msgstr "`git diff -- ./dir`"
 
 #. type: Plain text
 #: en/git-diff.adoc:197
-#, fuzzy
 msgid "`git diff -- file.txt`"
-msgstr "\tgit diff-index --cached HEAD\n"
+msgstr "`git diff -- file.txt`"
 
 #. type: Labeled list
 #: en/config/diff.adoc:120
@@ -73044,7 +73057,7 @@ msgstr "`git diff --cached`"
 #. type: Plain text
 #: en/git-diff.adoc:206
 msgid "`git diff --merge-base main topic`"
-msgstr ""
+msgstr "`git diff --merge-base main topic`"
 
 #. type: Labeled list
 #: en/config/diff.adoc:124
@@ -73054,15 +73067,13 @@ msgstr "`git diff --no-index <a> <b>`"
 
 #. type: Plain text
 #: en/git-diff.adoc:178
-#, fuzzy
 msgid "`git diff --staged` or `git diff --cached`"
-msgstr "\tgit diff-index --cached HEAD\n"
+msgstr "`git diff --staged` 或 `git diff --cached`"
 
 #. type: Plain text
 #: en/git-diff.adoc:184
-#, fuzzy
 msgid "`git diff AUTO_MERGE`"
-msgstr "`AUTO_MERGE`"
+msgstr "`git diff AUTO_MERGE`"
 
 #. type: Labeled list
 #: en/config/diff.adoc:122
@@ -73132,21 +73143,18 @@ msgstr "'git diff' [<選項>] [--merge-base] <提交> [--] [<路徑>...]"
 
 #. type: Plain text
 #: en/git-diff.adoc:212
-#, fuzzy
 msgid "`git diff ff11cc HEAD`"
-msgstr "`git push origin HEAD`"
+msgstr "`git diff ff11cc HEAD`"
 
 #. type: Plain text
 #: en/git-diff.adoc:194
-#, fuzzy
 msgid "`git diff main -- file.txt`"
-msgstr "$ git checkout -- hello.c\n"
+msgstr "`git diff main -- file.txt`"
 
 #. type: Plain text
 #: en/git-diff.adoc:209
-#, fuzzy
 msgid "`git diff main topic`"
-msgstr "\tgit diff-index --cached HEAD\n"
+msgstr "`git diff main topic`"
 
 #. type: Labeled list
 #: en/config/diff.adoc:116
@@ -73157,42 +73165,42 @@ msgstr "`git diff`"
 #. type: Plain text
 #: en/git-diff.adoc:230
 msgid "`git diff` <<ignore_all_space,`--ignore-all-space`>>"
-msgstr ""
+msgstr "`git diff` <<ignore_all_space,`--ignore-all-space`>>"
 
 #. type: Plain text
 #: en/git-diff.adoc:221
 msgid "`git diff` <<name_only,`--name-only`>>"
-msgstr ""
+msgstr "`git diff` <<name_only,`--name-only`>>"
 
 #. type: Plain text
 #: en/git-diff.adoc:224
 msgid "`git diff` <<name_status,`--name-status`>>"
-msgstr ""
+msgstr "`git diff` <<name_status,`--name-status`>>"
 
 #. type: Plain text
 #: en/git-diff.adoc:218
 msgid "`git diff` <<stat,`--stat`>>"
-msgstr ""
+msgstr "`git diff` <<stat,`--stat`>>"
 
 #. type: Plain text
 #: en/git-diff.adoc:233
 msgid "`git diff` <<word_diff,`--word-diff`>>"
-msgstr ""
+msgstr "`git diff` <<word_diff,`--word-diff`>>"
 
 #. type: Plain text
 #: en/git-difftool.adoc:124
 msgid "`git difftool` falls back to `git mergetool` config variables when the difftool equivalents have not been defined."
-msgstr ""
+msgstr "如果未定義 difftool 對應的組態變數，`git difftool` 會使用 `git mergetool` 的組態變數。"
 
 #. type: Plain text
 #: en/git-difftool.adoc:19
 msgid "`git difftool` is a Git command that allows you to compare and edit files between revisions using common diff tools. `git difftool` is a frontend to `git diff` and accepts the same options and arguments. See linkgit:git-diff[1]."
-msgstr ""
+msgstr "使用 `git difftool` 可以透過常見的差異比較工具來比較和編輯不同修訂版的檔案。`git difftool` 是 `git diff` 的前端，接受相同的選項和引數。參見 linkgit:git-diff[1]。"
 
 #. type: Plain text
 #: en/git-difftool.adoc:86
 msgid "`git difftool`'s default behavior is to create symlinks to the working tree when run in `--dir-diff` mode and the right-hand side of the comparison yields the same content as the file in the working tree."
-msgstr ""
+msgstr "`git difftool` 在 `--dir-diff` 模式下執行時，如果比較右側的檔案內容與工作樹中的檔案相同，預設會建立指向工作樹檔案的符號連結。"
 
 #. type: Labeled list
 #: en/git-remote-fd.adoc:38
@@ -73731,7 +73739,7 @@ msgstr "`git-diff-tree`、`git-diff-files` 和 `git-diff --raw` 可以使用 `-c
 #. type: Plain text
 #: en/git-difftool.adoc:117
 msgid "`git-difftool` will forward the exit code of the invoked tool when `--trust-exit-code` is used."
-msgstr ""
+msgstr "使用 `--trust-exit-code` 時，`git-difftool` 會將所呼叫工具的結束碼原樣傳回。"
 
 #. type: Plain text
 #: en/urls.adoc:20
@@ -76329,63 +76337,63 @@ msgstr "`traditional`"
 
 #. type: Labeled list
 #: en/config/trailer.adoc:118
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`trailer.<key-alias>.cmd`"
-msgstr "trailer.where"
+msgstr "`trailer.<key-alias>.cmd`"
 
 #. type: Labeled list
 #: en/config/trailer.adoc:104
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`trailer.<key-alias>.command`"
-msgstr "trailer.ifmissing"
+msgstr "`trailer.<key-alias>.command`"
 
 #. type: Labeled list
 #: en/config/trailer.adoc:94
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`trailer.<key-alias>.ifexists`"
-msgstr "trailer.ifexists"
+msgstr "`trailer.<key-alias>.ifexists`"
 
 #. type: Labeled list
 #: en/config/trailer.adoc:99
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`trailer.<key-alias>.ifmissing`"
-msgstr "trailer.ifmissing"
+msgstr "`trailer.<key-alias>.ifmissing`"
 
 #. type: Labeled list
 #: en/config/trailer.adoc:73
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`trailer.<key-alias>.key`"
-msgstr "trailer.where"
+msgstr "`trailer.<key-alias>.key`"
 
 #. type: Labeled list
 #: en/config/trailer.adoc:89
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`trailer.<key-alias>.where`"
-msgstr "trailer.where"
+msgstr "`trailer.<key-alias>.where`"
 
 #. type: Labeled list
 #: en/config/trailer.adoc:35
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`trailer.ifexists`"
-msgstr "trailer.ifexists"
+msgstr "`trailer.ifexists`"
 
 #. type: Labeled list
 #: en/config/trailer.adoc:61
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`trailer.ifmissing`"
-msgstr "trailer.ifmissing"
+msgstr "`trailer.ifmissing`"
 
 #. type: Labeled list
 #: en/config/trailer.adoc:1
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`trailer.separators`"
-msgstr "trailer.separators"
+msgstr "`trailer.separators`"
 
 #. type: Labeled list
 #: en/config/trailer.adoc:18
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "`trailer.where`"
-msgstr "trailer.where"
+msgstr "`trailer.where`"
 
 #. type: Plain text
 #: en/git-shortlog.adoc:67
@@ -76740,12 +76748,12 @@ msgstr "以 \"diff - \" 開頭的一行，或"
 #. type: Plain text
 #: en/format-patch-end-of-commit-message.adoc:6
 msgid "a line that begins with `Index: `"
-msgstr ""
+msgstr "以 `Index: ` 開頭的行"
 
 #. type: Plain text
 #: en/format-patch-end-of-commit-message.adoc:5
 msgid "a line that begins with `diff -`, or"
-msgstr ""
+msgstr "以 `diff -` 開頭的行，或"
 
 #. type: Plain text
 #: en/diff-format.adoc:162
@@ -77521,7 +77529,7 @@ msgstr "「1」與「2」都是 A 與 B 的合併基底。兩者皆為最佳合�
 #. type: Plain text
 #: en/git-format-patch.adoc:218
 msgid "both the cover letter subject and body will be populated with placeholder text."
-msgstr ""
+msgstr "說明信的主旨和本文都使用預留文字。"
 
 #. type: Labeled list
 #: en/git-gui.adoc:36
@@ -79913,6 +79921,16 @@ msgid ""
 "\t [(<mbox> | <Maildir>)...]\n"
 "git am (--continue | --skip | --abort | --quit | --retry | --show-current-patch[=(diff|raw)] | --allow-empty)\n"
 msgstr ""
+"git am [--signoff] [--keep] [--[no-]keep-cr] [--[no-]utf8] [--[no-]verify]\n"
+"\t [--[no-]3way] [--interactive] [--committer-date-is-author-date]\n"
+"\t [--ignore-date] [--ignore-space-change | --ignore-whitespace]\n"
+"\t [--whitespace=<動作>] [-C<n>] [-p<n>] [--directory=<目錄>]\n"
+"\t [--exclude=<路徑>] [--include=<路徑>] [--reject] [-q | --quiet]\n"
+"\t [--[no-]scissors] [-S[<金鑰ID>]] [--patch-format=<格式>]\n"
+"\t [--quoted-cr=<動作>]\n"
+"\t [--empty=(stop|drop|keep)]\n"
+"\t [(<mbox> | <Maildir>)...]\n"
+"git am (--continue | --skip | --abort | --quit | --retry | --show-current-patch[=(diff|raw)] | --allow-empty)\n"
 
 #. type: synopsis
 #: en/git-apply.adoc:21
@@ -79928,6 +79946,15 @@ msgid ""
 "\t  [--exclude=<path>] [--include=<path>] [--directory=<root>]\n"
 "\t  [--verbose | --quiet] [--unsafe-paths] [--allow-empty] [<patch>...]\n"
 msgstr ""
+"git apply [--stat] [--numstat] [--summary] [--check]\n"
+"\t  [--index | --intent-to-add] [--3way] [--ours | --theirs | --union]\n"
+"\t  [--apply] [--no-add] [--build-fake-ancestor=<檔案>] [-R | --reverse]\n"
+"\t  [--allow-binary-replacement | --binary] [--reject] [-z]\n"
+"\t  [-p<n>] [-C<n>] [--inaccurate-eof] [--recount] [--cached]\n"
+"\t  [--ignore-space-change | --ignore-whitespace]\n"
+"\t  [--whitespace=(nowarn|warn|fix|error|error-all)]\n"
+"\t  [--exclude=<路徑>] [--include=<路徑>] [--directory=<根目錄>]\n"
+"\t  [--verbose | --quiet] [--unsafe-paths] [--allow-empty] [<修補檔>...]\n"
 
 #. type: delimited block -
 #: en/git-bisect.adoc:154
@@ -80253,9 +80280,9 @@ msgstr ""
 
 #. type: synopsis
 #: en/git-difftool.adoc:12
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "git difftool [<options>] [<commit> [<commit>]] [--] [<path>...]\n"
-msgstr "git reset --option target\n"
+msgstr "git difftool [<選項>] [<提交> [<提交>]] [--] [<路徑>...]\n"
 
 #. type: delimited block -
 #: en/git-push.adoc:319
@@ -80555,6 +80582,30 @@ msgid ""
 "\t\t   [<common-diff-options>]\n"
 "\t\t   [ <since> | <revision-range> ]\n"
 msgstr ""
+"git format-patch [-k] [(-o|--output-directory) <目錄> | --stdout]\n"
+"\t\t   [--no-thread | --thread[=<樣式>]]\n"
+"\t\t   [(--attach|--inline)[=<邊界>] | --no-attach]\n"
+"\t\t   [-s | --signoff]\n"
+"\t\t   [--signature=<簽名> | --no-signature]\n"
+"\t\t   [--signature-file=<檔案>]\n"
+"\t\t   [-n | --numbered | -N | --no-numbered]\n"
+"\t\t   [--start-number <n>] [--numbered-files]\n"
+"\t\t   [--in-reply-to=<郵件識別碼>] [--suffix=.<後綴>]\n"
+"\t\t   [--ignore-if-in-upstream] [--always]\n"
+"\t\t   [--cover-from-description=<模式>]\n"
+"\t\t   [--rfc[=<RFC標記>]] [--subject-prefix=<主旨前綴>]\n"
+"\t\t   [(--reroll-count|-v) <n>]\n"
+"\t\t   [--to=<電子郵件地址>] [--cc=<電子郵件地址>]\n"
+"\t\t   [--[no-]cover-letter] [--quiet]\n"
+"\t\t   [--commit-list-format=<格式規格>]\n"
+"\t\t   [--[no-]encode-email-headers]\n"
+"\t\t   [--no-notes | --notes[=<參照>]]\n"
+"\t\t   [--interdiff=<上一版>]\n"
+"\t\t   [--range-diff=<上一版> [--creation-factor=<百分比>]]\n"
+"\t\t   [--filename-max-length=<n>]\n"
+"\t\t   [--progress]\n"
+"\t\t   [<常用差異選項>]\n"
+"\t\t   [ <起始提交> | <修訂範圍> ]\n"
 
 #. type: Plain text
 #: en/git-pack-redundant.adoc:41
@@ -80599,6 +80650,27 @@ msgid ""
 "\t   [ [--[no-]exclude-standard] [--cached | --untracked | --no-index] | <tree>...]\n"
 "\t   [--] [<pathspec>...]\n"
 msgstr ""
+"git grep [-a | --text] [-I] [--textconv] [-i | --ignore-case] [-w | --word-regexp]\n"
+"\t   [-v | --invert-match] [-h|-H] [--full-name]\n"
+"\t   [-E | --extended-regexp] [-G | --basic-regexp]\n"
+"\t   [-P | --perl-regexp]\n"
+"\t   [-F | --fixed-strings] [-n | --line-number] [--column]\n"
+"\t   [-l | --files-with-matches] [-L | --files-without-match]\n"
+"\t   [(-O | --open-files-in-pager) [<分頁程式>]]\n"
+"\t   [-z | --null]\n"
+"\t   [ -o | --only-matching ] [-c | --count] [--all-match] [-q | --quiet]\n"
+"\t   [--max-depth <深度>] [--[no-]recursive]\n"
+"\t   [--color[=<時機>] | --no-color]\n"
+"\t   [--break] [--heading] [-p | --show-function]\n"
+"\t   [-A <後續上下文行數>] [-B <前置上下文行數>] [-C <上下文行數>]\n"
+"\t   [-W | --function-context]\n"
+"\t   [(-m | --max-count) <數量>]\n"
+"\t   [--threads <數量>]\n"
+"\t   [-f <檔案>] [-e] <模式>\n"
+"\t   [--and|--or|--not|(|)|-e <模式>...]\n"
+"\t   [--recurse-submodules] [--parent-basename <基本名稱>]\n"
+"\t   [ [--[no-]exclude-standard] [--cached | --untracked | --no-index] | <樹>...]\n"
+"\t   [--] [<路徑規格>...]\n"
 
 #. type: synopsis
 #: en/git-imap-send.adoc:14
@@ -80661,6 +80733,9 @@ msgid ""
 "\t\t\t[(--trailer (<key>|<key-alias>)[(=|:)<value>])...]\n"
 "\t\t\t[--parse] [<file>...]\n"
 msgstr ""
+"git interpret-trailers [--in-place] [--trim-empty]\n"
+"\t\t\t[(--trailer (<鍵>|<鍵的別名>)[(=|:)<值>])...]\n"
+"\t\t\t[--parse] [<檔案>...]\n"
 
 #. type: delimited block -
 #: en/git-svn.adoc:1018
@@ -80800,15 +80875,15 @@ msgstr ""
 
 #. type: delimited block -
 #: en/git-request-pull.adoc:59
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "git push https://git.ko.xz/project master\n"
-msgstr "$ git pull git://git..../proj.git master\n"
+msgstr "git push https://git.ko.xz/project master\n"
 
 #. type: delimited block -
 #: en/git-request-pull.adoc:76
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "git push https://git.ko.xz/project master:for-linus\n"
-msgstr "$ git pull git://git..../proj.git master\n"
+msgstr "git push https://git.ko.xz/project master:for-linus\n"
 
 #. type: Plain text
 #: en/urls-remotes.adoc:89
@@ -80939,19 +81014,19 @@ msgstr ""
 #: en/git-request-pull.adoc:12
 #, no-wrap
 msgid "git request-pull [-p] <start> <URL> [<end>]\n"
-msgstr ""
+msgstr "git request-pull [-p] <起始位置> <URL> [<結束位置>]\n"
 
 #. type: delimited block -
 #: en/git-request-pull.adoc:65
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "git request-pull v1.0 https://git.ko.xz/project master\n"
-msgstr "$ git pull git://git..../proj.git master\n"
+msgstr "git request-pull v1.0 https://git.ko.xz/project master\n"
 
 #. type: delimited block -
 #: en/git-request-pull.adoc:82
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "git request-pull v1.0 https://git.ko.xz/project master:for-linus\n"
-msgstr "$ git pull git://git..../proj.git master\n"
+msgstr "git request-pull v1.0 https://git.ko.xz/project master:for-linus\n"
 
 #. type: delimited block -
 #: en/git-reset.adoc:393
@@ -81293,6 +81368,8 @@ msgid ""
 "git var [-z] -l\n"
 "git var [-z] <variable>...\n"
 msgstr ""
+"git var [-z] -l\n"
+"git var [-z] <變數>...\n"
 
 #. type: synopsis
 #: en/git-verify-commit.adoc:12
@@ -82118,7 +82195,7 @@ msgstr "git-instaweb(1)"
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:7
 msgid "git-interpret-trailers - Add or parse metadata in commit messages"
-msgstr ""
+msgstr "git-interpret-trailers - 在提交訊息中新增或解析中繼資料"
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:7
@@ -84177,7 +84254,7 @@ msgstr "如果第一次提交未被跳過，我們即可回傳它並在此處停
 #. type: Plain text
 #: en/git-format-patch.adoc:216
 msgid "if the first paragraph of the branch description is greater than 100 bytes, then the mode will be `message`, otherwise `subject` will be used."
-msgstr ""
+msgstr "如果分支描述的第一段超過 100 位元組，則使用 `message` 模式，否則使用 `subject`。"
 
 #. type: Plain text
 #: en/git-show-index.adoc:30
@@ -88332,7 +88409,7 @@ msgstr "*注意*：請參閱 `--shared` 選項的註解，以及 `--dissociate` 
 #. type: Plain text
 #: en/git-format-patch.adoc:578
 msgid "see what `patch` file contains and check for the common corruption patterns mentioned above."
-msgstr ""
+msgstr "檢視 `patch` 檔案的內容，對照上文列出的常見損壞情況逐項檢查。"
 
 #. type: delimited block -
 #: en/git-interpret-trailers.adoc:353
@@ -89265,7 +89342,7 @@ msgstr "環境變數 `$GIT_TEMPLATE_DIR` 的值；"
 #. type: Plain text
 #: en/git-format-patch.adoc:210
 msgid "the cover letter subject will be populated with placeholder text. The body of the cover letter will be populated with the branch's description. This is the default mode when no configuration nor command line option is specified."
-msgstr ""
+msgstr "用預留文字填寫說明信的主旨，用分支描述填寫本文。未透過設定或命令列指定模式時，這是預設行為。"
 
 #. type: Plain text
 #: en/git-submodule.adoc:167
@@ -89320,7 +89397,7 @@ msgstr ""
 #. type: Plain text
 #: en/git-format-patch.adoc:213
 msgid "the first paragraph of the branch description will populate the cover letter subject. The remainder of the description will populate the body of the cover letter."
-msgstr ""
+msgstr "用分支描述的第一段填寫說明信的主旨，用其餘部分填寫本文。"
 
 #. type: Plain text
 #: en/config/log.adoc:30
@@ -89350,7 +89427,7 @@ msgstr "以 \"Signed-off-by\" 開頭的最後兩行是結尾資訊。"
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:37
 msgid "the last two lines starting with `Signed-off-by` are trailers."
-msgstr ""
+msgstr "最後兩行以 `Signed-off-by` 開頭，都是結尾資訊。"
 
 #. type: Plain text
 #: en/git-blame.adoc:120
