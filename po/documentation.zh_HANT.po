@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: Git Documentation\n"
 "Report-Msgid-Bugs-To: jn.avila@free.fr\n"
 "POT-Creation-Date: 2026-12-04 21:30+0100\n"
-"PO-Revision-Date: 2026-12-07 00:53+0000\n"
+"PO-Revision-Date: 2026-12-07 01:01+0000\n"
 "Last-Translator: Zhengguo Yang <yangzhgg@gmail.com>\n"
 "Language-Team: French\n"
 "Language: zh_HANT\n"
@@ -25453,7 +25453,7 @@ msgstr "預設為目前分支已設定的上游分支；如果沒有，則為 `o
 #. type: Plain text
 #: en/config/trailer.adoc:80
 msgid "Defines a _<key-alias>_ for the _<key>_. The _<key-alias>_ must be a prefix (case does not matter) of the _<key>_. For example, in `git config trailer.ack.key \"Acked-by\"` the `Acked-by` is the _<key>_ and the `ack` is the _<key-alias>_. This configuration allows the shorter `--trailer \"ack:...\"` invocation on the command line using the \"ack\" `<key-alias>` instead of the longer `--trailer \"Acked-by:...\"`."
-msgstr "為 _<鍵>_ 定義 _<鍵的別名>_。_<鍵的別名>_ 必須是 _<鍵>_ 的前綴，比對時不分大小寫。例如，在 `git config trailer.ack.key \"Acked-by\"` 中，`Acked-by` 是 _<鍵>_，`ack` 是 _<鍵的別名>_。有了這項設定，命令列可以寫成 `--trailer \"ack:...\"`，用「ack」作為 `<鍵的別名>`，省去較長的 `--trailer \"Acked-by:...\"` 寫法。"
+msgstr "為 _<鍵>_ 定義 _<鍵的別名>_。_<鍵>_ 必須以 _<鍵的別名>_ 開頭，比對時不分大小寫。例如，在 `git config trailer.ack.key \"Acked-by\"` 中，`Acked-by` 是 _<鍵>_，`ack` 是 _<鍵的別名>_。有了這項設定，命令列可以寫成 `--trailer \"ack:...\"`，用「ack」作為 `<鍵的別名>`，省去較長的 `--trailer \"Acked-by:...\"` 寫法。"
 
 #. type: Plain text
 #: en/config/merge.adoc:132
@@ -26070,7 +26070,7 @@ msgstr "顯示邏輯變數。此外，Git 組態檔 .git/config 中的所有變�
 #. type: Plain text
 #: en/git-var.adoc:37
 msgid "Display the logical variables. In addition, all the variables of the Git configuration file .git/config are listed as well. (However, the configuration variables listing functionality is deprecated in favor of `git config list`.)"
-msgstr "顯示邏輯變數，以及 Git 組態檔 .git/config 中的所有變數。本命令列出組態變數的功能已棄用，請改用 `git config list`。"
+msgstr "顯示邏輯變數，以及 Git 組態檔 .git/config 中的所有變數。（本命令列出組態變數的功能已棄用，請改用 `git config list`。）"
 
 #. type: Plain text
 #: en/git-status.adoc:141
@@ -48488,7 +48488,7 @@ msgstr "這就是\"git replace\"命令出現的原因。技術層面，它在 \"
 #. type: Plain text
 #: en/git-format-patch.adoc:734
 msgid "The \"base commit\" is shown as \"`base-commit:` \" followed by the 40-hex of the commit object name. A \"prerequisite patch\" is shown as \"`prerequisite-patch-id:` \" followed by the 40-hex \"patch id\", which can be obtained by passing the patch through the `git patch-id --stable` command."
-msgstr "「基準提交」寫作「`base-commit:` 」，後接用 40 位十六進位數表示的提交物件名稱。「前置修補檔」寫作「`prerequisite-patch-id:` 」，後接 40 位十六進位的修補檔 ID。將修補檔傳給 `git patch-id --stable` 即可取得該 ID。"
+msgstr "「基準提交」寫作「`base-commit:` 」，後接以 40 個十六進位數字表示的提交物件名稱。「前置修補檔」寫作「`prerequisite-patch-id:` 」，後接以 40 個十六進位數字表示的修補檔識別碼。將修補檔傳給 `git patch-id --stable` 即可取得該識別碼。"
 
 #. type: Plain text
 #: en/glossary-content.adoc:92
@@ -68067,7 +68067,7 @@ msgstr "`--rewrite`"
 #: en/git-format-patch.adoc:241
 #, no-wrap
 msgid "`--rfc[=<rfc>]`"
-msgstr "`--rfc[=<RFC標記>]`"
+msgstr "`--rfc[=<標記文字>]`"
 
 #. type: Labeled list
 #: en/rev-list-options.adoc:302 en/git-range-diff.adoc:81
@@ -79926,7 +79926,7 @@ msgstr ""
 "\t [--ignore-date] [--ignore-space-change | --ignore-whitespace]\n"
 "\t [--whitespace=<動作>] [-C<n>] [-p<n>] [--directory=<目錄>]\n"
 "\t [--exclude=<路徑>] [--include=<路徑>] [--reject] [-q | --quiet]\n"
-"\t [--[no-]scissors] [-S[<金鑰ID>]] [--patch-format=<格式>]\n"
+"\t [--[no-]scissors] [-S[<金鑰識別碼>]] [--patch-format=<格式>]\n"
 "\t [--quoted-cr=<動作>]\n"
 "\t [--empty=(stop|drop|keep)]\n"
 "\t [(<mbox> | <Maildir>)...]\n"
@@ -80593,7 +80593,7 @@ msgstr ""
 "\t\t   [--in-reply-to=<郵件識別碼>] [--suffix=.<後綴>]\n"
 "\t\t   [--ignore-if-in-upstream] [--always]\n"
 "\t\t   [--cover-from-description=<模式>]\n"
-"\t\t   [--rfc[=<RFC標記>]] [--subject-prefix=<主旨前綴>]\n"
+"\t\t   [--rfc[=<標記文字>]] [--subject-prefix=<主旨前綴>]\n"
 "\t\t   [(--reroll-count|-v) <n>]\n"
 "\t\t   [--to=<電子郵件地址>] [--cc=<電子郵件地址>]\n"
 "\t\t   [--[no-]cover-letter] [--quiet]\n"
