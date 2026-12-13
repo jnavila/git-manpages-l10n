@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: jn.avila@free.fr\n"
 "POT-Creation-Date: 2026-12-04 21:30+0100\n"
-"PO-Revision-Date: 2026-12-13 21:51+0000\n"
+"PO-Revision-Date: 2026-12-14 22:51+0000\n"
 "Last-Translator: Salvador Peña <sal@users.noreply.hosted.weblate.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: es\n"
@@ -359,6 +359,10 @@ msgid ""
 "\tsed -n 's/^author //p' |\n"
 "\tsort | uniq -c | sort -rn\n"
 msgstr ""
+"\t# cuenta el número de líneas atribuidas a cada autor\n"
+"\tgit blame --line-porcelain file |\n"
+"\tsed -n 's/^author //p' |\n"
+"\tsort | uniq -c | sort -rn\n"
 
 #. type: delimited block =
 #: en/git-fast-import.adoc:1404 en/git-fast-import.adoc:1398
@@ -370,6 +374,11 @@ msgid ""
 "\t    parent process     : 1391\n"
 "\t    at Sat Sep 1 00:58:12 2007\n"
 msgstr ""
+"\t$ cat .git/fast_import_crash_8434\n"
+"\tfast-import crash report:\n"
+"\t    fast-import process: 8434\n"
+"\t    parent process     : 1391\n"
+"\t    at Sat Sep 1 00:58:12 2007\n"
 
 #. type: delimited block =
 #: en/git-fast-import.adoc:1394 en/git-fast-import.adoc:1388
@@ -390,24 +399,38 @@ msgid ""
 "\tM 777 inline bob\n"
 "\tEND_OF_INPUT\n"
 msgstr ""
+"\t$ cat >in <<END_OF_INPUT\n"
+"\t# mi primera confirmación de prueba\n"
+"\tcommit refs/heads/master\n"
+"\tcommitter Shawn O. Pearce <spearce> 19283 -0400\n"
+"\t# ¿quién es él?\n"
+"\tdata <<EOF\n"
+"\testa es mi confirmación\n"
+"\tEOF\n"
+"\tM 644 inline .gitignore\n"
+"\tdata <<EOF\n"
+"\t.gitignore\n"
+"\tEOF\n"
+"\tM 777 inline bob\n"
+"\tEND_OF_INPUT\n"
 
 #. type: Plain text
 #: en/git-push.adoc:34
 #, no-wrap
 msgid "\t$ git config remotes.all-remotes \"origin gitlab backup\"\n"
-msgstr ""
+msgstr "\t$ git config remotes.all-remotes \"origin gitlab backup\"\n"
 
 #. type: Plain text
 #: en/git-push.adoc:455 en/git-push.adoc:454
 #, no-wrap
 msgid "\t$ git config remotes.all-remotes \"r1 r2 r3\"\n"
-msgstr ""
+msgstr "\t$ git config remotes.all-remotes \"r1 r2 r3\"\n"
 
 #. type: delimited block -
 #: en/git-cvsexportcommit.adoc:106
 #, no-wrap
 msgid "\t$ git cvsexportcommit -v -c -w ~/project_cvs_checkout <commit-sha1>\n"
-msgstr ""
+msgstr "\t$ git cvsexportcommit -v -c -w ~/project_cvs_checkout <sha1-de-confirmación>\n"
 
 #. type: delimited block =
 #: en/git-fast-import.adoc:1398 en/git-fast-import.adoc:1392
@@ -417,6 +440,9 @@ msgid ""
 "\tfatal: Corrupt mode: M 777 inline bob\n"
 "\tfast-import: dumping crash report to .git/fast_import_crash_8434\n"
 msgstr ""
+"\t$ git fast-import <in\n"
+"\tfatal: Corrupt mode: M 777 inline bob\n"
+"\tfast-import: dumping crash report to .git/fast_import_crash_8434\n"
 
 #. type: Plain text
 #: en/git-send-email.adoc:637 en/git-send-email.adoc:617
@@ -426,12 +452,15 @@ msgid ""
 "\t$ edit outgoing/0000-*\n"
 "\t$ git send-email outgoing/*\n"
 msgstr ""
+"\t$ git format-patch --cover-letter -M origin/master -o outgoing/\n"
+"\t$ edit outgoing/0000-*\n"
+"\t$ git send-email outgoing/*\n"
 
 #. type: delimited block -
 #: en/git-rerere.adoc:201
 #, no-wrap
 msgid "\t$ git rebase master topic\n"
-msgstr ""
+msgstr "\t$ git rebase master topic\n"
 
 #. type: delimited block -
 #: en/git-commit.adoc:292
@@ -449,13 +478,13 @@ msgstr ""
 #: en/rev-list-options.adoc:844 en/rev-list-options.adoc:840
 #, no-wrap
 msgid "\t$ git rev-list --bisect foo ^bar ^baz\n"
-msgstr ""
+msgstr "\t$ git rev-list --bisect foo ^bar ^baz\n"
 
 #. type: delimited block -
 #: en/rev-list-options.adoc:1261 en/rev-list-options.adoc:1238
 #, no-wrap
 msgid "\t$ git rev-list --left-right --boundary --pretty=oneline A...B\n"
-msgstr ""
+msgstr "\t$ git rev-list --left-right --boundary --pretty=oneline A...B\n"
 
 #. type: delimited block -
 #: en/rev-list-options.adoc:851 en/rev-list-options.adoc:847
@@ -464,6 +493,8 @@ msgid ""
 "\t$ git rev-list foo ^midpoint\n"
 "\t$ git rev-list midpoint ^bar ^baz\n"
 msgstr ""
+"\t$ git rev-list foo ^midpoint\n"
+"\t$ git rev-list midpoint ^bar ^baz\n"
 
 #. type: delimited block -
 #: en/git-rerere.adoc:96
@@ -472,6 +503,8 @@ msgid ""
 "\t$ git switch topic\n"
 "\t$ git merge master\n"
 msgstr ""
+"\t$ git switch topic\n"
+"\t$ git merge master\n"
 
 #. type: delimited block -
 #: en/git-rerere.adoc:121
@@ -483,6 +516,11 @@ msgid ""
 "\t$ git switch master\n"
 "\t$ git merge topic\n"
 msgstr ""
+"\t$ git switch topic\n"
+"\t$ git merge master\n"
+"\t$ ... trabajo en ambas ramas, tanto topic como master\n"
+"\t$ git switch master\n"
+"\t$ git merge topic\n"
 
 #. type: delimited block -
 #: en/git-rerere.adoc:145
@@ -495,6 +533,12 @@ msgid ""
 "\t$ git switch master\n"
 "\t$ git merge topic\n"
 msgstr ""
+"\t$ git switch topic\n"
+"\t$ git merge master\n"
+"\t$ git reset --hard HEAD^ ;# vuelve a comenzar la fusión de prueba\n"
+"\t$ ... trabajo en ambas ramas, tanto topic como master\n"
+"\t$ git switch master\n"
+"\t$ git merge topic\n"
 
 #. type: Plain text
 #: en/git-var.adoc:31
@@ -503,30 +547,32 @@ msgid ""
 "\t$ git var GIT_AUTHOR_IDENT\n"
 "\tEric W. Biederman <ebiederm@lnxi.com> 1121223278 -0600\n"
 msgstr ""
+"\t$ git var GIT_AUTHOR_IDENT\n"
+"\tEric W. Biederman <ebiederm@lnxi.com> 1121223278 -0600\n"
 
 #. type: Plain text
 #: en/git-ls-tree.adoc:126 en/git-ls-tree.adoc:125
 #, no-wrap
 msgid "\t%(objectmode) %(objecttype) %(objectname) %(objectsize:padded)%x09%(path)\n"
-msgstr ""
+msgstr "\t%(objectmode) %(objecttype) %(objectname) %(objectsize:padded)%x09%(path)\n"
 
 #. type: Plain text
 #: en/git-ls-tree.adoc:119 en/git-ls-tree.adoc:118
 #, no-wrap
 msgid "\t%(objectmode) %(objecttype) %(objectname)%x09%(path)\n"
-msgstr ""
+msgstr "\t%(objectmode) %(objecttype) %(objectname)%x09%(path)\n"
 
 #. type: delimited block .
 #: en/git-fast-import.adoc:781 en/git-fast-import.adoc:775
 #, no-wrap
 msgid "\t'C' SP <path> SP <path> LF\n"
-msgstr ""
+msgstr "\t'C' SP <ruta> SP <ruta> LF\n"
 
 #. type: delimited block .
 #: en/git-fast-import.adoc:766 en/git-fast-import.adoc:760
 #, no-wrap
 msgid "\t'D' SP <path> LF\n"
-msgstr ""
+msgstr "\t'D' SP <ruta> LF\n"
 
 #. type: delimited block .
 #: en/git-fast-import.adoc:701 en/git-fast-import.adoc:695
