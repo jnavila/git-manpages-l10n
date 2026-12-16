@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: jn.avila@free.fr\n"
 "POT-Creation-Date: 2026-12-04 21:30+0100\n"
-"PO-Revision-Date: 2026-12-14 22:51+0000\n"
+"PO-Revision-Date: 2026-12-17 01:51+0000\n"
 "Last-Translator: Salvador Peña <sal@users.noreply.hosted.weblate.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: es\n"
@@ -1964,6 +1964,13 @@ msgid ""
 "    |\n"
 "  tag 'v2.0' (refers to commit 'b')\n"
 msgstr ""
+"               HEAD (refiere a rama 'master')\n"
+"                |\n"
+"                v\n"
+"a---b---c---d  rama 'master' (refiere a confirmación 'd')\n"
+"    ^\n"
+"    |\n"
+"  etiqueta 'v2.0' (refiere a confirmación 'b')\n"
 
 #. type: delimited block -
 #: en/git-checkout.adoc:478 en/git-checkout.adoc:476
@@ -1977,6 +1984,13 @@ msgid ""
 "    |\n"
 "  tag 'v2.0' (refers to commit 'b')\n"
 msgstr ""
+"               HEAD (refiere a rama 'master')\n"
+"      e---f     |\n"
+"     /          v\n"
+"a---b---c---d  rama 'master' (refiere a confirmación 'd')\n"
+"    ^\n"
+"    |\n"
+"  etiqueta 'v2.0' (refiere a confirmación 'b')\n"
 
 #. type: delimited block -
 #: en/git-rerere.adoc:88
@@ -2093,6 +2107,13 @@ msgid ""
 "    |\n"
 "  tag 'v2.0' (refers to commit 'b')\n"
 msgstr ""
+"           HEAD (refiere a rama 'master')\n"
+"            |\n"
+"            v\n"
+"a---b---c  rama 'master' (refiere a confirmación 'c')\n"
+"    ^\n"
+"    |\n"
+"  etiqueta 'v2.0' (refiere a confirmación 'b')\n"
 
 #. type: delimited block -
 #: en/git-rebase.adoc:933 en/git-rebase.adoc:930
@@ -2337,6 +2358,15 @@ msgid ""
 "    |\n"
 "  tag 'v2.0' (refers to commit 'b')\n"
 msgstr ""
+"     HEAD (refiere a confirmación 'e')\n"
+"      |\n"
+"      v\n"
+"      e\n"
+"     /\n"
+"a---b---c---d  rama 'master' (refiere a confirmación 'd')\n"
+"    ^\n"
+"    |\n"
+"  etiqueta 'v2.0' (refiere a confirmación 'b')\n"
 
 #. type: Plain text
 #: en/git-status.adoc:422
@@ -2897,6 +2927,13 @@ msgid ""
 "    |\n"
 "  tag 'v2.0' (refers to commit 'b')\n"
 msgstr ""
+"   HEAD (refiere a confirmación 'b')\n"
+"    |\n"
+"    v\n"
+"a---b---c---d  rama 'master' (refiere a confirmación 'd')\n"
+"    ^\n"
+"    |\n"
+"  etiqueta 'v2.0' (refiere a confirmación 'b')\n"
 
 #. type: delimited block -
 #: en/git-cvsserver.adoc:181
@@ -4088,7 +4125,7 @@ msgstr ""
 #: en/git-checkout.adoc:399 en/git-checkout.adoc:434 en/git-checkout.adoc:451
 #, no-wrap
 msgid "$ edit; git add; git commit\n"
-msgstr ""
+msgstr "$ edit; git add; git commit\n"
 
 #. type: delimited block -
 #: en/git-cvsexportcommit.adoc:114
@@ -4628,20 +4665,20 @@ msgstr ""
 #: en/git-checkout.adoc:550 en/git-checkout.adoc:547
 #, no-wrap
 msgid "$ git checkout -- '*.c'\n"
-msgstr ""
+msgstr "$ git checkout -- '*.c'\n"
 
 #. type: delimited block -
 #: en/git-checkout.adoc:563 en/git-checkout.adoc:560
 #, no-wrap
 msgid "$ git checkout -- hello.c\n"
-msgstr ""
+msgstr "$ git checkout -- hello.c\n"
 
 #. type: delimited block -
 #: en/git-checkout.adoc:46 en/git-checkout.adoc:189 en/git-checkout.adoc:45
 #: en/git-checkout.adoc:188
 #, no-wrap
 msgid "$ git checkout -b <branch> --track <remote>/<branch>\n"
-msgstr ""
+msgstr "$ git checkout -b <rama> --track <remoto>/<rama>\n"
 
 #. type: delimited block -
 #: en/git-checkout.adoc:490 en/git-checkout.adoc:488
@@ -4651,6 +4688,9 @@ msgid ""
 "$ git branch foo                                 <2>\n"
 "$ git tag foo                                    <3>\n"
 msgstr ""
+"$ git checkout -b foo  # o \"git switch -c foo\"   <1>\n"
+"$ git branch foo                                 <2>\n"
+"$ git tag foo                                    <3>\n"
 
 #. type: delimited block -
 #: en/git-cherry.adoc:58
@@ -4672,10 +4712,15 @@ msgid ""
 "The following paths have local changes:\n"
 "M\tfrotz\n"
 msgstr ""
+"$ git checkout -m mytopic\n"
+"Applied autostash.\n"
+"Switched to branch 'mytopic'\n"
+"The following paths have local changes:\n"
+"M\tfrotz\n"
 
 #. type: delimited block -
 #: en/git-checkout.adoc:613 en/git-checkout.adoc:610
-#, no-wrap
+#, fuzzy, no-wrap
 msgid ""
 "$ git checkout -m mytopic\n"
 "Your local changes are stashed, however applying them\n"
@@ -4684,12 +4729,18 @@ msgid ""
 "do not want to resolve them now, run \"git reset --hard\" and\n"
 "apply the local changes later by running \"git stash pop\".\n"
 msgstr ""
+"$ git checkout -m mytopic\n"
+"Your local changes are stashed, however applying them\n"
+"resulted in conflicts.  You can either resolve the conflicts\n"
+"and then discard the stash with \"git stash drop\", or, if you\n"
+"do not want to resolve them now, run \"git reset --hard\" and\n"
+"apply the local changes later by running \"git stash pop\".\n"
 
 #. type: delimited block -
 #: en/git-checkout.adoc:470 en/git-checkout.adoc:468
 #, no-wrap
 msgid "$ git checkout master\n"
-msgstr ""
+msgstr "$ git checkout master\n"
 
 #. type: delimited block -
 #: en/git-checkout.adoc:540 en/git-checkout.adoc:537
@@ -4700,12 +4751,16 @@ msgid ""
 "$ rm -f hello.c\n"
 "$ git checkout hello.c            <3>\n"
 msgstr ""
+"$ git checkout master             <1>\n"
+"$ git checkout master~2 Makefile  <2>\n"
+"$ rm -f hello.c\n"
+"$ git checkout hello.c            <3>\n"
 
 #. type: delimited block -
 #: en/git-checkout.adoc:572 en/git-checkout.adoc:569
 #, no-wrap
 msgid "$ git checkout mytopic\n"
-msgstr ""
+msgstr "$ git checkout mytopic\n"
 
 #. type: delimited block -
 #: en/git-checkout.adoc:581 en/git-checkout.adoc:578
@@ -4714,6 +4769,8 @@ msgid ""
 "$ git checkout mytopic\n"
 "error: You have local changes to 'frotz'; not switching branches.\n"
 msgstr ""
+"$ git checkout mytopic\n"
+"error: You have local changes to 'frotz'; not switching branches.\n"
 
 #. type: delimited block -
 #: en/git-checkout.adoc:419 en/git-checkout.adoc:417
@@ -4722,6 +4779,8 @@ msgid ""
 "$ git checkout v2.0  # or\n"
 "$ git checkout master^^\n"
 msgstr ""
+"$ git checkout v2.0  # or\n"
+"$ git checkout master^^\n"
 
 #. type: delimited block -
 #: en/git-checkout-index.adoc:176
@@ -5590,6 +5649,8 @@ msgid ""
 "$ git reflog -2 HEAD # or\n"
 "$ git log -g -2 HEAD\n"
 msgstr ""
+"$ git reflog -2 HEAD # o\n"
+"$ git log -g -2 HEAD\n"
 
 #. type: delimited block -
 #: en/git-remote.adoc:253 en/git-remote.adoc:248
@@ -8606,12 +8667,12 @@ msgstr "***mensaje***\n"
 #. type: Plain text
 #: en/git-checkout.adoc:29
 msgid "**Restore a different version of a file**, for example with `git checkout <commit> <filename>` or `git checkout <filename>`"
-msgstr ""
+msgstr "**Restablecer una versión diferente de un fichero**, por ejemplo con `git checkout <confirmación> <nombre-de-fichero>` o `git checkout <nombre-de-fichero>`"
 
 #. type: Plain text
 #: en/git-checkout.adoc:27
 msgid "**Switch branches**, with `git checkout <branch>`"
-msgstr ""
+msgstr "**Cambio de rama**, con `git checkout <rama>`"
 
 #. type: delimited block -
 #: en/git-for-each-ref.adoc:215 en/git-for-each-ref.adoc:214
@@ -15771,7 +15832,7 @@ msgstr ""
 #: en/git-checkout.adoc:529 en/git-checkout.adoc:526
 #, no-wrap
 msgid "1. Paths"
-msgstr ""
+msgstr "1. Rutas"
 
 #. type: Labeled list
 #: en/git-check-ignore.adoc:118
@@ -15789,7 +15850,7 @@ msgstr "2 <XY> <sub> <mH> <mI> <mW> <hH> <hI> <X><puntaje> <ruta><separador><rut
 #: en/git-checkout.adoc:565 en/git-checkout.adoc:562
 #, no-wrap
 msgid "2. Merge"
-msgstr "2. Merge"
+msgstr "2. Fusión"
 
 #. type: Title ~
 #: en/git-read-tree.adoc:237
@@ -17970,7 +18031,7 @@ msgstr ""
 #: en/git-checkout.adoc:511 en/git-checkout.adoc:508
 #, no-wrap
 msgid "ARGUMENT DISAMBIGUATION"
-msgstr ""
+msgstr "DESAMBIGUACIÓN DE ARGUMENTOS"
 
 #. type: Title -
 #: en/git-archive.adoc:174 en/git-archive.adoc:169
@@ -18619,7 +18680,7 @@ msgstr ""
 #. type: Plain text
 #: en/git-switch.adoc:235 en/git-checkout.adoc:597 en/git-checkout.adoc:594
 msgid "After the switch, the local modifications are reapplied and are _not_ registered in your index file, so `git diff` would show you what changes you made since the tip of the new branch."
-msgstr ""
+msgstr "Después de cambiar de rama las modificaciones locales se vuelven a aplicar y _no_ son registradas en tu fichero de índice, de tal manera que `git diff` te mostraría qué modificaciones hiciste desde la punta de la nueva rama."
 
 #. type: Plain text
 #: en/git-rerere.adoc:114
@@ -18645,7 +18706,7 @@ msgstr ""
 #: en/git-switch.adoc:207 en/git-checkout.adoc:569 en/git-switch.adoc:206
 #: en/git-checkout.adoc:566
 msgid "After working in the wrong branch, switching to the correct branch would be done using:"
-msgstr ""
+msgstr "Después de haber trabajado en la rama equivocada cambiarías a la rama correcta con:"
 
 #. type: Plain text
 #: en/git-merge-base.adoc:168
@@ -20917,7 +20978,7 @@ msgstr ""
 #. type: Plain text
 #: en/git-checkout.adoc:340 en/git-checkout.adoc:339
 msgid "Branch to checkout; if it refers to a branch (i.e., a name that, when prepended with \"refs/heads/\", is a valid ref), then that branch is checked out. Otherwise, if it refers to a valid commit, your `HEAD` becomes \"detached\" and you are no longer on any branch (see below for details)."
-msgstr ""
+msgstr "Rama a usar; si se refiere a una rama (p. ej. un nombre que al anteponerle \"refs/heads/\" es una referencia válida), entonces a esa rama se le hace checkout. De lo contrario, si se refiere a una confirmación válida, tu `HEAD` se \"desprende\" y no estás mas en alguna rama (ver más abajo para detalles)."
 
 #. type: Plain text
 #: en/git-switch.adoc:36
@@ -23564,7 +23625,7 @@ msgstr "DESCRIPCIÓN"
 #: en/git-checkout.adoc:378 en/git-checkout.adoc:376
 #, no-wrap
 msgid "DETACHED HEAD"
-msgstr ""
+msgstr "CABEZA DESPRENDIDA"
 
 #. type: Title -
 #: en/git-worktree.adoc:371 en/git-worktree.adoc:364
