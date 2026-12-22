@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: git-manpages-l 10n\n"
 "Report-Msgid-Bugs-To: jn.avila@free.fr\n"
 "POT-Creation-Date: 2026-12-04 21:30+0100\n"
-"PO-Revision-Date: 2026-07-19 17:13+0000\n"
+"PO-Revision-Date: 2026-12-23 00:51+0000\n"
 "Last-Translator: Andrii Holovin <Andygol@users.noreply.github.com>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #. type: Title =
 #: en/git-var.adoc:2
@@ -358,10 +358,11 @@ msgstr ""
 
 #. type: Plain text
 #: en/git-var.adoc:144
-#, fuzzy, placeholders:'`-z`':'`-l`':'`-z`', priority:10
-#| msgid "Most path values contain only one value. However, some can contain multiple values, which are separated by newlines, and are listed in order from highest to lowest priority. Callers should be prepared for any such path value to contain multiple items."
+#, placeholders:'`-z`':'`-l`':'`-z`', priority:10
 msgid "Most path values contain only one value. However, some can contain multiple values, which are separated by newlines (or NUL bytes if `-z` is given), and are listed in order from highest to lowest priority. When querying multiple variables (or using `-l`), each value is output as a separate `VARIABLE=value` entry (or `VARIABLE\\nvalue\\0` with `-z`). Callers should be prepared for any such path value to contain multiple items."
-msgstr "Більшість значень шляху містять лише одне значення. Однак деякі можуть містити кілька значень, розділених символами нового рядка, які вказані в порядку від найвищого до найнижчого пріоритету. Користувачі повинні бути готові до того, що таке значення шляху може містити кілька елементів."
+msgstr ""
+"Більшість значень шляху містять лише одне значення. Однак деякі можуть містити кілька значень, які розділяються символами нового рядка (або байтами NUL, якщо вказано параметр `-z`) і вказуються в порядку від найвищого до найнижчого пріоритету. Під час запиту щодо декількох змінних (або при використанні опції `-l`) кожне значення виводиться як окремий запис у форматі `VARIABLE=value` (або `VARIABLE\\n"
+"value\\0` при використанні опції `-z`). Викликаючі програми повинні бути готові до того, що будь-яке таке значення шляху може містити кілька елементів."
 
 #. type: Plain text
 #: en/git-var.adoc:147
@@ -677,10 +678,9 @@ msgstr "Переглянути та відредагувати кожну лат
 
 #. type: Labeled list
 #: en/git-send-email.adoc:56
-#, fuzzy, ignore-ellipsis, no-wrap, placeholders:'`--bcc=', priority:10
-#| msgid "--bcc=<address>,..."
+#, ignore-ellipsis, no-wrap, placeholders:'`--bcc=', priority:10
 msgid "`--bcc=<address>,...`"
-msgstr "--bcc=<address>,..."
+msgstr "`--bcc=<address>,...`"
 
 #. type: Plain text
 #: en/git-send-email.adoc:59
@@ -696,10 +696,9 @@ msgstr "Цей параметр можна вказати кілька разі�
 
 #. type: Labeled list
 #: en/git-send-email.adoc:62
-#, fuzzy, ignore-ellipsis, no-wrap, placeholders:'`--cc=', priority:10
-#| msgid "--cc=<address>,..."
+#, ignore-ellipsis, no-wrap, placeholders:'`--cc=', priority:10
 msgid "`--cc=<address>,...`"
-msgstr "--cc=<address>,..."
+msgstr "`--cc=<address>,...`"
 
 #. type: Plain text
 #: en/git-send-email.adoc:65
@@ -855,10 +854,9 @@ msgstr "Вкажіть початкову тему електронного ли
 
 #. type: Labeled list
 #: en/git-send-email.adoc:137
-#, fuzzy, ignore-ellipsis, no-wrap, placeholders:'`--to=', priority:10
-#| msgid "--to=<address>,..."
+#, ignore-ellipsis, no-wrap, placeholders:'`--to=', priority:10
 msgid "`--to=<address>,...`"
-msgstr "--to=<address>,..."
+msgstr "`--to=<address>,...`"
 
 #. type: Plain text
 #: en/git-send-email.adoc:142
@@ -10247,10 +10245,9 @@ msgstr ""
 
 #. type: Plain text
 #: en/git-branch.adoc:229
-#, fuzzy, priority:260
-#| msgid "`branch.<name>.mergeOptions`"
+#, priority:260
 msgid "`branch.<name>.deleteMerged` is set to `false`."
-msgstr "`branch.<name>.mergeOptions`"
+msgstr "`branch.<name>.deleteMerged` встановлено у `false`."
 
 #. type: Plain text
 #: en/git-branch.adoc:233
@@ -13206,13 +13203,7 @@ msgstr "git-init  — Створення порожнього Git-репози�
 
 #. type: synopsis
 #: en/git-init.adoc:17
-#, fuzzy, no-wrap, placeholders:'--quiet]':'[--bare]':'[--template=':'[--object-format=':'[--ref-storage-format=':'[--object-storage-format=':'--initial-branch=':'[--shared', priority:300
-#| msgid ""
-#| "git init [-q | --quiet] [--bare] [--template=<template-directory>]\n"
-#| "\t [--separate-git-dir <git-dir>] [--object-format=<format>]\n"
-#| "\t [--ref-format=<format>]\n"
-#| "\t [-b <branch-name> | --initial-branch=<branch-name>]\n"
-#| "\t [--shared[=<permissions>]] [<directory>]\n"
+#, no-wrap, placeholders:'--quiet]':'[--bare]':'[--template=':'[--object-format=':'[--ref-storage-format=':'[--object-storage-format=':'--initial-branch=':'[--shared', priority:300
 msgid ""
 "git init [-q | --quiet] [--bare] [--template=<template-directory>]\n"
 "\t [--separate-git-dir <git-dir>] [--object-format=<format>]\n"
@@ -13222,7 +13213,7 @@ msgid ""
 msgstr ""
 "git init [-q | --quiet] [--bare] [--template=<template-directory>]\n"
 "\t [--separate-git-dir <git-dir>] [--object-format=<format>]\n"
-"\t [--ref-format=<format>]\n"
+"\t [--ref-storage-format=<format>] [--object-storage-format=<format>]\n"
 "\t [-b <branch-name> | --initial-branch=<branch-name>]\n"
 "\t [--shared[=<permissions>]] [<directory>]\n"
 
@@ -13282,10 +13273,9 @@ msgstr "Вкажіть _<формат>_ для обʼєктів (алгорит�
 
 #. type: Labeled list
 #: en/git-init.adoc:60 en/git-clone.adoc:351
-#, fuzzy, no-wrap, placeholders:'`--ref-storage-format=', priority:300
-#| msgid "`--ref-format=<format>`"
+#, no-wrap, placeholders:'`--ref-storage-format=', priority:300
 msgid "`--ref-storage-format=<format>`"
-msgstr "`--ref-format=<формат>`"
+msgstr "`--ref-storage-format=<format>`"
 
 #. type: Plain text
 #: en/git-init.adoc:65 en/git-clone.adoc:357
@@ -13301,17 +13291,15 @@ msgstr "`--ref-format=<формат>`"
 
 #. type: Plain text
 #: en/git-init.adoc:70 en/git-clone.adoc:362
-#, fuzzy, placeholders:'`--ref-storage-format=', priority:300
-#| msgid "`--ref-format=<format>`"
+#, placeholders:'`--ref-storage-format=', priority:300
 msgid "Deprecated alias of `--ref-storage-format=<format>`."
-msgstr "`--ref-format=<формат>`"
+msgstr "Застарілий аліас для `--ref-storage-format=<формат>`"
 
 #. type: Labeled list
 #: en/git-init.adoc:71 en/git-clone.adoc:363
-#, fuzzy, no-wrap, placeholders:'`--object-storage-format=', priority:300
-#| msgid "`--object-format=<format>`"
+#, no-wrap, placeholders:'`--object-storage-format=', priority:300
 msgid "`--object-storage-format=<format>`"
-msgstr "`--object-format=<формат>`"
+msgstr "`--object-storage-format=<формат>`"
 
 #. type: Plain text
 #: en/git-init.adoc:76 en/git-clone.adoc:368
@@ -16531,10 +16519,9 @@ msgstr "linkgit:gittutorial[7]"
 
 #. type: Plain text
 #: en/cmds-guide.adoc:42
-#, fuzzy, priority:10
-#| msgid "Introduction to \"git bisect\""
+#, priority:10
 msgid "Introduction to Git for beginners."
-msgstr "Вступ до \"git bisect\""
+msgstr "Вступ в Git для початківців."
 
 #. type: Labeled list
 #: en/cmds-guide.adoc:43
@@ -20245,7 +20232,7 @@ msgstr "Кількість субмодулів, що можна отримув�
 #: en/git-clone.adoc:383
 #, placeholders:'<<URLS, ', priority:300
 msgid "The (possibly remote) _<repository>_ to clone from. See the <<URLS,GIT URLS>> section below for more information on specifying repositories."
-msgstr "(Можливо, віддалений) _<репозиторій>_, з якого потрібно клонувати. Див. розділ <<URLS, GIT URLs>> нижче для отримання додаткової інформації про визначення репозиторіїв."
+msgstr "(Можливо, віддалений) _<репозиторій>_, з якого потрібно клонувати. Див. розділ <<URLS,GIT URLs>> нижче для отримання додаткової інформації про визначення репозиторіїв."
 
 #. type: Labeled list
 #: en/git-clone.adoc:384 en/git-daemon.adoc:221
@@ -23408,10 +23395,9 @@ msgstr "linkgit:git-reset[1]"
 
 #. type: Plain text
 #: en/cmds-mainporcelain.adoc:96
-#, fuzzy, placeholders:'`HEAD`', priority:10
-#| msgid "git-reset - Set `HEAD` or the index to a known state"
+#, placeholders:'`HEAD`', priority:10
 msgid "Set `HEAD` or the index to a known state."
-msgstr "git-reset — Скидання поточного `HEAD` до вказаного стану"
+msgstr "Скидання поточного `HEAD` або індексу до вказаного стану."
 
 #. type: Labeled list
 #: en/cmds-mainporcelain.adoc:97
@@ -24861,8 +24847,7 @@ msgstr "Нотація діапазону '..' (двокрапка)"
 
 #. type: Plain text
 #: en/revisions.adoc:308
-#, fuzzy, no-wrap, placeholders:'{caret}':'<<SPECIFYING_REVISIONS, ':'{caret}', priority:100
-#| msgid "The '{caret}r1 r2' set operation appears so often that there is a shorthand for it. When you have two commits 'r1' and 'r2' (named according to the syntax explained in SPECIFYING REVISIONS above), you can ask for commits that are reachable from r2 excluding those that are reachable from r1 by '{caret}r1 r2' and it can be written as 'r1..r2'."
+#, ':'{caret}', no-wrap, placeholders:'{caret}':'<<SPECIFYING_REVISIONS, priority:100
 msgid ""
 "The '{caret}r1 r2' set operation appears so often that there is a shorthand\n"
 "for it.  When you have two commits 'r1' and 'r2' (named according\n"
@@ -24870,7 +24855,13 @@ msgid ""
 "<<SPECIFYING_REVISIONS,SPECIFYING REVISIONS>> above), you can ask\n"
 " for commits that are reachable from r2 excluding those that are reachable\n"
 " from r1 by '{caret}r1 r2' and it can be written as 'r1..r2'.\n"
-msgstr "Операція з набором '{caret}r1 r2' зустрічається настільки часто, що для неї існує скорочена форма. Якщо у вас є два коміти 'r1' і 'r2' (позначені відповідно до синтаксису, описаного вище у розділі ВИЗНАЧЕННЯ РЕВІЗІЙ, ви можете запитати коміти, доступні з r2, виключаючи ті, що доступні з r1, за допомогою '{caret}r1 r2', і це можна записати як 'r1..r2'."
+msgstr ""
+"Операція з набором '{caret}r1 r2' зустрічається настільки часто, що для неї існує\n"
+"скорочена форма. Якщо у вас є два коміти 'r1' і 'r2' (позначені відповідно до\n"
+"синтаксису, описаного вище у розділі\n"
+"<<SPECIFYING_REVISIONS,ВИЗНАЧЕННЯ РЕВІЗІЙ>>, ви можете запитати коміти,\n"
+"доступні з r2, виключаючи ті, що доступні з r1, за допомогою '{caret}r1 r2',\n"
+"і це можна записати як 'r1..r2'.\n"
 
 #. type: Labeled list
 #: en/revisions.adoc:309
@@ -32668,10 +32659,9 @@ msgstr "Сама латка застосовується не зовсім ко�
 
 #. type: Plain text
 #: en/git-format-patch.adoc:576
-#, fuzzy, priority:10
-#| msgid "The MUA corrupted your patch; \"am\" would complain that the patch does not apply. Look in the .git/rebase-apply/ subdirectory and see what 'patch' file contains and check for the common corruption patterns mentioned above."
+#, priority:10
 msgid "The MUA corrupted your patch; \"am\" would complain that the patch does not apply. Look in the `.git/rebase-apply/` subdirectory and"
-msgstr "MUA пошкодив вашу латку; \"am\" скаржився, що латка не застосовується. Перегляньте субтеку .git/rebase-apply/ та перевірте, що містить файл \"patch\", і перевірте наявність згаданих вище типових шаблонів пошкодження."
+msgstr "MUA пошкодив вашу латку; \"am\" скаржився, що латка не застосовується. Перегляньте субтеку `.git/rebase-apply/` та"
 
 #. type: Plain text
 #: en/git-format-patch.adoc:578
@@ -36388,10 +36378,9 @@ msgstr "Не виводити знайдені рядки; натомість з
 
 #. type: Labeled list
 #: en/git-grep.adoc:308
-#, fuzzy, ignore-ellipsis, no-wrap, priority:10
-#| msgid "<tree>..."
+#, ignore-ellipsis, no-wrap, priority:10
 msgid "`<tree>...`"
-msgstr "<tree>..."
+msgstr "`<tree>...`"
 
 #. type: Plain text
 #: en/git-grep.adoc:311
@@ -39299,7 +39288,7 @@ msgstr "[[def_clean]]чисто"
 #: en/glossary-content.adoc:64
 #, placeholders:'<<def_working_tree, ':'<<def_revision, ':'<<def_head, ':'<<def_dirty, ', priority:310
 msgid "A <<def_working_tree,working tree>> is clean, if it corresponds to the <<def_revision,revision>> referenced by the current <<def_head,head>>. Also see \"<<def_dirty,dirty>>\"."
-msgstr "<<def_working_tree,Робоче дерево>> вважається чистим, якщо воно відповідає <<def_revision,ревізії>>, на яку посилається поточний <<def_head, головний вузол>>. Див. також «<<def_dirty, брудне>>»."
+msgstr "<<def_working_tree,Робоче дерево>> вважається чистим, якщо воно відповідає <<def_revision,ревізії>>, на яку посилається поточна <<def_head,вершина>>. Див. також «<<def_dirty,dirty>>»."
 
 #. type: Labeled list
 #: en/glossary-content.adoc:65
@@ -39401,7 +39390,7 @@ msgstr "[[def_dangling_object]]підвішений обʼєкт (dangling objec
 #: en/glossary-content.adoc:126
 #, placeholders:'<<def_unreachable_object, ':'<<def_reachable, ':'<<def_object, ':'<<def_repository, ', priority:310
 msgid "An <<def_unreachable_object,unreachable object>> which is not <<def_reachable,reachable>> even from other unreachable objects; a dangling object has no references to it from any reference or <<def_object,object>> in the <<def_repository,repository>>."
-msgstr "<<def_unreachable_object,Недосяжний об’єкт>>, який не є <<def_reachable,досяжним>> навіть з інших недосяжних об’єктів; на підвішений об’єкт немає жодних посилань з жодного посилання або <<def_object, об’єкта>> у <<def_repository, репозиторії>>."
+msgstr "<<def_unreachable_object,Недосяжний об’єкт>>, який не є <<def_reachable,досяжним>> навіть з інших недосяжних об’єктів; на підвішений об’єкт немає жодних посилань з жодного посилання або <<def_object,об’єкта>> у <<def_repository,репозиторії>>."
 
 #. type: Labeled list
 #: en/glossary-content.adoc:127
@@ -39419,7 +39408,7 @@ msgstr "Стосовно <<def_symref,символічного посиланн�
 #: en/glossary-content.adoc:139
 #, placeholders:'<<def_tag_object, ':'<<def_object, ':'<<def_object_type, ':'<<def_peel, ', priority:310
 msgid "Referring to a <<def_tag_object,tag object>>: the action of accessing the <<def_object,object>> a tag points at. Tags are recursively dereferenced by repeating the operation on the result object until the result has either a specified <<def_object_type,object type>> (where applicable) or any non-\"tag\" object type. A synonym for \"recursive dereference\" in the context of tags is \"<<def_peel,peel>>\"."
-msgstr "Стосовно <<def_tag_object,обʼєкта тегу>>: дія доступу до <<<def_object,обʼєкта>>, на який вказує тег. Теги розгортаються рекурсивно шляхом повторення операції над об’єктом-результатом, доки результат не матиме або вказаного <<<def_object_type,типу об’єкта>> (де це доречно), або будь-якого типу об’єкта, що не є «тегом». Синонімом «рекурсивного розгортання посилання» в контексті тегів є «<<def_peel,peel>>»."
+msgstr "Стосовно <<def_tag_object,обʼєкта тегу>>: дія доступу до <<def_object,обʼєкта>>, на який вказує тег. Теги розгортаються рекурсивно шляхом повторення операції над об’єктом-результатом, доки результат не матиме або вказаного <<def_object_type,типу об’єкта>> (де це доречно), або будь-якого типу об’єкта, що не є «тегом». Синонімом «рекурсивного розгортання посилання» в контексті тегів є «<<def_peel,peel>>»."
 
 #. type: Plain text
 #: en/glossary-content.adoc:142
@@ -39533,7 +39522,7 @@ msgstr "[[def_git_archive]]Git-архів"
 #: en/glossary-content.adoc:201
 #, placeholders:'<<def_repository, ', priority:310
 msgid "Synonym for <<def_repository,repository>> (for arch people)."
-msgstr "Синонім до <<def_repository, репозиторій>>."
+msgstr "Синонім до <<def_repository,репозиторій>> (для користувачів Arch)."
 
 #. type: Labeled list
 #: en/glossary-content.adoc:202
@@ -39599,7 +39588,7 @@ msgstr "[[def_HEAD]]HEAD"
 #: en/glossary-content.adoc:235
 #, placeholders:'<<def_branch, ':'<<def_working_tree, ':'<<def_head, ':'<<def_detached_HEAD, ', priority:310
 msgid "The current <<def_branch,branch>>. In more detail: Your <<def_working_tree, working tree>> is normally derived from the state of the tree referred to by HEAD. HEAD is a reference to one of the <<def_head,heads>> in your repository, except when using a <<def_detached_HEAD,detached HEAD>>, in which case it directly references an arbitrary commit."
-msgstr "Поточна <<def_branch,гілка>>. Детальніше: Ваше <<def_working_tree,робоче дерево>> зазвичай походить від стану дерева, на яке вказує HEAD. HEAD — це посилання на одну з <<<def_head,вершин>> у вашому репозиторії, за винятком випадків використання <<<def_detached_HEAD,відокремленого HEAD>>, коли воно напряму посилається на довільний коміт."
+msgstr "Поточна <<def_branch,гілка>>. Детальніше: Ваше <<def_working_tree,робоче дерево>> зазвичай походить від стану дерева, на яке вказує HEAD. HEAD — це посилання на одну з <<def_head,вершин>> у вашому репозиторії, за винятком випадків використання <<def_detached_HEAD,відокремленого HEAD>>, коли воно напряму посилається на довільний коміт."
 
 #. type: Labeled list
 #: en/glossary-content.adoc:236
@@ -39633,10 +39622,9 @@ msgstr "[[def_index]]індекс"
 
 #. type: Plain text
 #: en/glossary-content.adoc:256
-#, fuzzy, placeholders:'<<def_working_tree, ':'<<def_merge, ':'linkgit:gitdatamodel[7]', priority:310
-#| msgid "A collection of files with stat information, whose contents are stored as objects. The index is a stored version of your <<def_working_tree,working tree>>. Truth be told, it can also contain a second, and even a third version of a working tree, which are used when <<def_merge,merging>>."
+#, ':'<<def_merge, ':'linkgit:gitdatamodel[7]', placeholders:'<<def_working_tree, priority:310
 msgid "A collection of files with stat information, whose contents are stored as objects. The index is a stored version of your <<def_working_tree,working tree>>. Truth be told, it can also contain a second, and even a third version of a working tree, which are used when <<def_merge,merging>>. See \"THE INDEX\" in linkgit:gitdatamodel[7] for details."
-msgstr "Збірка файлів зі статистичною інформацією, вміст яких зберігається у вигляді об’єктів. Індекс — це збережена версія вашого <<def_working_tree,робочого дерева>>. Насправді він може містити також другу і навіть третю версії робочого дерева, які використовуються під час <<def_merge,злиття>>."
+msgstr "Збірка файлів зі статистичною інформацією, вміст яких зберігається у вигляді об’єктів. Індекс — це збережена версія вашого <<def_working_tree,робочого дерева>>. Насправді він може містити також другу і навіть третю версії робочого дерева, які використовуються під час <<def_merge,злиття>>. Дивіться «ІНДЕКС» в linkgit:gitdatamodel[7] для додаткових відомостей."
 
 #. type: Labeled list
 #: en/glossary-content.adoc:257
@@ -39688,10 +39676,9 @@ msgstr "[[def_object]]обʼєкт"
 
 #. type: Plain text
 #: en/glossary-content.adoc:296
-#, fuzzy, placeholders:'<<def_SHA1, ':'linkgit:gitdatamodel[7]', priority:310
-#| msgid "The unit of storage in Git. It is uniquely identified by the <<def_SHA1,SHA-1>> of its contents. Consequently, an object cannot be changed."
+#, ':'linkgit:gitdatamodel[7]', placeholders:'<<def_SHA1, priority:310
 msgid "The unit of storage in Git. It is uniquely identified by the <<def_SHA1,SHA-1>> of its contents. Consequently, an object cannot be changed. See \"OBJECTS\" in linkgit:gitdatamodel[7] for details."
-msgstr "Одиниця зберігання даних у Git. Вона однозначно ідентифікується за допомогою хешу <<def_SHA1,SHA-1>> її вмісту. Отже, об’єкт не можна змінити."
+msgstr "Одиниця зберігання даних у Git. Вона однозначно ідентифікується за допомогою хешу <<def_SHA1,SHA-1>> її вмісту. Отже, об’єкт не можна змінити. Дивіться «ОБʼЄКТИ» в linkgit:gitdatamodel[7] для отримання додаткових відомостей."
 
 #. type: Labeled list
 #: en/glossary-content.adoc:297
@@ -39763,7 +39750,7 @@ msgstr "[[def_orphan]]зробити сиротою (orphan)"
 #: en/glossary-content.adoc:324
 #, placeholders:'<<def_branch, ':'<<def_unborn, ', priority:310
 msgid "The act of getting on a <<def_branch,branch>> that does not exist yet (i.e., an <<def_unborn,unborn>> branch). After such an operation, the commit first created becomes a commit without a parent, starting a new history."
-msgstr "Перехід на <<def_branch, гілку>>, якої ще не існує (тобто на <<def_unborn,ненароджену>> гілку). Після такої операції перший створений коміт стає комітом без батьківського елемента, започатковуючи нову історію."
+msgstr "Перехід на <<def_branch,гілку>>, якої ще не існує (тобто на <<def_unborn,ненароджену>> гілку). Після такої операції перший створений коміт стає комітом без батьківського елемента, започатковуючи нову історію."
 
 #. type: Labeled list
 #: en/glossary-content.adoc:325
@@ -40063,7 +40050,7 @@ msgstr "[[def_plumbing]]внутрішній інтерфейс (plumbing)"
 #: en/glossary-content.adoc:489
 #, placeholders:'<<def_core_git, ', priority:310
 msgid "Cute name for <<def_core_git,core Git>>."
-msgstr "Мила назва для <<def_core_git, core Git>>. Цей термін можна порівняти з прокладанням труб (трубопроводом), зʼєднанням одних частин з іншими, що відбувається поза полем зору користувача."
+msgstr "Мила назва для <<def_core_git,core Git>>. Цей термін можна порівняти з прокладанням труб (трубопроводом), зʼєднанням одних частин з іншими, що відбувається поза полем зору користувача."
 
 #. type: Labeled list
 #: en/glossary-content.adoc:490
@@ -40087,28 +40074,25 @@ msgstr "[[def_per_worktree_ref]]посилання на робоче дерев�
 #: en/glossary-content.adoc:501
 #, placeholders:'<<def_ref, ':'<<def_worktree, ':'<<def_root_ref, ':'<<def_HEAD, ':'ORIG_HEAD', priority:310
 msgid "A <<def_ref,ref>> that is specific to a <<def_worktree,worktree>>, rather than shared between all worktrees. All <<def_root_ref,root refs>>, for example <<def_HEAD,HEAD>> and `ORIG_HEAD`, are per-worktree, as are refs with the following prefixes:"
-msgstr ""
+msgstr "<<def_ref,ref>>, що є специфічним для <<def_worktree,worktree>>, а не спільним для всіх робочих дерев. Усі <<def_root_ref,root refs>>, наприклад <<def_HEAD,HEAD>> та `ORIG_HEAD`, є специфічними для кожного робочого дерева, так само як і refs з такими префіксами:"
 
 #. type: Plain text
 #: en/glossary-content.adoc:504 en/git-worktree.adoc:310
-#, fuzzy, priority:310
-#| msgid "`--bisect`"
+#, priority:310
 msgid "`refs/bisect/`"
-msgstr "`--bisect`"
+msgstr "`refs/bisect/`"
 
 #. type: Plain text
 #: en/glossary-content.adoc:506 en/git-worktree.adoc:312
-#, fuzzy, priority:310
-#| msgid "`--rewrite`"
+#, priority:310
 msgid "`refs/rewritten/`"
-msgstr "`--rewrite`"
+msgstr "`refs/rewritten/`"
 
 #. type: Plain text
 #: en/glossary-content.adoc:508 en/git-worktree.adoc:314
-#, fuzzy, priority:310
-#| msgid "`--worktree`"
+#, priority:310
 msgid "`refs/worktree/`"
-msgstr "`--worktree`"
+msgstr "`refs/worktree/`"
 
 #. type: Plain text
 #: en/glossary-content.adoc:512 en/git-worktree.adoc:317
@@ -40154,17 +40138,15 @@ msgstr "Git відомі такі псевдопосилання:"
 
 #. type: Plain text
 #: en/glossary-content.adoc:536
-#, fuzzy, placeholders:'FETCH_HEAD':'linkgit:git-fetch[1]':'linkgit:git-pull[1]', priority:310
-#| msgid "`FETCH_HEAD` is written by linkgit:git-fetch[1] or linkgit:git-pull[1]. It may refer to multiple object IDs. Each object ID is annotated with metadata indicating where it was fetched from and its fetch status."
+#, placeholders:'FETCH_HEAD':'linkgit:git-fetch[1]':'linkgit:git-pull[1]', priority:310
 msgid "`FETCH_HEAD` is written by linkgit:git-fetch[1] or linkgit:git-pull[1] to record the objects that have been fetched. Each object is annotated with the ref and repository it was fetched from and whether it is to be merged when pulling."
-msgstr "`FETCH_HEAD` записується командами linkgit:git-fetch[1] або linkgit:git-pull[1]. Може посилатися на декілька ідентифікаторів об’єктів. Кожен ідентифікатор об’єкта супроводжується метаданими, що вказують, звідки його було отримано та його стан отримання."
+msgstr "`FETCH_HEAD` записується командами linkgit:git-fetch[1] або linkgit:git-pull[1] для запису обʼєктів, які було завантажено. Кожен обʼєкт супроводжується анотацією, що містить ref та репозиторій, з якого його було завантажено, а також інформацію про те, чи слід його обʼєднати під час завантаження."
 
 #. type: Plain text
 #: en/glossary-content.adoc:539
-#, fuzzy, placeholders:'MERGE_HEAD':'linkgit:git-merge[1]':'linkgit:git-pull[1]', priority:310
-#| msgid "`MERGE_HEAD` is written by linkgit:git-merge[1] when resolving merge conflicts. It contains all commit IDs which are being merged."
+#, placeholders:'MERGE_HEAD':'linkgit:git-merge[1]':'linkgit:git-pull[1]', priority:310
 msgid "`MERGE_HEAD` is written by linkgit:git-merge[1] or linkgit:git-pull[1] to record the commits being merged while a merge is in progress."
-msgstr "`MERGE_HEAD` створюється командою `linkgit:git-merge[1]` під час розвʼязання конфліктів злиття. Містить всі ідентифікатори комітів, які обʼєднуються."
+msgstr "`MERGE_HEAD` створюється командою `linkgit:git-merge[1]` або linkgit:git-pull[1] щоб записати коміти, які об’єднуються під час виконання злиття."
 
 #. type: Labeled list
 #: en/glossary-content.adoc:540
@@ -40240,24 +40222,21 @@ msgstr "Імʼя, яке вказує на <<def_object_name,імʼя обʼєк
 
 #. type: Plain text
 #: en/glossary-content.adoc:591
-#, fuzzy, placeholders:'<<def_root_ref, ', priority:310
-#| msgid "The ref namespace is hierarchical. Ref names must either start with `refs/` or be located in the root of the hierarchy. For the latter, their name must follow these rules:"
+#, ', placeholders:'<<def_root_ref, priority:310
 msgid "The ref namespace is hierarchical. Ref names must either start with `refs/` or be located in the root of the hierarchy, in which case they must follow the naming rules for <<def_root_ref,root refs>>."
-msgstr "Простір імен посилань є ієрархічним. Імена посилань повинні починатися з `refs/` або розташовуватися в корені ієрархії. Для останнього їх імена повинні відповідати таким правилам:"
+msgstr "Простір імен посилань є ієрархічним. Імена посилань повинні починатися з `refs/` або розташовуватися в корені ієрархії, у такому випадку вони повинні дотримуватися правил іменування для <<def_root_ref,root refs>>."
 
 #. type: Plain text
 #: en/glossary-content.adoc:595
-#, fuzzy, priority:310
-#| msgid "Different subhierarchies are used for different purposes. For example, the `refs/heads/` hierarchy is used to represent local branches whereas the `refs/tags/` hierarchy is used to represent local tags.."
+#, priority:310
 msgid "Different subhierarchies are used for different purposes. For example, local branches are stored under `refs/heads/`, remote-tracking branches under `refs/remotes/`, and tags under `refs/tags/`."
-msgstr "Різні субієрархії використовуються для різних цілей. Наприклад, ієрархія `refs/heads/` використовується для представлення локальних гілок, тоді як ієрархія `refs/tags/` — для представлення локальних тегів."
+msgstr "Різні субієрархії використовуються для різних цілей. Наприклад, локальні гілки зберігаються в `refs/heads/`, гілки, що відстежуються віддалено, — в `refs/remotes/`, а теги — в `refs/tags/`."
 
 #. type: Plain text
 #: en/glossary-content.adoc:597
-#, fuzzy, placeholders:'linkgit:gitdatamodel[7]', priority:310
-#| msgid "See also linkgit:git-stash[1]."
+#, placeholders:'linkgit:gitdatamodel[7]', priority:310
 msgid "See also \"REFERENCES\" in linkgit:gitdatamodel[7]."
-msgstr "Див. також linkgit:git-stash[1]."
+msgstr "Див. також «ПОСИЛАННЯ» в linkgit:gitdatamodel[7]."
 
 #. type: Labeled list
 #: en/glossary-content.adoc:598
@@ -40267,17 +40246,15 @@ msgstr "[[def_reflog]]журнал змін (reflog)"
 
 #. type: Plain text
 #: en/glossary-content.adoc:603
-#, fuzzy, priority:310
-#| msgid "A reflog shows the local \"history\" of a ref. In other words, it can tell you what the 3rd last revision in _this_ repository was, and what was the current state in _this_ repository, yesterday 9:14pm. See linkgit:git-reflog[1] for details."
+#, priority:310
 msgid "A reflog shows the local \"history\" of a ref. In other words, it can tell you what the 3rd last revision in _this_ repository was, and what was the current state in _this_ repository, yesterday 9:14pm."
-msgstr "Reflog показує локальну «історію» ref. Іншими словами, він може повідомити, якою була третя остання ревізія в _цьому_ репозиторії та яким був поточний стан _цього_ репозиторію вчора о 21:14. Детальніше див. linkgit:git-reflog[1]."
+msgstr "Reflog показує локальну «історію» ref. Іншими словами, він може повідомити, якою була третя остання ревізія в _цьому_ репозиторії та яким був поточний стан _цього_ репозиторію вчора о 21:14."
 
 #. type: Plain text
 #: en/glossary-content.adoc:606
-#, fuzzy, placeholders:'linkgit:gitdatamodel[7]':'linkgit:git-reflog[1]', priority:310
-#| msgid "See linkgit:gitformat-bundle[5] for more details and the discussion of \"thin pack\" in linkgit:gitformat-pack[5] for further details."
+#, placeholders:'linkgit:gitdatamodel[7]':'linkgit:git-reflog[1]', priority:310
 msgid "See \"REFLOGS\" in linkgit:gitdatamodel[7] for a short explanation of the format. See linkgit:git-reflog[1] for details."
-msgstr "Див. linkgit:gitformat-bundle[5] для отримання додаткової інформації та обговорення \"тонкого пакунку\" у linkgit:gitformat-pack[5] для отримання додаткової інформації."
+msgstr "Короткий опис формату див. у розділі «REFLOGS» за посиланням linkgit:gitdatamodel[7]. Детальнішу інформацію див. за посиланням linkgit:git-reflog[1]."
 
 #. type: Labeled list
 #: en/glossary-content.adoc:607
@@ -40365,10 +40342,9 @@ msgstr "Відкидає частину розробки, тобто перен�
 
 #. type: Labeled list
 #: en/glossary-content.adoc:646
-#, fuzzy, no-wrap, placeholders:'[[def_root_ref]]', priority:310
-#| msgid "[[def_ref]]ref"
+#, no-wrap, placeholders:'[[def_root_ref]]', priority:310
 msgid "[[def_root_ref]]root ref"
-msgstr "[[def_ref]]посилання (ref)"
+msgstr "[[def_root_ref]]посилання (ref)"
 
 #. type: Plain text
 #: en/glossary-content.adoc:649
@@ -40421,10 +40397,9 @@ msgstr "`MERGE_AUTOSTASH`"
 
 #. type: Plain text
 #: en/glossary-content.adoc:672
-#, fuzzy, placeholders:'linkgit:gitrevisions[7]', priority:310
-#| msgid "See linkgit:gitworkflows[7] for an overview of recommended workflows."
+#, placeholders:'linkgit:gitrevisions[7]', priority:310
 msgid "See linkgit:gitrevisions[7] for descriptions of commonly used root refs."
-msgstr "Див. огляд рекомендованих робочих процесів у linkgit:gitworkflows[7]."
+msgstr "Опис найпоширеніших кореневих ref див. за посиланням linkgit:gitrevisions[7]."
 
 #. type: Labeled list
 #: en/glossary-content.adoc:673
@@ -40544,7 +40519,7 @@ msgstr "[[def_tag_object]]обʼєкт тегу"
 #: en/glossary-content.adoc:733
 #, placeholders:'<<def_object, ':'<<def_ref, ':'<<def_commit_object, ', priority:310
 msgid "An <<def_object,object>> containing a <<def_ref,ref>> pointing to another object, which can contain a message just like a <<def_commit_object,commit object>>. It can also contain a (PGP) signature, in which case it is called a \"signed tag object\"."
-msgstr "<<def_object, Обʼєкт>>, що містить <<def_ref,ref>>, що вказує на інший обʼєкт, який може містити повідомлення, як і обʼєкт <<def_commit_object,commit>>. Він також може містити підпис (PGP), і в цьому випадку він називається \"підписаним обʼєктом тегу\"."
+msgstr "<<def_object,Обʼєкт>>, що містить <<def_ref,ref>>, що вказує на інший обʼєкт, який може містити повідомлення, як і обʼєкт <<def_commit_object,commit>>. Він також може містити підпис (PGP), і в цьому випадку він називається «підписаним обʼєктом тегу»."
 
 #. type: Labeled list
 #: en/glossary-content.adoc:734
@@ -40592,7 +40567,7 @@ msgstr "[[def_tree_object]]об'єкт дерево (tree object)"
 #: en/glossary-content.adoc:755
 #, placeholders:'<<def_object, ':'<<def_tree, ':'<<def_directory, ', priority:310
 msgid "An <<def_object,object>> containing a list of file names and modes along with refs to the associated blob and/or tree objects. A <<def_tree,tree>> is equivalent to a <<def_directory,directory>>."
-msgstr "<<def_object, Обʼєкт>>, що містить список імен файлів та режимів, а також посилання на повʼязані блоб-обʼєкти та/або обʼєкти tree. <<def_tree,tree>> є еквівалентом <<def_directory,directory>>."
+msgstr "<<def_object,Обʼєкт>>, що містить список імен файлів та режимів, а також посилання на повʼязані блоб-обʼєкти та/або обʼєкти tree. <<def_tree,tree>> є еквівалентом <<def_directory,directory>>."
 
 #. type: Labeled list
 #: en/glossary-content.adoc:756
@@ -41973,10 +41948,9 @@ msgstr "Оновлення допоміжного інформаційного �
 
 #. type: Plain text
 #: en/format-patch-end-of-commit-message.adoc:2
-#, fuzzy, priority:10
-#| msgid "where <list-of-paths> is of the form"
+#, priority:10
 msgid "Any line that is of the form:"
-msgstr "де <list-of-paths> має вигляд"
+msgstr "Будь-який рядок, що має такий вигляд:"
 
 #. type: Plain text
 #: en/format-patch-end-of-commit-message.adoc:4
@@ -42035,10 +42009,9 @@ msgstr ""
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:19
-#, fuzzy, priority:10
-#| msgid "Add or parse 'trailer' lines that look similar to RFC 822 e-mail headers, at the end of the otherwise free-form part of a commit message. For example, in the following commit message"
+#, priority:10
 msgid "Add or parse trailer metadata at the end of the otherwise free-form part of a commit message, or any other kind of text."
-msgstr "Додає або аналізує рядки-'трейлери', схожі на заголовки електронних листів RFC 822, в кінці довільної частини повідомлення коміту. Наприклад, у наступному повідомленні коміту"
+msgstr "Додає або аналізує рядки-трейлери метаданих в кінці довільної частини повідомлення коміту або будь-який довільний текст."
 
 #. type: Plain text
 #: en/git-interpret-trailers.adoc:26
@@ -43782,13 +43755,7 @@ msgstr "git-add — Додавання вмісту файлу до індек�
 
 #. type: synopsis
 #: en/git-add.adoc:16
-#, fuzzy, ignore-ellipsis, no-wrap, placeholders:'[--verbose':'[--dry-run':'[--force':'[--interactive':'[--patch':'[--edit':'[--update':'[--sparse]':'[--intent-to-add':'[--refresh]':'[--ignore-errors]':'[--ignore-missing]':'[--renormalize]':'[--resolved]':'[--chmod=(+|-)x]':'[--pathspec-from-file=':'[--pathspec-file-nul]', priority:300
-#| msgid ""
-#| "git add [--verbose | -v] [--dry-run | -n] [--force | -f] [--interactive | -i] [--patch | -p]\n"
-#| "\t[--edit | -e] [--[no-]all | -A | --[no-]ignore-removal | [--update | -u]] [--sparse]\n"
-#| "\t[--intent-to-add | -N] [--refresh] [--ignore-errors] [--ignore-missing] [--renormalize]\n"
-#| "\t[--chmod=(+|-)x] [--pathspec-from-file=<file> [--pathspec-file-nul]]\n"
-#| "\t[--] [<pathspec>...]\n"
+#, ignore-ellipsis, no-wrap, placeholders:'[--verbose':'[--dry-run':'[--force':'[--interactive':'[--patch':'[--edit':'[--update':'[--sparse]':'[--intent-to-add':'[--refresh]':'[--ignore-errors]':'[--ignore-missing]':'[--renormalize]':'[--resolved]':'[--chmod=(+|-)x]':'[--pathspec-from-file=':'[--pathspec-file-nul]', priority:300
 msgid ""
 "git add [--verbose | -v] [--dry-run | -n] [--force | -f] [--interactive | -i] [--patch | -p]\n"
 "\t[--edit | -e] [--[no-]all | -A | --[no-]ignore-removal | [--update | -u]] [--sparse]\n"
@@ -43799,8 +43766,8 @@ msgstr ""
 "git add [--verbose | -v] [--dry-run | -n] [--force | -f] [--interactive | -i] [--patch | -p]\n"
 "\t[--edit | -e] [--[no-]all | -A | --[no-]ignore-removal | [--update | -u]] [--sparse]\n"
 "\t[--intent-to-add | -N] [--refresh] [--ignore-errors] [--ignore-missing] [--renormalize]\n"
-"\t[--chmod=(+|-)x] [--pathspec-from-file=<файл> [--pathspec-file-nul]]\n"
-"\t[--] [<специфікація шляху>...]\n"
+"\t[--resolved] [--chmod=(+|-)x] [--pathspec-from-file=<file> [--pathspec-file-nul]]\n"
+"\t[--] [<pathspec>...]\n"
 
 #. type: Plain text
 #: en/git-add.adoc:22
@@ -47082,10 +47049,9 @@ msgstr "--write-midx"
 
 #. type: Plain text
 #: en/git-repack.adoc:294
-#, fuzzy, placeholders:'linkgit:git-multi-pack-index[1]', priority:10
-#| msgid "Write a multi-pack index (see linkgit:git-multi-pack-index[1]) containing the non-redundant packs."
+#, placeholders:'linkgit:git-multi-pack-index[1]', priority:10
 msgid "Write a multi-pack index (see linkgit:git-multi-pack-index[1]) containing the non-redundant packs. The following modes are available:"
-msgstr "Записує індекс мультипаку (див. linkgit:git-multi-pack-index[1]), що містить ненадлишкові пакунки."
+msgstr "Записує індекс мультипаку (див. linkgit:git-multi-pack-index[1]), що містить ненадлишкові пакунки. Доступні такі режими:"
 
 #. type: Plain text
 #: en/git-repack.adoc:300
@@ -56025,21 +55991,7 @@ msgstr "git-bisect —Бінарний пошук для визначення �
 
 #. type: synopsis
 #: en/git-bisect.adoc:25
-#, fuzzy, ignore-ellipsis, no-wrap, placeholders:'[--term-':'--term-':'[--no-checkout]':'[--first-parent]':'[--reset-when-found':'[--term-':'--term-':'[--reset-when-found', priority:10
-#| msgid ""
-#| "'git bisect' start [--term-(bad|new)=<term-new> --term-(good|old)=<term-old>]\n"
-#| "\t\t   [--no-checkout] [--first-parent] [<bad> [<good>...]] [--] [<pathspec>...]\n"
-#| "'git bisect' (bad|new|<term-new>) [<rev>]\n"
-#| "'git bisect' (good|old|<term-old>) [<rev>...]\n"
-#| "'git bisect' terms [--term-(good|old) | --term-(bad|new)]\n"
-#| "'git bisect' skip [(<rev>|<range>)...]\n"
-#| "'git bisect' next\n"
-#| "'git bisect' reset [<commit>]\n"
-#| "'git bisect' (visualize|view)\n"
-#| "'git bisect' replay <logfile>\n"
-#| "'git bisect' log\n"
-#| "'git bisect' run <cmd> [<arg>...]\n"
-#| "'git bisect' help\n"
+#, ignore-ellipsis, no-wrap, placeholders:'[--term-':'--term-':'[--no-checkout]':'[--first-parent]':'[--reset-when-found':'[--term-':'--term-':'[--reset-when-found', priority:10
 msgid ""
 "git bisect start [--term-(bad|new)=<term-new> --term-(good|old)=<term-old>]\n"
 "\t\t [--no-checkout] [--first-parent] [--reset-when-found[=<where>]] [<bad> [<good>...]] [--] [<pathspec>...]\n"
@@ -56055,19 +56007,19 @@ msgid ""
 "git bisect run [--reset-when-found[=<where>]] <cmd> [<arg>...]\n"
 "git bisect help\n"
 msgstr ""
-"'git bisect' start [--term-(bad|new)=<term-new> --term-(good|old)=<term-old>]\n"
-"\t\t   [--no-checkout] [--first-parent] [<bad> [<good>...]] [--] [<pathspec>...]\n"
-"'git bisect' (bad|new|<term-new>) [<rev>]\n"
-"'git bisect' (good|old|<term-old>) [<rev>...]\n"
-"'git bisect' terms [--term-(good|old) | --term-(bad|new)]\n"
-"'git bisect' skip [(<rev>|<range>)...]\n"
-"'git bisect' next\n"
-"'git bisect' reset [<commit>]\n"
-"'git bisect' (visualize|view)\n"
-"'git bisect' replay <logfile>\n"
-"'git bisect' log\n"
-"'git bisect' run <cmd> [<arg>...]\n"
-"'git bisect' help\n"
+"git bisect start [--term-(bad|new)=<term-new> --term-(good|old)=<term-old>]\n"
+"\t\t [--no-checkout] [--first-parent] [--reset-when-found[=<where>]] [<bad> [<good>...]] [--] [<pathspec>...]\n"
+"git bisect (bad|new|<term-new>) [<rev>]\n"
+"git bisect (good|old|<term-old>) [<rev>...]\n"
+"git bisect terms [--term-(good|old) | --term-(bad|new)]\n"
+"git bisect skip [(<rev>|<range>)...]\n"
+"git bisect next\n"
+"git bisect reset [<commit>]\n"
+"git bisect (visualize|view)\n"
+"git bisect replay <logfile>\n"
+"git bisect log\n"
+"git bisect run [--reset-when-found[=<where>]] <cmd> [<arg>...]\n"
+"git bisect help\n"
 
 #. type: Plain text
 #: en/git-bisect.adoc:36
@@ -57032,10 +56984,9 @@ msgstr ""
 
 #. type: Plain text
 #: en/git.adoc:34
-#, fuzzy, priority:10
-#| msgid "This manual page describes only the most frequently used options."
+#, priority:10
 msgid "`git help` shows the most frequently used Git subcommands"
-msgstr "Ця сторінка довідки містить опис лише найпоширеніших опцій."
+msgstr "Команда `git help` показує найчастіше використовувані команди Git"
 
 #. type: Plain text
 #: en/git.adoc:35
@@ -58032,10 +57983,9 @@ msgstr "`GIT_DEFAULT_REF_FORMAT`"
 
 #. type: Plain text
 #: en/git.adoc:603
-#, fuzzy, placeholders:'GIT_DEFAULT_REF_STORAGE_FORMAT', priority:10
-#| msgid "`GIT_DEFAULT_REF_FORMAT`"
+#, placeholders:'GIT_DEFAULT_REF_STORAGE_FORMAT', priority:10
 msgid "Deprecated alias of `GIT_DEFAULT_REF_STORAGE_FORMAT`."
-msgstr "`GIT_DEFAULT_REF_FORMAT`"
+msgstr "Застарілий аліас для `GIT_DEFAULT_REF_FORMAT`"
 
 #. type: Labeled list
 #: en/git.adoc:604
@@ -65773,10 +65723,9 @@ msgstr ""
 
 #. type: Labeled list
 #: en/git-diff.adoc:173
-#, fuzzy, no-wrap, priority:280
-#| msgid "Show untracked files."
+#, no-wrap, priority:280
 msgid "Show unstaged changes"
-msgstr "Показує файли, які не відстежуютьтся в репозиторії."
+msgstr "Показує зміни, що не були зафіксовані"
 
 #. type: Labeled list
 #: en/git-diff.adoc:175 en/config/diff.adoc:116
@@ -65786,10 +65735,9 @@ msgstr "`git diff`"
 
 #. type: Labeled list
 #: en/git-diff.adoc:176
-#, fuzzy, no-wrap, priority:280
-#| msgid "Show untracked files."
+#, no-wrap, priority:280
 msgid "Show staged changes"
-msgstr "Показує файли, які не відстежуютьтся в репозиторії."
+msgstr "Показує файли в stage"
 
 #. type: Plain text
 #: en/git-diff.adoc:178
@@ -65800,10 +65748,9 @@ msgstr "`git diff --cached`"
 
 #. type: Labeled list
 #: en/git-diff.adoc:179
-#, fuzzy, no-wrap, priority:280
-#| msgid "Show branches and their commits."
+#, no-wrap, priority:280
 msgid "Show all changes since the latest commit"
-msgstr "Показ гілок та їх комітів."
+msgstr "Показ всіх змін з моменту останнього коміту"
 
 #. type: Labeled list
 #: en/git-diff.adoc:181 en/config/diff.adoc:118
@@ -65813,10 +65760,9 @@ msgstr "`git diff HEAD`"
 
 #. type: Labeled list
 #: en/git-diff.adoc:182
-#, fuzzy, no-wrap, priority:280
-#| msgid "Restart the rebasing process after having resolved a merge conflict."
+#, no-wrap, priority:280
 msgid "Show changes made to resolve a merge conflict"
-msgstr "Перезапустити процес перебазування після розвʼязання конфлікту злиття."
+msgstr "Показ змін, які було зроблено для розвʼязання конфлікту злиття"
 
 #. type: Plain text
 #: en/git-diff.adoc:184
@@ -65878,10 +65824,9 @@ msgstr "`git diff --cached`"
 
 #. type: Title ~
 #: en/git-diff.adoc:202
-#, fuzzy, no-wrap, priority:280
-#| msgid "Show branches and their commits."
+#, no-wrap, priority:280
 msgid "Diff branches or commits"
-msgstr "Показ гілок та їх комітів."
+msgstr "Показ змін гілок або між комітами"
 
 #. type: Labeled list
 #: en/git-diff.adoc:204
@@ -65898,10 +65843,9 @@ msgstr "\t$ git rebase master topic\n"
 
 #. type: Labeled list
 #: en/git-diff.adoc:207
-#, fuzzy, no-wrap, priority:280
-#| msgid "Changes between the tips of the topic and the master branches."
+#, no-wrap, priority:280
 msgid "Show changes between the `topic` branch and the `main` branch"
-msgstr "Зміни між вершинами гілок topic та master."
+msgstr "Показ змін між гілками `topic` та `master`"
 
 #. type: Plain text
 #: en/git-diff.adoc:209
@@ -70302,10 +70246,9 @@ msgstr "Розбиває поштові повідомлення у поштов
 
 #. type: Labeled list
 #: en/git-am.adoc:33
-#, fuzzy, ignore-ellipsis, no-wrap, priority:10
-#| msgid "(<mbox>|<Maildir>)..."
+#, ignore-ellipsis, no-wrap, priority:10
 msgid "`(<mbox>|<Maildir>)...`"
-msgstr "(<mbox>|<Maildir>)..."
+msgstr "`(<mbox>|<Maildir>)...`"
 
 #. type: Plain text
 #: en/git-am.adoc:37
@@ -70696,10 +70639,9 @@ msgstr "Повідомлення коміту формується заголо�
 
 #. type: Plain text
 #: en/git-am.adoc:260
-#, fuzzy, priority:10
-#| msgid "The patch is expected to be inline, directly following the message. Any line that is of the form:"
+#, priority:10
 msgid "The patch is expected to be inline, directly following the message."
-msgstr "Очікується, що латку буде розміщено в тексті, безпосередньо після повідомлення. Будь-який рядок у такому форматі:"
+msgstr "Очікується, що латку буде розміщено в тексті, безпосередньо після повідомлення."
 
 #. type: Plain text
 #: en/git-am.adoc:264
@@ -77455,10 +77397,9 @@ msgstr "Як тільки коміти будуть готові до надси
 
 #. type: delimited block -
 #: en/git-imap-send.adoc:204
-#, fuzzy, no-wrap, placeholders:'git format-patch':'--cover-letter':'--stdout':'git imap-send', priority:10
-#| msgid "  $ git format-patch --cover-letter -M --stdout origin/master | git imap-send\n"
+#, no-wrap, placeholders:'git format-patch':'--cover-letter':'--stdout':'git imap-send', priority:10
 msgid "$ git format-patch --cover-letter -M --stdout origin/master | git imap-send\n"
-msgstr "  $ git format-patch --cover-letter -M --stdout origin/master | git imap-send\n"
+msgstr "$ git format-patch --cover-letter -M --stdout origin/master | git imap-send\n"
 
 #. type: Plain text
 #: en/git-imap-send.adoc:209
@@ -77962,10 +77903,9 @@ msgstr "--allow-unsafe-features"
 
 #. type: Plain text
 #: en/git-fast-import.adoc:63
-#, fuzzy, priority:90
-#| msgid "Many command-line options can be provided as part of the fast-import stream itself by using the `feature` or `option` commands. However, some of these options are unsafe (e.g., allowing fast-import to access the filesystem outside of the repository). These options are disabled by default, but can be allowed by providing this option on the command line. This currently impacts only the `export-marks`, `import-marks`, and `import-marks-if-exists` feature commands."
+#, priority:90
 msgid "Many command-line options can be provided as part of the fast-import stream itself by using the `feature` or `option` commands. However, some of these options are unsafe (e.g., allowing fast-import to access the filesystem outside of the repository). These options are disabled by default, but can be allowed by providing this option on the command line. This currently impacts the following feature commands:"
-msgstr "Багато параметрів командного рядка можна надати як частину самого потоку швидкого імпорту за допомогою команд `feature` або `option`. Однак деякі з цих параметрів є небезпечними (наприклад, дозволяючи швидкому імпорту отримувати доступ до файлової системи поза репозиторієм). Ці параметри стандартно вимкнено, але їх можна дозволити, вказавши цей параметр у командному рядку. Наразі це впливає лише на команди функцій `export-marks`, `import-marks` та `import-marks-if-exists`."
+msgstr "Багато параметрів командного рядка можна надати як частину самого потоку швидкого імпорту за допомогою команд `feature` або `option`. Однак деякі з цих параметрів є небезпечними (наприклад, дозволяючи швидкому імпорту отримувати доступ до файлової системи поза репозиторієм). Ці параметри стандартно вимкнено, але їх можна дозволити, вказавши цей параметр у командному рядку. Наразі це впливає лише на наступні команди:"
 
 #. type: Plain text
 #: en/git-fast-import.adoc:66
@@ -80741,10 +80681,9 @@ msgstr "gitglossary — Глосарій Git"
 
 #. type: Plain text
 #: en/gitglossary.adoc:20
-#, fuzzy, placeholders:'linkgit:gitdatamodel[7]':'linkgit:gittutorial[7]':'linkgit:gitcvs-migration[7]':'linkgit:giteveryday[7]':'link:user-manual.html[', priority:310
-#| msgid "linkgit:gittutorial[7], linkgit:gittutorial-2[7], linkgit:gitcvs-migration[7], linkgit:giteveryday[7], link:user-manual.html[The Git User's Manual]"
+#, placeholders:'linkgit:gitdatamodel[7]':'linkgit:gittutorial[7]':'linkgit:gitcvs-migration[7]':'linkgit:giteveryday[7]':'link:user-manual.html[', priority:310
 msgid "linkgit:gitdatamodel[7], linkgit:gittutorial[7], linkgit:gitcvs-migration[7], linkgit:giteveryday[7], link:user-manual.html[The Git User's Manual]"
-msgstr "linkgit:gittutorial[7], linkgit:gittutorial-2[7], linkgit:gitcvs-migration[7], linkgit:giteveryday[7], link:user-manual.html[Посібник користувача Git]"
+msgstr "linkgit:gitdatamodel[7], linkgit:gittutorial[7], linkgit:gitcvs-migration[7], linkgit:giteveryday[7], link:user-manual.html[Посібник користувача Git]"
 
 #. type: Labeled list
 #: en/line-range-options.adoc:1
@@ -81686,17 +81625,15 @@ msgstr "Дозволяє перевизначати стандартний фо�
 
 #. type: Labeled list
 #: en/config/init.adoc:16
-#, fuzzy, no-wrap, placeholders:'init.defaultRefStorageFormat', priority:300
-#| msgid "`init.defaultRefFormat`"
+#, no-wrap, placeholders:'init.defaultRefStorageFormat', priority:300
 msgid "`init.defaultRefStorageFormat`"
-msgstr "`init.defaultRefFormat`"
+msgstr "`init.defaultRefStorageFormat`"
 
 #. type: Plain text
 #: en/config/init.adoc:21
-#, fuzzy, placeholders:'`--ref-storage-format=`':'linkgit:git-init[1]':'GIT_DEFAULT_REF_STORAGE_FORMAT', priority:300
-#| msgid "Allows overriding the default ref storage format for new repositories. See `--ref-format=` in linkgit:git-init[1]. Both the command line option and the `GIT_DEFAULT_REF_FORMAT` environment variable take precedence over this config."
+#, placeholders:'`--ref-storage-format=`':'linkgit:git-init[1]':'GIT_DEFAULT_REF_STORAGE_FORMAT', priority:300
 msgid "Allows overriding the default ref storage format for new repositories. See `--ref-storage-format=` in linkgit:git-init[1]. Both the command line option and the `GIT_DEFAULT_REF_STORAGE_FORMAT` environment variable take precedence over this config."
-msgstr "Дозволяє перевизначити стандартний формат зберігання посилань для нових репозиторіїв. Див. `--ref-format=` у linkgit:git-init[1]. Як параметр командного рядка, так і змінна середовища `GIT_DEFAULT_REF_FORMAT` мають пріоритет над цією конфігурацією."
+msgstr "Дозволяє перевизначити стандартний формат зберігання посилань для нових репозиторіїв. Див. `--ref-storage-format=` у linkgit:git-init[1]. Як параметр командного рядка, так і змінна середовища `GIT_DEFAULT_REF_STORAGE_FORMAT` мають пріоритет над цією конфігурацією."
 
 #. type: Labeled list
 #: en/config/init.adoc:21
@@ -81706,17 +81643,15 @@ msgstr "`init.defaultRefFormat`"
 
 #. type: Plain text
 #: en/config/init.adoc:23
-#, fuzzy, placeholders:'init.defaultRefStorageFormat', priority:300
-#| msgid "`init.defaultRefFormat`"
+#, placeholders:'init.defaultRefStorageFormat', priority:300
 msgid "Deprecated alias of `init.defaultRefStorageFormat`."
-msgstr "`init.defaultRefFormat`"
+msgstr "Застарілий аліас для `init.defaultRefStorageFormat`."
 
 #. type: Labeled list
 #: en/config/init.adoc:23
-#, fuzzy, no-wrap, placeholders:'init.defaultObjectStorageFormat', priority:300
-#| msgid "`init.defaultObjectFormat`"
+#, no-wrap, placeholders:'init.defaultObjectStorageFormat', priority:300
 msgid "`init.defaultObjectStorageFormat`"
-msgstr "`init.defaultObjectFormat`"
+msgstr "`init.defaultObjectStorageFormat`"
 
 #. type: Plain text
 #: en/config/init.adoc:28
@@ -83531,10 +83466,9 @@ msgstr "instaweb.port"
 
 #. type: Plain text
 #: en/config/instaweb.adoc:20
-#, fuzzy, placeholders:'linkgit:git-instaweb[1]', priority:10
-#| msgid "The port number to bind the httpd to. (Default: 1234)"
+#, placeholders:'linkgit:git-instaweb[1]', priority:10
 msgid "The port number to bind the gitweb httpd to. See linkgit:git-instaweb[1]."
-msgstr "Номер порту для привʼязки httpd. (Стандартно — 1234)"
+msgstr "Номер порту, до якого слід прив’язати сервер gitweb httpd. Див. linkgit:git-instaweb[1]."
 
 #. type: Labeled list
 #: en/config/pretty.adoc:1
@@ -83649,10 +83583,9 @@ msgstr "gitweb.snapshot"
 
 #. type: Plain text
 #: en/config/gitweb.adoc:16
-#, fuzzy, placeholders:'linkgit:gitweb.conf[5]', priority:10
-#| msgid "See linkgit:git-config[1]"
+#, placeholders:'linkgit:gitweb.conf[5]', priority:10
 msgid "See linkgit:gitweb.conf[5] for description."
-msgstr "Див. linkgit:git-config[1]"
+msgstr "Див. linkgit:gitweb.conf[5] для отримання додаткових відомостей."
 
 #. type: Labeled list
 #: en/config/lsrefs.adoc:1
@@ -83982,10 +83915,9 @@ msgstr ""
 
 #. type: Labeled list
 #: en/config/maintenance.adoc:63
-#, fuzzy, no-wrap, placeholders:'maintenance.commit':'graph.auto', priority:10
-#| msgid "Git commit-graph format."
+#, no-wrap, placeholders:'maintenance.commit':'graph.auto', priority:10
 msgid "maintenance.commit-graph.auto"
-msgstr "Формат commit-graph у Git."
+msgstr "maintenance.commit-graph.auto"
 
 #. type: Plain text
 #: en/config/maintenance.adoc:72
@@ -84308,12 +84240,13 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/advice.adoc:44
-#, fuzzy, no-wrap, placeholders:'linkgit:git-merge[1]', priority:10
-#| msgid "See linkgit:git-merge[1] for some hints on resolving such conflicts."
+#, no-wrap, placeholders:'linkgit:git-merge[1]', priority:10
 msgid ""
 "Shown when linkgit:git-merge[1] refuses to\n"
 "merge to avoid overwriting local changes.\n"
-msgstr "Дивіться linkgit:git-merge[1] для отримання деяких підказок щодо вирішення таких конфліктів."
+msgstr ""
+"Показується, коли linkgit:git-merge[1] відмовляється\n"
+"виконувати злиття, щоб уникнути перезапису локальних змін.\n"
 
 #. type: Labeled list
 #: en/config/advice.adoc:44
@@ -84444,10 +84377,9 @@ msgstr "3. Конфлікт обʼєднання"
 
 #. type: Plain text
 #: en/config/advice.adoc:75
-#, fuzzy, no-wrap, priority:10
-#| msgid "Show various types of objects."
+#, no-wrap, priority:10
 msgid "Shown when various commands stop because of conflicts.\n"
-msgstr "Показ різних типів об’єктів."
+msgstr "Показується, коли виконання різних команд зупиняється через конфлікти.\n"
 
 #. type: Labeled list
 #: en/config/advice.adoc:75
@@ -86429,10 +86361,9 @@ msgstr "Визначає команду для запуску вказаного
 
 #. type: Plain text
 #: en/config/difftool.adoc:27
-#, fuzzy, placeholders:'`--tool=':'linkgit:git-difftool[1]', priority:10
-#| msgid "\tSee the `-O` option to linkgit:git-diff[1] for details.\n"
+#, placeholders:'`--tool=':'linkgit:git-difftool[1]', priority:10
 msgid "See the `--tool=<tool>` option in linkgit:git-difftool[1] for more details."
-msgstr "\tДивіться опис параметра `-O` для linkgit:git-diff[1] для отримання детальної інформації.\n"
+msgstr "Див. парамтер `--tool=<tool>`в linkgit:git-difftool[1] для отримання детальної інформації."
 
 #. type: Labeled list
 #: en/config/difftool.adoc:28
@@ -86462,10 +86393,9 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/difftool.adoc:36
-#, fuzzy, placeholders:'`--trust-exit-code`':'linkgit:git-difftool[1]', priority:10
-#| msgid "\tSee the `-O` option to linkgit:git-diff[1] for details.\n"
+#, placeholders:'`--trust-exit-code`':'linkgit:git-difftool[1]', priority:10
 msgid "See the `--trust-exit-code` option in linkgit:git-difftool[1] for more details."
-msgstr "\tДивіться опис параметра `-O` для linkgit:git-diff[1] для отримання детальної інформації.\n"
+msgstr "Дивіться опис параметра `--trust-exit-code` для linkgit:git-difftool[1] для отримання детальної інформації."
 
 #. type: Labeled list
 #: en/config/difftool.adoc:37
@@ -86608,10 +86538,9 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/replay.adoc:18
-#, fuzzy, placeholders:'`--ref-action`':'linkgit:git-replay[1]', priority:10
-#| msgid "\tSee the `-O` option to linkgit:git-diff[1] for details.\n"
+#, placeholders:'`--ref-action`':'linkgit:git-replay[1]', priority:10
 msgid "See `--ref-action` in linkgit:git-replay[1] for details."
-msgstr "\tДивіться опис параметра `-O` для linkgit:git-diff[1] для отримання детальної інформації.\n"
+msgstr "Дивіться опис параметра `--ref-action` для linkgit:git-replay[1] для отримання детальної інформації."
 
 #. type: Labeled list
 #: en/config/rerere.adoc:1
@@ -90263,10 +90192,9 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/sendemail.adoc:83
-#, fuzzy, priority:10
-#| msgid "supported"
+#, priority:10
 msgid "supported."
-msgstr "підтримується"
+msgstr "підтримується."
 
 #. type: Plain text
 #: en/config/sendemail.adoc:84
@@ -90730,10 +90658,9 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/apply.adoc:9 en/config/apply.adoc:16
-#, fuzzy, no-wrap, placeholders:'linkgit:git-apply[1]', priority:10
-#| msgid "linkgit:git-apply[1]."
+#, no-wrap, placeholders:'linkgit:git-apply[1]', priority:10
 msgid "\tSee linkgit:git-apply[1].\n"
-msgstr "linkgit:git-apply[1]."
+msgstr "\tДив. linkgit:git-apply[1].\n"
 
 #. type: Labeled list
 #: en/config/apply.adoc:11
@@ -90897,10 +90824,9 @@ msgstr "`default`"
 
 #. type: Plain text
 #: en/config/transfer.adoc:13
-#, fuzzy, priority:10
-#| msgid "Print the object name of the current commit:"
+#, priority:10
 msgid "Walk the full object closure of the boundary commits."
-msgstr "Вивести назву об'єкта поточного коміту:"
+msgstr "Пройдіть повний цикл закриття об’єктів для всіх граничних комітів."
 
 #. type: Plain text
 #: en/config/transfer.adoc:21
@@ -91251,17 +91177,15 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/column.adoc:12
-#, fuzzy, priority:10
-#| msgid "Display data in columns."
+#, priority:10
 msgid "always show in columns"
-msgstr "Відображення даних у стовпцях."
+msgstr "завжди показувати в стовпцях"
 
 #. type: Plain text
 #: en/config/column.adoc:14
-#, fuzzy, priority:10
-#| msgid "Revert some existing commits."
+#, priority:10
 msgid "never show in columns"
-msgstr "Відкат деяких наявних комітів."
+msgstr "ніколи не показувати в стовпцях"
 
 #. type: Plain text
 #: en/config/column.adoc:16
@@ -93370,10 +93294,9 @@ msgstr "`push.default`"
 
 #. type: Plain text
 #: en/config/showbranch.adoc:3
-#, fuzzy, placeholders:'linkgit:git-show-branch[1]':'linkgit:git-show-branch[1]', priority:10
-#| msgid "linkgit:git-rev-list[1], linkgit:git-show-branch[1], linkgit:git-merge[1]"
+#, placeholders:'linkgit:git-show-branch[1]':'linkgit:git-show-branch[1]', priority:10
 msgid "The default set of branches for linkgit:git-show-branch[1]. See linkgit:git-show-branch[1]."
-msgstr "linkgit:git-rev-list[1], linkgit:git-show-branch[1], linkgit:git-merge[1]"
+msgstr "Набір стандартних гілок для команди linkgit:git-show-branch[1]. Див. linkgit:git-show-branch[1]."
 
 #. type: Labeled list
 #: en/config/core.adoc:1
@@ -93849,10 +93772,9 @@ msgstr ""
 
 #. type: Title =
 #: en/config/core.adoc:332
-#, fuzzy, no-wrap, priority:10
-#| msgid "true"
+#, no-wrap, priority:10
 msgid "true)."
-msgstr "true"
+msgstr "true)."
 
 #. type: Labeled list
 #: en/config/core.adoc:334
@@ -94416,10 +94338,9 @@ msgstr ""
 
 #. type: Plain text
 #: en/config/core.adoc:696
-#, fuzzy, priority:10
-#| msgid "[[def_commit_graph_file]]commit-graph file"
+#, priority:10
 msgid "`commit-graph` hardens the commit-graph file."
-msgstr "[[def_commit_graph_file]]файл commit-graph"
+msgstr "`commit-graph` зміцнює файл commit-graph."
 
 #. type: Plain text
 #: en/config/core.adoc:697
@@ -95166,10 +95087,9 @@ msgstr "Імʼя бази даних. Точне значення залежит
 
 #. type: Plain text
 #: en/config/gitcvs.adoc:49
-#, fuzzy, placeholders:'git-cvsserver':'linkgit:git-cvsserver[1]', priority:10
-#| msgid "Used DBI driver. You can specify any available driver for this here, but it might not work. cvsserver is tested with 'DBD::SQLite', reported to work with 'DBD::Pg', and reported *not* to work with 'DBD::mysql'. Please regard this as an experimental feature. May not contain colons (`:`). Default: 'SQLite'"
+#, placeholders:'git-cvsserver':'linkgit:git-cvsserver[1]', priority:10
 msgid "Used Perl DBI driver. You can specify any available driver for this here, but it might not work. git-cvsserver is tested with 'DBD::SQLite', reported to work with 'DBD::Pg', and reported *not* to work with 'DBD::mysql'. Experimental feature. May not contain double colons (`:`). Default: 'SQLite'. See linkgit:git-cvsserver[1]."
-msgstr "Використано драйвер DBI. Ви можете вказати будь-який доступний драйвер для цього тут, але він може не працювати. cvsserver тестується з 'DBD::SQLite', повідомляється, що працює з 'DBD::Pg', і повідомляється, що *не* працює з 'DBD::mysql'. Будь ласка, розглядайте це як експериментальну функцію. Не може містити двокрапки (`:`). Зазвичай: 'SQLite'"
+msgstr "Використано драйвер Perl  DBI. Ви можете вказати будь-який доступний драйвер для цього тут, але він може не працювати. cvsserver тестується з 'DBD::SQLite', повідомляється, що працює з 'DBD::Pg', і повідомляється, що *не* працює з 'DBD::mysql'. Експериментальна функція. Не може містити подвійні двокрапки (`:`). Зазвичай: 'SQLite'. Див. linkgit:git-cvsserver[1]."
 
 #. type: Labeled list
 #: en/config/gitcvs.adoc:50
